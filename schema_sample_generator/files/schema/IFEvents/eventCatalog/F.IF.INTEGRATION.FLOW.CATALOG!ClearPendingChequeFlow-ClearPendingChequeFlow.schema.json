@@ -1,0 +1,264 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:ClearPendingChequeFlow-ClearPendingChequeFlow",
+  "type": "object",
+  "eventName": "ClearPendingChequeFlow-ClearPendingChequeFlow",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "id": {
+      "type": "string",
+      "description": "Identifier"
+    },
+    "approveCheque": {
+      "type": "string",
+      "description": "Approve Cheque"
+    },
+    "auditDateTime": {
+      "type": "string",
+      "description": "Audit Date and Time"
+    },
+    "auditorCode": {
+      "type": "string",
+      "description": "Auditor Code"
+    },
+    "authoriser": {
+      "type": "string",
+      "description": "Authoriser"
+    },
+    "bailiffCharges": {
+      "type": "string",
+      "description": "Bailiff Charges"
+    },
+    "bailiffNotificationDate": {
+      "type": "string",
+      "description": "Bailiff Notification Date"
+    },
+    "chequeAmount": {
+      "type": "string",
+      "description": "Cheque Amount"
+    },
+    "chequeIssueDate": {
+      "type": "string",
+      "description": "Cheque Issue Date"
+    },
+    "chequeNumber": {
+      "type": "string",
+      "description": "Cheque Number"
+    },
+    "cnpNumber": {
+      "type": "string",
+      "description": "CNP Number"
+    },
+    "coCode": {
+      "type": "string",
+      "description": "Company Code"
+    },
+    "currNo": {
+      "type": "string",
+      "description": "Current Record Number"
+    },
+    "dateTimeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:dateTimeList",
+      "eventName": "dateTimeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "dateTime": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:dateTime",
+          "eventName": "dateTime",
+          "domainName": "IFEvent",
+          "description": "Date Time",
+          "properties": [
+            {
+              "dateTime": {
+                "type": "string",
+                "description": "Date Time"
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "deptCode": {
+      "type": "string",
+      "description": "Department Code"
+    },
+    "inputterList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:inputterList",
+      "eventName": "inputterList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "inputter": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:inputter",
+          "eventName": "inputter",
+          "domainName": "IFEvent",
+          "description": "Inputter",
+          "properties": [
+            {
+              "inputter": {
+                "type": "string",
+                "description": "Inputter"
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interestCalculated": {
+      "type": "string",
+      "description": "Interest Calculated"
+    },
+    "judgementDate": {
+      "type": "string",
+      "description": "Judgement Date"
+    },
+    "lotNumber": {
+      "type": "string",
+      "description": "Lot Number"
+    },
+    "overrideList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:overrideList",
+      "eventName": "overrideList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "override": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:override",
+          "eventName": "override",
+          "domainName": "IFEvent",
+          "description": "Override",
+          "properties": [
+            {
+              "override": {
+                "type": "string",
+                "description": "Override"
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "placeOfIssue": {
+      "type": "string",
+      "description": "Place Of Issue"
+    },
+    "recordStatus": {
+      "type": "string",
+      "description": "Record Status"
+    },
+    "status": {
+      "type": "string",
+      "description": "Status"
+    },
+    "totalAmount": {
+      "type": "string",
+      "description": "Total Amount"
+    },
+    "treasuryCharges": {
+      "type": "string",
+      "description": "Treasury Charges"
+    },
+    "valueCode": {
+      "type": "string",
+      "description": "Value Code"
+    },
+    "balanceChequeAmount": {
+      "type": "string",
+      "description": "Balance Cheque Amount"
+    },
+    "payeeAccountNo": {
+      "type": "string",
+      "description": "Payee Account No"
+    },
+    "payerAccountNo": {
+      "type": "string",
+      "description": "Payer Account No"
+    },
+    "payerBankCode": {
+      "type": "string",
+      "description": "Payer Bank Code"
+    },
+    "regularizedAmount": {
+      "type": "string",
+      "description": "Regularized Amount"
+    },
+    "sendingBankCode": {
+      "type": "string",
+      "description": "Sending Bank Code"
+    }
+  }
+}

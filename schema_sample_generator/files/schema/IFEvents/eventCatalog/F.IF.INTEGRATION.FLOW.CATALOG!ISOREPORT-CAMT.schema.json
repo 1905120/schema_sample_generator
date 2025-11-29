@@ -1,0 +1,376 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:ISOREPORT-CAMT",
+  "type": "object",
+  "eventName": "ISOREPORT-CAMT",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        }
+      }
+    },
+    "header": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:header",
+      "eventName": "header",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "MsgRcptPstlAdrLine": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:MsgRcptPstlAdrLine",
+            "eventName": "MsgRcptPstlAdrLine",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "OrgIdOtherList": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:OrgIdOtherList",
+            "eventName": "OrgIdOtherList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {}
+            ]
+          },
+          "PvtIdOtherList": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:PvtIdOtherList",
+            "eventName": "PvtIdOtherList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {}
+            ]
+          }
+        }
+      ]
+    },
+    "statement": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:statement",
+      "eventName": "statement",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {}
+      ]
+    },
+    "account": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:account",
+      "eventName": "account",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "OwnrAdrLine": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:OwnrAdrLine",
+            "eventName": "OwnrAdrLine",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "OrgIdOtherList": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:OrgIdOtherList",
+            "eventName": "OrgIdOtherList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {}
+            ]
+          },
+          "PvtIdOtherList": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:PvtIdOtherList",
+            "eventName": "PvtIdOtherList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {}
+            ]
+          },
+          "SvcrAdrLine": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:SvcrAdrLine",
+            "eventName": "SvcrAdrLine",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "balance": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:balance",
+      "eventName": "balance",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "AvlbtyNbOfDays": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:AvlbtyNbOfDays",
+            "eventName": "AvlbtyNbOfDays",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "AvlbtyActlDt": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:AvlbtyActlDt",
+            "eventName": "AvlbtyActlDt",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "AvlbtyCcyAmt": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:AvlbtyCcyAmt",
+            "eventName": "AvlbtyCcyAmt",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "AvlbtyCdtDbtInd": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:AvlbtyCdtDbtInd",
+            "eventName": "AvlbtyCdtDbtInd",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "txnsumm": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:txnsumm",
+      "eventName": "txnsumm",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {}
+      ]
+    },
+    "txnentrypertxcode": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:txnentrypertxcode",
+      "eventName": "txnentrypertxcode",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "AvlbtyNbofdays": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:AvlbtyNbofdays",
+            "eventName": "AvlbtyNbofdays",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "AvlbtyActlDt": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:AvlbtyActlDt",
+            "eventName": "AvlbtyActlDt",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "AvlbtyCcyAmt": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:AvlbtyCcyAmt",
+            "eventName": "AvlbtyCcyAmt",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "AvlbtyCdtDbtInd": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:AvlbtyCdtDbtInd",
+            "eventName": "AvlbtyCdtDbtInd",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "entry": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:entry",
+      "eventName": "entry",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "AvlbtyNbOfDays": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:AvlbtyNbOfDays",
+            "eventName": "AvlbtyNbOfDays",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "AvlbtyActlDt": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:AvlbtyActlDt",
+            "eventName": "AvlbtyActlDt",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "AvlbtyCcyAmt": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:AvlbtyCcyAmt",
+            "eventName": "AvlbtyCcyAmt",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "AvlbtyCdtDbtInd": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:AvlbtyCdtDbtInd",
+            "eventName": "AvlbtyCdtDbtInd",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "ChgPtyAdrList": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:ChgPtyAdrList",
+            "eventName": "ChgPtyAdrList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "ChgPtyBranchAdrList": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:ChgPtyBranchAdrList",
+            "eventName": "ChgPtyBranchAdrList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "TxnDetAllInformation": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDetAllInformation",
+            "eventName": "TxnDetAllInformation",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:AMLFundsTransfer-FTNewFlow",
+  "type": "object",
+  "eventName": "AMLFundsTransfer-FTNewFlow",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "iftorderingdetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:iftorderingdetails",
+      "eventName": "iftorderingdetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "debitAccountNo": {
+            "type": "string",
+            "description": ""
+          },
+          "debitAccountName": {
+            "type": "string",
+            "description": ""
+          },
+          "orderingCustomer": {
+            "type": "string",
+            "description": ""
+          },
+          "orderingCustomerName": {
+            "type": "string",
+            "description": ""
+          },
+          "orderingBankNo": {
+            "type": "string",
+            "description": ""
+          },
+          "orderingBankNames": {
+            "type": "string",
+            "description": ""
+          },
+          "orderingCustAcct": {
+            "type": "string",
+            "description": ""
+          },
+          "orderingCustAcName": {
+            "type": "string",
+            "description": ""
+          },
+          "orderingCustCode": {
+            "type": "string",
+            "description": ""
+          },
+          "dbtCustAddress": {
+            "type": "string",
+            "description": ""
+          },
+          "dbtCustStreet": {
+            "type": "string",
+            "description": ""
+          },
+          "dbtCusTownCon": {
+            "type": "string",
+            "description": ""
+          },
+          "dbtCusPostCd": {
+            "type": "string",
+            "description": ""
+          },
+          "dbtCusCountry": {
+            "type": "string",
+            "description": ""
+          },
+          "dbtCusName1": {
+            "type": "string",
+            "description": ""
+          },
+          "dbtCusName2": {
+            "type": "string",
+            "description": ""
+          },
+          "dbtCusLegalId": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "iftbeneficiarydetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:iftbeneficiarydetails",
+      "eventName": "iftbeneficiarydetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "creditAccountNo": {
+            "type": "string",
+            "description": ""
+          },
+          "creditAccountName": {
+            "type": "string",
+            "description": ""
+          },
+          "benAccountNo": {
+            "type": "string",
+            "description": ""
+          },
+          "benAccountName": {
+            "type": "string",
+            "description": ""
+          },
+          "benCustomerNo": {
+            "type": "string",
+            "description": ""
+          },
+          "benCustomerName": {
+            "type": "string",
+            "description": ""
+          },
+          "credCustomerAddress": {
+            "type": "string",
+            "description": ""
+          },
+          "credCustomerStreet": {
+            "type": "string",
+            "description": ""
+          },
+          "credCustomerTownCon": {
+            "type": "string",
+            "description": ""
+          },
+          "credCustomerPosCode": {
+            "type": "string",
+            "description": ""
+          },
+          "credCustomerCountry": {
+            "type": "string",
+            "description": ""
+          },
+          "credCustomerName1": {
+            "type": "string",
+            "description": ""
+          },
+          "credCustomerName2": {
+            "type": "string",
+            "description": ""
+          },
+          "credCustomerLegalId": {
+            "type": "string",
+            "description": ""
+          },
+          "beneBank": {
+            "type": "string",
+            "description": ""
+          },
+          "accountWithBank": {
+            "type": "string",
+            "description": ""
+          },
+          "accountWithBankName": {
+            "type": "string",
+            "description": ""
+          },
+          "accountWithBankAcc": {
+            "type": "string",
+            "description": ""
+          },
+          "accounttWithBankName": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "iftintermediarydetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:iftintermediarydetails",
+      "eventName": "iftintermediarydetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "intermediaryBank": {
+            "type": "string",
+            "description": ""
+          },
+          "intermediaryBankName": {
+            "type": "string",
+            "description": ""
+          },
+          "intermediaryBankAcc": {
+            "type": "string",
+            "description": ""
+          },
+          "intermdiaryBkAcName": {
+            "type": "string",
+            "description": ""
+          },
+          "recCorresBank": {
+            "type": "string",
+            "description": ""
+          },
+          "recCorresBankAcc": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "ifttxndetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ifttxndetails",
+      "eventName": "ifttxndetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "txnType": {
+            "type": "string",
+            "description": ""
+          },
+          "debitCcy": {
+            "type": "string",
+            "description": ""
+          },
+          "dbtValueDate": {
+            "type": "string",
+            "description": ""
+          },
+          "creditCcy": {
+            "type": "string",
+            "description": ""
+          },
+          "amtDebited": {
+            "type": "string",
+            "description": ""
+          },
+          "amtCredited": {
+            "type": "string",
+            "description": ""
+          },
+          "id": {
+            "type": "string",
+            "description": ""
+          },
+          "inwardPaymentType": {
+            "type": "string",
+            "description": ""
+          },
+          "contCompMnemonic": {
+            "type": "string",
+            "description": ""
+          },
+          "dateTimeStamp": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "iftotherdetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:iftotherdetails",
+      "eventName": "iftotherdetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "userDefinedFields": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "iftcustomeraccountdetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:iftcustomeraccountdetails",
+      "eventName": "iftcustomeraccountdetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "sendToPrty": {
+            "type": "string",
+            "description": ""
+          },
+          "bankToBankOut": {
+            "type": "string",
+            "description": ""
+          },
+          "paymentDetails": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

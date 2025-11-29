@@ -1,0 +1,216 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:FinancialReporting-Sector",
+  "type": "object",
+  "eventName": "FinancialReporting-Sector",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "id": {
+      "type": "string",
+      "description": "This holds the record ID and used to identify the record end to end."
+    },
+    "auditDateTime": {
+      "type": "string",
+      "description": "This field indicates the audit time"
+    },
+    "auditorCode": {
+      "type": "string",
+      "description": "This field indicates the auditor code"
+    },
+    "authoriser": {
+      "type": "string",
+      "description": "This field indicates the T24 user who authorised the record"
+    },
+    "Company_Id": {
+      "type": "string",
+      "description": "This field indicates the T24 company under which the transaction is performed"
+    },
+    "currNo": {
+      "type": "string",
+      "description": "This field indicates the record version."
+    },
+    "dateTimeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:dateTimeList",
+      "eventName": "dateTimeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "dateTime": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:dateTime",
+          "eventName": "dateTime",
+          "domainName": "IFEvent",
+          "description": "This field indicates the date and time that the record was last committed",
+          "properties": [
+            {
+              "dateTime": {
+                "type": "string",
+                "description": "This field indicates the date and time that the record was last committed"
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "deptCode": {
+      "type": "string",
+      "description": "This field holds the department code of the User who last modified the record"
+    },
+    "descriptionList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:descriptionList",
+      "eventName": "descriptionList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "description": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:description",
+          "eventName": "description",
+          "domainName": "IFEvent",
+          "description": "The field provides description of the sector",
+          "properties": [
+            {
+              "description": {
+                "type": "string",
+                "description": "The field provides description of the sector"
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "inputterList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:inputterList",
+      "eventName": "inputterList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "inputter": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:inputter",
+          "eventName": "inputter",
+          "domainName": "IFEvent",
+          "description": "This field indicates the T24 user who modified the record",
+          "properties": [
+            {
+              "inputter": {
+                "type": "string",
+                "description": "This field indicates the T24 user who modified the record"
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "recordStatus": {
+      "type": "string",
+      "description": "This field holds the current status of the record"
+    },
+    "riskExpoType": {
+      "type": "string",
+      "description": "This field holds specific codes for sectors which have special treatment for risk calculations"
+    },
+    "sectorCode": {
+      "type": "string",
+      "description": "This is the code by which this sector can be identified"
+    },
+    "shortNameList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:shortNameList",
+      "eventName": "shortNameList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "shortName": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:shortName",
+          "eventName": "shortName",
+          "domainName": "IFEvent",
+          "description": "The value of this field provide short name to identify the sector",
+          "properties": [
+            {
+              "shortName": {
+                "type": "string",
+                "description": "The value of this field provide short name to identify the sector"
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

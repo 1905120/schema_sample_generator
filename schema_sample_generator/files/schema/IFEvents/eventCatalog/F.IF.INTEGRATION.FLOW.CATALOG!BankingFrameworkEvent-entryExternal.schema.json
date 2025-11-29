@@ -1,0 +1,938 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:BankingFrameworkEvent-entryExternal",
+  "type": "object",
+  "eventName": "BankingFrameworkEvent-entryExternal",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommonDetails": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommonDetails",
+      "eventName": "eventCommonDetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "eventCommon": {
+          "type": "object",
+          "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+          "eventName": "eventCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": {
+            "application": {
+              "type": "string",
+              "description": ""
+            },
+            "companyId": {
+              "type": "string",
+              "description": ""
+            },
+            "operator": {
+              "type": "string",
+              "description": ""
+            },
+            "today": {
+              "type": "string",
+              "description": ""
+            },
+            "transactionStage": {
+              "type": "string",
+              "description": ""
+            },
+            "eventId": {
+              "type": "string",
+              "description": ""
+            },
+            "creationTime": {
+              "type": "string",
+              "description": ""
+            },
+            "customCommon": {
+              "type": "array",
+              "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+              "eventName": "customCommon",
+              "domainName": "IFEvent",
+              "description": "",
+              "properties": [
+                {
+                  "customCommon": {
+                    "type": "string",
+                    "description": ""
+                  },
+                  "name": {
+                    "type": "string",
+                    "description": ""
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "nofileentrycalcdetailsDetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:nofileentrycalcdetailsDetails",
+      "eventName": "nofileentrycalcdetailsDetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "entryAbsoluteAmt": {
+            "type": "string",
+            "description": ""
+          },
+          "entrySignedAmt": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_Amount": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_CreditDebitIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_StatusCode": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_AdditionalInformationIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_AdditionalEntryInformationList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:Entry_AdditionalEntryInformationList",
+            "eventName": "Entry_AdditionalEntryInformationList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "Entry_AdditionalEntryInformation": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:Entry_AdditionalEntryInformation",
+                "eventName": "Entry_AdditionalEntryInformation",
+                "domainName": "IFEvent",
+                "description": "",
+                "properties": [
+                  {
+                    "Entry_AdditionalEntryInformation": {
+                      "type": "string",
+                      "description": ""
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "Entry_TransactionCodeDomainCode": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_TransactionCodeFamilyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_TransactionCodeProprietaryIssuer": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_TransactionCodeProprietaryCode": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_TransactionCodeSubFamilyCode": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "stmtentryDetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:stmtentryDetails",
+      "eventName": "stmtentryDetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "accountNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "companyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "productCategory": {
+            "type": "string",
+            "description": ""
+          },
+          "positionType": {
+            "type": "string",
+            "description": ""
+          },
+          "exposureDate": {
+            "type": "string",
+            "description": ""
+          },
+          "systemId": {
+            "type": "string",
+            "description": ""
+          },
+          "currency": {
+            "type": "string",
+            "description": ""
+          },
+          "consolKey": {
+            "type": "string",
+            "description": ""
+          },
+          "accountingDate": {
+            "type": "string",
+            "description": ""
+          },
+          "pcPeriodEndGroup": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:pcPeriodEndGroup",
+            "eventName": "pcPeriodEndGroup",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "pcPeriodEnd": {
+                  "type": "string",
+                  "description": ""
+                },
+                "index": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "maskPrint": {
+            "type": "string",
+            "description": ""
+          },
+          "processingDate": {
+            "type": "string",
+            "description": ""
+          },
+          "id": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_AccountServicerReference": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_BookingDate": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_Reference": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_ReversalIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_ValueDate": {
+            "type": "string",
+            "description": ""
+          },
+          "externalSepaIdList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:externalSepaIdList",
+            "eventName": "externalSepaIdList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "externalSepaId": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:externalSepaId",
+                "eventName": "externalSepaId",
+                "domainName": "IFEvent",
+                "description": "",
+                "properties": [
+                  {
+                    "externalSepaId": {
+                      "type": "string",
+                      "description": ""
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "nofileextsepacalcdetailsDetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:nofileextsepacalcdetailsDetails",
+      "eventName": "nofileextsepacalcdetailsDetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "TxnDet_TransactionCodeDomainCodeList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_TransactionCodeDomainCodeList",
+            "eventName": "TxnDet_TransactionCodeDomainCodeList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_TransactionCodeDomainCode": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_TransactionCodeDomainCode",
+                "eventName": "TxnDet_TransactionCodeDomainCode",
+                "domainName": "IFEvent",
+                "description": "",
+                "properties": [
+                  {
+                    "TxnDet_TransactionCodeDomainCode": {
+                      "type": "string",
+                      "description": ""
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "TxnDet_TransactionCodeFamilyCodeList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_TransactionCodeFamilyCodeList",
+            "eventName": "TxnDet_TransactionCodeFamilyCodeList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_TransactionCodeFamilyCode": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_TransactionCodeFamilyCode",
+                "eventName": "TxnDet_TransactionCodeFamilyCode",
+                "domainName": "IFEvent",
+                "description": "",
+                "properties": [
+                  {
+                    "TxnDet_TransactionCodeFamilyCode": {
+                      "type": "string",
+                      "description": ""
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "TxnDet_TransactionCodeSubFamilyCodeList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_TransactionCodeSubFamilyCodeList",
+            "eventName": "TxnDet_TransactionCodeSubFamilyCodeList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_TransactionCodeSubFamilyCode": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_TransactionCodeSubFamilyCode",
+                "eventName": "TxnDet_TransactionCodeSubFamilyCode",
+                "domainName": "IFEvent",
+                "description": "",
+                "properties": [
+                  {
+                    "TxnDet_TransactionCodeSubFamilyCode": {
+                      "type": "string",
+                      "description": ""
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "externalsepadetailsDetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:externalsepadetailsDetails",
+      "eventName": "externalsepadetailsDetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "Batch_CreditDebitIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "Batch_MessageIdentification": {
+            "type": "string",
+            "description": ""
+          },
+          "Batch_NumberOfTransactions": {
+            "type": "string",
+            "description": ""
+          },
+          "Batch_PaymentInformationIdentification": {
+            "type": "string",
+            "description": ""
+          },
+          "Batch_TotalAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "TxnDet_ReferencesMessageIdGroup": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_ReferencesMessageIdGroup",
+            "eventName": "TxnDet_ReferencesMessageIdGroup",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "TxnDet_ReferencesMessageId": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_ReferencesAccountServicerReference": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_ReferencesPaymentInformationId": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_ReferencesInstructionId": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_ReferencesEndToEndId": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_ReferencesTransactionId": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_ReferencesMandateId": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_ReferencesChequeNumber": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_TransactionAmount": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_TransactionCodeProprietaryCode": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_TransactionCodeProprietaryIssuer": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_RelatedPartiesDebtorName": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_RelatedPartiesDebtorCountry": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_RelatedPartiesDebtorAddressLineList": {
+                  "type": "object",
+                  "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_RelatedPartiesDebtorAddressLineList",
+                  "eventName": "TxnDet_RelatedPartiesDebtorAddressLineList",
+                  "domainName": "IFEvent",
+                  "description": "",
+                  "properties": {
+                    "TxnDet_RelatedPartiesDebtorAddressLine": {
+                      "type": "array",
+                      "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_RelatedPartiesDebtorAddressLine",
+                      "eventName": "TxnDet_RelatedPartiesDebtorAddressLine",
+                      "domainName": "IFEvent",
+                      "description": "",
+                      "properties": [
+                        {
+                          "TxnDet_RelatedPartiesDebtorAddressLine": {
+                            "type": "string",
+                            "description": ""
+                          },
+                          "index": {
+                            "type": "string",
+                            "description": ""
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                "TxnDet_RelatedPartiesDebtorBIC": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_RelatedPartiesOrganisationId": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_RelatedPartiesOrganisationIdIssuer": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_RelatedPartiesPrivateIdBirthDate": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_RelatedPartiesPrivateIdProvinceOfBirth": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_RelatedPartiesPrivateIdCityOfBirth": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_RelatedPartiesPrivateIdCountryOfBirth": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_RelatedPartiesPrivateIdOtherId": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_RelatedPartiesPrivateIdIssuer": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_DebtorCountryOfResidence": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_DebtorAccountIBAN": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_DebtorAccountId": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_DebtorAccountCurrency": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_UltimateDebtorName": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_UltimateDebtorCountry": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_UltimateDebtorAddressLineList": {
+                  "type": "object",
+                  "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_UltimateDebtorAddressLineList",
+                  "eventName": "TxnDet_UltimateDebtorAddressLineList",
+                  "domainName": "IFEvent",
+                  "description": "",
+                  "properties": {
+                    "TxnDet_UltimateDebtorAddressLine": {
+                      "type": "array",
+                      "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_UltimateDebtorAddressLine",
+                      "eventName": "TxnDet_UltimateDebtorAddressLine",
+                      "domainName": "IFEvent",
+                      "description": "",
+                      "properties": [
+                        {
+                          "TxnDet_UltimateDebtorAddressLine": {
+                            "type": "string",
+                            "description": ""
+                          },
+                          "index": {
+                            "type": "string",
+                            "description": ""
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                "TxnDet_UltimateDebtorOrgIdBIC": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_UltimateDebtorOrgIdOtherId": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_UltimateDebtorOrgIdIssuer": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_UltimateDebtorBirthDate": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_UltimateDebtorProvinceOfBirth": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_UltimateDebtorCityOfBirth": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_UltimateDebtorCountryOfBirth": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_UltimateDebtorPrivateIdOtherId": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_UltimateDebtorPrivateIdOtherIssuer": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_UltimateDebtorCountryOfResidence": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_CreditorName": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_CreditorCountry": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_CreditorAddressLineList": {
+                  "type": "object",
+                  "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_CreditorAddressLineList",
+                  "eventName": "TxnDet_CreditorAddressLineList",
+                  "domainName": "IFEvent",
+                  "description": "",
+                  "properties": {
+                    "TxnDet_CreditorAddressLine": {
+                      "type": "array",
+                      "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_CreditorAddressLine",
+                      "eventName": "TxnDet_CreditorAddressLine",
+                      "domainName": "IFEvent",
+                      "description": "",
+                      "properties": [
+                        {
+                          "TxnDet_CreditorAddressLine": {
+                            "type": "string",
+                            "description": ""
+                          },
+                          "index": {
+                            "type": "string",
+                            "description": ""
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                "TxnDet_CreditorOrganisationIdBIC": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_CreditorOrganisationIdOtherId": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_CreditorOrganisationIdOtherIssuer": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_CreditorPrivateIdBirthDate": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_CreditorPrivateIdProvinceOfBirth": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_CreditorPrivateIdCityOfBirth": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_CreditorPrivateIdCountryOfBirth": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_CreditorPrivateIdOtherId": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_CreditorPrivateIdOtherIssuer": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_CreditorCountryOfResidence": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_CreditorAccountIBAN": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_CreditorAccountOtherId": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_CreditorAccountCurrency": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_UltimateCreditorName": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_UltimateCreditorCountry": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_UltimateCreditorAddressLineList": {
+                  "type": "object",
+                  "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_UltimateCreditorAddressLineList",
+                  "eventName": "TxnDet_UltimateCreditorAddressLineList",
+                  "domainName": "IFEvent",
+                  "description": "",
+                  "properties": {
+                    "TxnDet_UltimateCreditorAddressLine": {
+                      "type": "array",
+                      "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_UltimateCreditorAddressLine",
+                      "eventName": "TxnDet_UltimateCreditorAddressLine",
+                      "domainName": "IFEvent",
+                      "description": "",
+                      "properties": [
+                        {
+                          "TxnDet_UltimateCreditorAddressLine": {
+                            "type": "string",
+                            "description": ""
+                          },
+                          "index": {
+                            "type": "string",
+                            "description": ""
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                "TxnDet_UltimateCreditorOrganisationIdBIC": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_UltimateCreditorOrganisationIdOtherId": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_UltimateCreditorOrganisationIdOtherIssuer": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_UltimateCreditorPrivateIdBirthDate": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_UltimateCreditorPrivateIdProvinceOfBirth": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_UltimateCreditorPrivateIdCityOfBirth": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_UltimateCreditorPrivateIdCountryOfBirth": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_UltimateCreditorPrivateIdOtherId": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_UltimateCreditorPrivateIdOtherIssuer": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_UltimateCreditorCountryOfResidence": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_DebtorAgentBIC": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_DebtorAgentClearingSystemIdCode": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_DebtorAgentClearingSystemMemberId": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_DebtorAgentName": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_CreditorAgentBIC": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_CreditorAgentClearingSystemIdCode": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_CreditorAgentClearingSystemMemberId": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_CreditorAgentName": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_PurposeCode": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_PurposeProprietary": {
+                  "type": "string",
+                  "description": ""
+                },
+                "TxnDet_RemInfoUnstructuredList": {
+                  "type": "object",
+                  "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_RemInfoUnstructuredList",
+                  "eventName": "TxnDet_RemInfoUnstructuredList",
+                  "domainName": "IFEvent",
+                  "description": "",
+                  "properties": {
+                    "TxnDet_RemInfoUnstructured": {
+                      "type": "array",
+                      "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_RemInfoUnstructured",
+                      "eventName": "TxnDet_RemInfoUnstructured",
+                      "domainName": "IFEvent",
+                      "description": "",
+                      "properties": [
+                        {
+                          "TxnDet_RemInfoUnstructured": {
+                            "type": "string",
+                            "description": ""
+                          },
+                          "index": {
+                            "type": "string",
+                            "description": ""
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                "TxnDet_StructuredCreditReferenceInfoTypeCodeSubGroup": {
+                  "type": "array",
+                  "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_StructuredCreditReferenceInfoTypeCodeSubGroup",
+                  "eventName": "TxnDet_StructuredCreditReferenceInfoTypeCodeSubGroup",
+                  "domainName": "IFEvent",
+                  "description": "",
+                  "properties": [
+                    {
+                      "TxnDet_StructuredCreditReferenceInfoTypeCode": {
+                        "type": "string",
+                        "description": ""
+                      },
+                      "TxnDet_StructuredCreditReferenceInfoTypeProprietary": {
+                        "type": "string",
+                        "description": ""
+                      },
+                      "TxnDet_StructuredCreditReferenceInfoTypeIssuer": {
+                        "type": "string",
+                        "description": ""
+                      },
+                      "TxnDet_StructuredCreditReferenceInfoReference": {
+                        "type": "string",
+                        "description": ""
+                      },
+                      "index": {
+                        "type": "string",
+                        "description": ""
+                      }
+                    }
+                  ]
+                },
+                "TxnDet_AdditionalTransactionInformationList": {
+                  "type": "object",
+                  "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_AdditionalTransactionInformationList",
+                  "eventName": "TxnDet_AdditionalTransactionInformationList",
+                  "domainName": "IFEvent",
+                  "description": "",
+                  "properties": {
+                    "TxnDet_AdditionalTransactionInformation": {
+                      "type": "array",
+                      "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_AdditionalTransactionInformation",
+                      "eventName": "TxnDet_AdditionalTransactionInformation",
+                      "domainName": "IFEvent",
+                      "description": "",
+                      "properties": [
+                        {
+                          "TxnDet_AdditionalTransactionInformation": {
+                            "type": "string",
+                            "description": ""
+                          },
+                          "index": {
+                            "type": "string",
+                            "description": ""
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                "index": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "TxnDet_CreditorTownName": {
+            "type": "string",
+            "description": ""
+          },
+          "TxnDet_DebtorTownName": {
+            "type": "string",
+            "description": ""
+          },
+          "TxnDet_UltimateCreditorTownName": {
+            "type": "string",
+            "description": ""
+          },
+          "TxnDet_UltimateDebtorTownName": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

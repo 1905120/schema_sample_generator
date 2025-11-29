@@ -1,0 +1,1052 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:PaymentSystemEvent-entryPPTax",
+  "type": "object",
+  "eventName": "PaymentSystemEvent-entryPPTax",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommonDetails": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommonDetails",
+      "eventName": "eventCommonDetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "eventCommon": {
+          "type": "object",
+          "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+          "eventName": "eventCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": {
+            "application": {
+              "type": "string",
+              "description": ""
+            },
+            "companyId": {
+              "type": "string",
+              "description": ""
+            },
+            "operator": {
+              "type": "string",
+              "description": ""
+            },
+            "today": {
+              "type": "string",
+              "description": ""
+            },
+            "transactionStage": {
+              "type": "string",
+              "description": ""
+            },
+            "eventId": {
+              "type": "string",
+              "description": ""
+            },
+            "creationTime": {
+              "type": "string",
+              "description": ""
+            },
+            "customCommon": {
+              "type": "array",
+              "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+              "eventName": "customCommon",
+              "domainName": "IFEvent",
+              "description": "",
+              "properties": [
+                {
+                  "customCommon": {
+                    "type": "string",
+                    "description": ""
+                  },
+                  "name": {
+                    "type": "string",
+                    "description": ""
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "nofileentrycalcdetailsDetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:nofileentrycalcdetailsDetails",
+      "eventName": "nofileentrycalcdetailsDetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "entryAbsoluteAmt": {
+            "type": "string",
+            "description": "Entry Details - Absolute Amount"
+          },
+          "entrySignedAmt": {
+            "type": "string",
+            "description": "Entry Details - Signed Amount"
+          },
+          "Entry_Amount": {
+            "type": "string",
+            "description": "Entry Details - Amount"
+          },
+          "Entry_CreditDebitIndicator": {
+            "type": "string",
+            "description": "Entry Details - Credit Debit Indicator"
+          },
+          "Entry_StatusCode": {
+            "type": "string",
+            "description": "Entry Details - Status Code"
+          },
+          "Entry_AdditionalInformationIndicator": {
+            "type": "string",
+            "description": "Entry Details - Additional Information Indicator"
+          },
+          "Entry_AdditionalEntryInformationList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:Entry_AdditionalEntryInformationList",
+            "eventName": "Entry_AdditionalEntryInformationList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "Entry_AdditionalEntryInformation": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:Entry_AdditionalEntryInformation",
+                "eventName": "Entry_AdditionalEntryInformation",
+                "domainName": "IFEvent",
+                "description": "Entry Details - Additional Entry Information",
+                "properties": [
+                  {
+                    "Entry_AdditionalEntryInformation": {
+                      "type": "string",
+                      "description": "Entry Details - Additional Entry Information"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "Entry_TransactionCodeProprietaryIssuer": {
+            "type": "string",
+            "description": "Entry Details -  Transaction Code Proprietary Issuer"
+          },
+          "Entry_TransactionCodeProprietaryCode": {
+            "type": "string",
+            "description": "Entry Details -  Transaction Code Proprietary Code"
+          },
+          "Entry_TransactionCodeFamilyCode": {
+            "type": "string",
+            "description": "Entry Details -  Transaction Code Family Code"
+          },
+          "Entry_TransactionCodeDomainCode": {
+            "type": "string",
+            "description": "Entry Details -  Transaction Code Domain Code"
+          },
+          "Entry_TransactionCodeSubFamilyCode": {
+            "type": "string",
+            "description": "Entry Details -  Transaction Code Sub Family Code"
+          }
+        }
+      ]
+    },
+    "stmtentryDetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:stmtentryDetails",
+      "eventName": "stmtentryDetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "id": {
+            "type": "string",
+            "description": "Entry Details - Id"
+          },
+          "productCategory": {
+            "type": "string",
+            "description": "Entry Details - Product Category"
+          },
+          "positionType": {
+            "type": "string",
+            "description": "Entry Details - Position Type"
+          },
+          "exposureDate": {
+            "type": "string",
+            "description": "Entry Details - Exposure Date"
+          },
+          "systemId": {
+            "type": "string",
+            "description": "Entry Details - System Id"
+          },
+          "currency": {
+            "type": "string",
+            "description": "Entry Details - Currency"
+          },
+          "consolKey": {
+            "type": "string",
+            "description": "Entry Details - Consol Key"
+          },
+          "accountingDate": {
+            "type": "string",
+            "description": "Entry Details - Accounting Date"
+          },
+          "pcPeriodEndGroup": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:pcPeriodEndGroup",
+            "eventName": "pcPeriodEndGroup",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "pcPeriodEnd": {
+                  "type": "string",
+                  "description": "Entry Details - Pc Period End"
+                },
+                "index": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "maskPrint": {
+            "type": "string",
+            "description": "Entry Details - Mask Print"
+          },
+          "processingDate": {
+            "type": "string",
+            "description": "Entry Details - Processing Date"
+          },
+          "accountNumber": {
+            "type": "string",
+            "description": "Entry Details - Account Number"
+          },
+          "coCode": {
+            "type": "string",
+            "description": "Entry Details - Company Code"
+          },
+          "Entry_AccountServicerReference": {
+            "type": "string",
+            "description": "Entry Details - Entry Account Service Reference"
+          },
+          "bookingDate": {
+            "type": "string",
+            "description": "Entry Details - Booking Date"
+          },
+          "Entry_ReversalIndicator": {
+            "type": "string",
+            "description": "Entry Details -  Reversal Indicator"
+          },
+          "Entry_Reference": {
+            "type": "string",
+            "description": "Entry Details -  Reference"
+          },
+          "Entry_ValueDate": {
+            "type": "string",
+            "description": "Entry Details -  Value Date"
+          }
+        }
+      ]
+    },
+    "portransactionDetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:portransactionDetails",
+      "eventName": "portransactionDetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "paymentdirection": {
+            "type": "string",
+            "description": "Transaction Details - Payment Direction"
+          },
+          "batchindicator": {
+            "type": "string",
+            "description": "Transaction Details - Batch Indicator"
+          }
+        }
+      ]
+    },
+    "nofileppcalcdetailsDetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:nofileppcalcdetailsDetails",
+      "eventName": "nofileppcalcdetailsDetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "Batch_MessageIdentification": {
+            "type": "string",
+            "description": "Batch Details - Message Identification"
+          },
+          "Batch_NumberOfTransactions": {
+            "type": "string",
+            "description": "Batch Details - Number Of Transactions"
+          },
+          "Batch_PaymentInformationIdentification": {
+            "type": "string",
+            "description": "Batch Details - Payment Information Identification"
+          },
+          "Batch_TotalAmount": {
+            "type": "string",
+            "description": "Batch Details - Total Amount"
+          },
+          "TxnDet_ChargesAmountList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_ChargesAmountList",
+            "eventName": "TxnDet_ChargesAmountList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_ChargesAmount": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_ChargesAmount",
+                "eventName": "TxnDet_ChargesAmount",
+                "domainName": "IFEvent",
+                "description": "Transaction Details - Charges Amount",
+                "properties": [
+                  {
+                    "TxnDet_ChargesAmount": {
+                      "type": "string",
+                      "description": "Transaction Details - Charges Amount"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "TxnDet_ChargesBearer": {
+            "type": "string",
+            "description": "Transaction Details - Charges Bearer"
+          },
+          "TxnDet_ChargesCreditDebitIndicatorList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_ChargesCreditDebitIndicatorList",
+            "eventName": "TxnDet_ChargesCreditDebitIndicatorList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_ChargesCreditDebitIndicator": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_ChargesCreditDebitIndicator",
+                "eventName": "TxnDet_ChargesCreditDebitIndicator",
+                "domainName": "IFEvent",
+                "description": "Transaction Details - Charges Credit Debit Indicator",
+                "properties": [
+                  {
+                    "TxnDet_ChargesCreditDebitIndicator": {
+                      "type": "string",
+                      "description": "Transaction Details - Charges Credit Debit Indicator"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "TxnDet_ChargesTaxAmount": {
+            "type": "string",
+            "description": "Transaction Details - Charges Tax Amount"
+          },
+          "TxnDet_ReferencesChequeNumber": {
+            "type": "string",
+            "description": "Transaction Details - References Cheque Number"
+          },
+          "TxnDet_CreditorAccountCurrency": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Account Currency"
+          },
+          "TxnDet_CreditorAccountIBAN": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Account IBAN"
+          },
+          "TxnDet_CreditorAccountOtherId": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Account Other Id"
+          },
+          "TxnDet_CreditorAddressLineList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_CreditorAddressLineList",
+            "eventName": "TxnDet_CreditorAddressLineList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_CreditorAddressLine": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_CreditorAddressLine",
+                "eventName": "TxnDet_CreditorAddressLine",
+                "domainName": "IFEvent",
+                "description": "Transaction Details - Creditor Address Line",
+                "properties": [
+                  {
+                    "TxnDet_CreditorAddressLine": {
+                      "type": "string",
+                      "description": "Transaction Details - Creditor Address Line"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "TxnDet_CreditorAgentAddressLineList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_CreditorAgentAddressLineList",
+            "eventName": "TxnDet_CreditorAgentAddressLineList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_CreditorAgentAddressLine": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_CreditorAgentAddressLine",
+                "eventName": "TxnDet_CreditorAgentAddressLine",
+                "domainName": "IFEvent",
+                "description": "Transaction Details - Creditor Agent Address Line",
+                "properties": [
+                  {
+                    "TxnDet_CreditorAgentAddressLine": {
+                      "type": "string",
+                      "description": "Transaction Details - Creditor Agent Address Line"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "TxnDet_CreditorAgentBIC": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Agent BIC"
+          },
+          "TxnDet_CreditorAgentClearingSystemMemberId": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Agent Clearing System Member Id"
+          },
+          "TxnDet_CreditorAgentClearingSystemIdCode": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Agent Clearing System Id Code"
+          },
+          "TxnDet_CreditorAgentCountry": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Agent Country"
+          },
+          "TxnDet_CreditorAgentName": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Agent Name"
+          },
+          "TxnDet_CreditorName": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Name"
+          },
+          "TxnDet_CreditorOrganisationIdBIC": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Organisation Id BIC"
+          },
+          "TxnDet_CreditorOrganisationIdOtherSchemeNameCode": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Organisation Id Other Scheme Name Code"
+          },
+          "TxnDet_CreditorOrganisationIdOtherSchemeNameProprietary": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Organisation Id Other Scheme Name Proprietary"
+          },
+          "TxnDet_CreditorOrganisationIdOtherId": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Organisation Id Other Id"
+          },
+          "TxnDet_CreditorOrganisationIdOtherIssuer": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Organisation Id Issuer"
+          },
+          "TxnDet_CreditorPrivateIdCityOfBirth": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Private Id City Of Birth"
+          },
+          "TxnDet_CreditorPrivateIdCountryOfBirth": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Private Id Country Of Birth"
+          },
+          "TxnDet_CreditorPrivateIdBirthDate": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Private Id Birth Date"
+          },
+          "TxnDet_CreditorPrivateIdProvinceOfBirth": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Private Id Province Of Birth"
+          },
+          "TxnDet_CreditorPrivateIdOtherSchemeNameCode": {
+            "type": "string",
+            "description": "Transaction Details -  Creditor Private Id Other Scheme Name Code"
+          },
+          "TxnDet_CreditorPrivateIdOtherSchemeNameProprietary": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Private Id Other Scheme Name Proprietary"
+          },
+          "TxnDet_CreditorPrivateIdOtherId": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Private Id Other Id"
+          },
+          "TxnDet_CreditorPrivateIdOtherIssuer": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Private Id Other Issuer"
+          },
+          "TxnDet_CreditorCountryOfResidence": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Country Of Residence"
+          },
+          "TxnDet_DebtorAccountCurrency": {
+            "type": "string",
+            "description": "Transaction Details - Debtor Account Currency"
+          },
+          "TxnDet_DebtorAccountId": {
+            "type": "string",
+            "description": "Transaction Details - Debtor Account Id"
+          },
+          "TxnDet_RelatedPartiesDebtorAddressLineList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_RelatedPartiesDebtorAddressLineList",
+            "eventName": "TxnDet_RelatedPartiesDebtorAddressLineList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_RelatedPartiesDebtorAddressLine": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_RelatedPartiesDebtorAddressLine",
+                "eventName": "TxnDet_RelatedPartiesDebtorAddressLine",
+                "domainName": "IFEvent",
+                "description": "Transaction Details - Related Parties Debtor Address Line",
+                "properties": [
+                  {
+                    "TxnDet_RelatedPartiesDebtorAddressLine": {
+                      "type": "string",
+                      "description": "Transaction Details - Related Parties Debtor Address Line"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "TxnDet_DebtorAgentBIC": {
+            "type": "string",
+            "description": "Transaction Details - Debtor Agent BIC"
+          },
+          "TxnDet_DebtorAgentClearingSystemMemberId": {
+            "type": "string",
+            "description": "Transaction Details - Debtor Agent Clearing System Member Id"
+          },
+          "TxnDet_DebtorAgentClearingSystemIdCode": {
+            "type": "string",
+            "description": "Transaction Details - Debtor Agent Clearing System Id Code"
+          },
+          "TxnDet_DebtorAgentName": {
+            "type": "string",
+            "description": "Transaction Details - Debtor Agent Name"
+          },
+          "TxnDet_RelatedPartiesDebtorCountry": {
+            "type": "string",
+            "description": "Transaction Details - Related Parties Debtor Country"
+          },
+          "TxnDet_DebtorAccountIBAN": {
+            "type": "string",
+            "description": "Transaction Details - Debtor Account IBAN"
+          },
+          "TxnDet_RelatedPartiesDebtorName": {
+            "type": "string",
+            "description": "Transaction Details - Related Parties Debtor Name"
+          },
+          "TxnDet_RelatedPartiesDebtorBIC": {
+            "type": "string",
+            "description": "Transaction Details - Related Parties Debtor BIC"
+          },
+          "TxnDet_RelatedPartiesOrganisationId": {
+            "type": "string",
+            "description": "Transaction Details -  Related Parties Organisation Id"
+          },
+          "TxnDet_RelatedPartiesOrganisationIdIssuer": {
+            "type": "string",
+            "description": "Transaction Details - Related Parties Organisation Id Issuer"
+          },
+          "TxnDet_RelatedPartiesPrivateIdCityOfBirth": {
+            "type": "string",
+            "description": "Transaction Details - Related Parties Private Id City Of Birth"
+          },
+          "TxnDet_RelatedPartiesPrivateIdCountryOfBirth": {
+            "type": "string",
+            "description": "Transaction Details - Related Parties Private Id Country Of Birth"
+          },
+          "TxnDet_RelatedPartiesPrivateIdBirthDate": {
+            "type": "string",
+            "description": "Transaction Details -  Related Parties Private Id Birth Date"
+          },
+          "TxnDet_RelatedPartiesPrivateIdProvinceOfBirth": {
+            "type": "string",
+            "description": "Transaction Details - Related Parties Private Id Province Of Birth"
+          },
+          "TxnDet_RelatedPartiesPrivateIdOtherId": {
+            "type": "string",
+            "description": "Transaction Details - Related Parties Private Id Other Id"
+          },
+          "TxnDet_RelatedPartiesPrivateIdIssuer": {
+            "type": "string",
+            "description": "Transaction Details - Related Parties Private Id Issuer"
+          },
+          "TxnDet_RelatedPartiesPrivateIdSchemeNameCode": {
+            "type": "string",
+            "description": "Transaction Details - Related Parties Private Id Scheme Name Code"
+          },
+          "TxnDet_RelatedPartiesPrivateIdSchemeNameProprietary": {
+            "type": "string",
+            "description": "Transaction Details - Related Parties Private Id Scheme Name Proprietary"
+          },
+          "TxnDet_DebtorCountryOfResidence": {
+            "type": "string",
+            "description": "Transaction Details - Debtor Country Of Residence"
+          },
+          "TxnDet_RelatedPartiesSchemeNameCode": {
+            "type": "string",
+            "description": "Transaction Details - Related Parties Scheme Name Code"
+          },
+          "TxnDet_ReferencesEndToEndId": {
+            "type": "string",
+            "description": "Transaction Details - References End To End Id"
+          },
+          "TxnDet_CurrencyExchangeRate": {
+            "type": "string",
+            "description": "Transaction Details - Currency Exchange Rate"
+          },
+          "TxnDet_InstructedAmount": {
+            "type": "string",
+            "description": "Transaction Details - Instructed Amount"
+          },
+          "TxnDet_ReferencesInstructionId": {
+            "type": "string",
+            "description": "Transaction Details - References Instruction Id"
+          },
+          "TxnDet_ReferencesMandateId": {
+            "type": "string",
+            "description": "Transaction Details - References Mandate Id"
+          },
+          "TxnDet_ReferencesPaymentInformationId": {
+            "type": "string",
+            "description": "Transaction Details -  References Payment Information Id"
+          },
+          "TxnDet_PurposeCode": {
+            "type": "string",
+            "description": "Transaction Details - Purpose Code"
+          },
+          "TxnDet_PurposeProprietary": {
+            "type": "string",
+            "description": "Transaction Details - Purpose Proprietary"
+          },
+          "TxnDet_RemInfoUnstructured": {
+            "type": "string",
+            "description": "Transaction Details - Remmitance Information Unstructured"
+          },
+          "TxnDet_CurrencyExchangeSourceCurrency": {
+            "type": "string",
+            "description": "Transaction Details - Currency Exchange Source Currency"
+          },
+          "TxnDet_CurrencyExchangeTargetCurrency": {
+            "type": "string",
+            "description": "Transaction Details - Currency Exchange Target Currency"
+          },
+          "TxnDet_TransactionAmount": {
+            "type": "string",
+            "description": "Transaction Details - Transaction Amount"
+          },
+          "TxnDet_ReferencesTransactionId": {
+            "type": "string",
+            "description": "Transaction Details - References Transaction Id"
+          },
+          "TxnDet_TransactionCodeDomainCode": {
+            "type": "string",
+            "description": "Transaction Details - Transaction Code Domain Code"
+          },
+          "TxnDet_TransactionCodeFamilyCode": {
+            "type": "string",
+            "description": "Transaction Details - Transaction Code Family Code"
+          },
+          "TxnDet_TransactionCodeSubFamilyCode": {
+            "type": "string",
+            "description": "Transaction Details - Transaction Code Sub Family Code"
+          },
+          "TxnDet_UltimateCreditorAddressLineList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_UltimateCreditorAddressLineList",
+            "eventName": "TxnDet_UltimateCreditorAddressLineList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_UltimateCreditorAddressLine": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_UltimateCreditorAddressLine",
+                "eventName": "TxnDet_UltimateCreditorAddressLine",
+                "domainName": "IFEvent",
+                "description": "Transaction Details - Ultimate CreditorAddress Line",
+                "properties": [
+                  {
+                    "TxnDet_UltimateCreditorAddressLine": {
+                      "type": "string",
+                      "description": "Transaction Details - Ultimate CreditorAddress Line"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "TxnDet_UltimateCreditorCountry": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Creditor Country"
+          },
+          "TxnDet_UltimateCreditorCountryOfResidence": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Creditor Country Of Residence"
+          },
+          "TxnDet_UltimateCreditorName": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Creditor Name"
+          },
+          "TxnDet_UltimateCreditorOrganisationIdBIC": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Creditor Organisation Id BIC"
+          },
+          "TxnDet_UltimateCreditorOrganisationIdOtherId": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Creditor Organisation Id Other Id"
+          },
+          "TxnDet_UltimateCreditorOrganisationIdOtherSchemeNameCode": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Creditor Organisation Id Other Scheme Name Code"
+          },
+          "TxnDet_UltimateCreditorOrganisationIdOtherSchemeNameProprietary": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Creditor Organisation Id Other Scheme Name Proprietary"
+          },
+          "TxnDet_UltimateCreditorOrganisationIdOtherIssuer": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Creditor Organisation Id Other Issuer"
+          },
+          "TxnDet_UltimateCreditorPrivateIdBirthDate": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Creditor Private Id Birth Date"
+          },
+          "TxnDet_UltimateCreditorPrivateIdCityOfBirth": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Creditor Private Id City Of Birth"
+          },
+          "TxnDet_UltimateCreditorPrivateIdCountryOfBirth": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Creditor Private Id Country Of Birth"
+          },
+          "TxnDet_UltimateCreditorPrivateIdOtherId": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Creditor Private Id Other Id"
+          },
+          "TxnDet_UltimateCreditorPrivateIdOtherIssuer": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Creditor Private Id Other Issuer"
+          },
+          "TxnDet_UltimateCreditorPrivateIdProvinceOfBirth": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Creditor Private Id Province Of Birth"
+          },
+          "TxnDet_UltimateCreditorPrivateIdSchemeNameCode": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Creditor PrivateId Scheme Name Code"
+          },
+          "TxnDet_UltimateCreditorPrivateIdSchemeNameProprietary": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Creditor Private Id Scheme Name Proprietary"
+          },
+          "TxnDet_UltimateDebtorAddressLineList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_UltimateDebtorAddressLineList",
+            "eventName": "TxnDet_UltimateDebtorAddressLineList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_UltimateDebtorAddressLine": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_UltimateDebtorAddressLine",
+                "eventName": "TxnDet_UltimateDebtorAddressLine",
+                "domainName": "IFEvent",
+                "description": "Transaction Details - Ultimate Debtor Address Line",
+                "properties": [
+                  {
+                    "TxnDet_UltimateDebtorAddressLine": {
+                      "type": "string",
+                      "description": "Transaction Details - Ultimate Debtor Address Line"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "TxnDet_UltimateDebtorCountry": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Debtor Country"
+          },
+          "TxnDet_UltimateDebtorCountryOfResidence": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Debtor Country Of Residence"
+          },
+          "TxnDet_UltimateDebtorName": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Debtor Name"
+          },
+          "TxnDet_UltimateDebtorOrgIdBIC": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Debtor Organisation Id BIC"
+          },
+          "TxnDet_UltimateDebtorOrgIdOtherId": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Debtor Org Id Other Id"
+          },
+          "TxnDet_UltimateDebtorOrgIdIssuer": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Debtor Org Id Issuer"
+          },
+          "TxnDet_UltimateDebtorOrgIdSchemeNameCode": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Debtor Org Id Scheme Name Code"
+          },
+          "TxnDet_UltimateDebtorOrgIdSchemeNameProprietary": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Debtor Org Id Scheme Name Proprietary"
+          },
+          "TxnDet_UltimateDebtorBirthDate": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Debtor Birth Date"
+          },
+          "TxnDet_UltimateDebtorCityOfBirth": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Debtor City Of Birth"
+          },
+          "TxnDet_UltimateDebtorCountryOfBirth": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Debtor Country Of Birth"
+          },
+          "TxnDet_UltimateDebtorPrivateIdOtherId": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Debtor Private Id Other Id"
+          },
+          "TxnDet_UltimateDebtorPrivateIdOtherIssuer": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Debtor Private Id Other Issuer"
+          },
+          "TxnDet_UltimateDebtorProvinceOfBirth": {
+            "type": "string",
+            "description": "Transaction Details -  Ultimate Debtor Province Of Birth"
+          },
+          "TxnDet_UltimateDebtorPrivateIdSchemeNameCode": {
+            "type": "string",
+            "description": "Transaction Details -  Ultimate Debtor Private Id Scheme Name Code"
+          },
+          "TxnDet_UltimateDebtorPrivateIdSchemeNameProprietary": {
+            "type": "string",
+            "description": "Transaction Details - Ultimate Debtor Private Id Scheme Name Proprietary"
+          },
+          "TxnDet_CurrencyExchangeUnitCurrency": {
+            "type": "string",
+            "description": "Transaction Details - Currency Exchange Unit Currency"
+          },
+          "TxnDet_ReferencesMessageId": {
+            "type": "string",
+            "description": "Transaction Details - References Message Id"
+          },
+          "TxnDet_ReferencesAccountServicerReference": {
+            "type": "string",
+            "description": "Transaction Details - References Account Servicer Reference"
+          },
+          "TxnDet_ReturnInfoReasonCode": {
+            "type": "string",
+            "description": "Transaction Details - Return Info Reason Code"
+          },
+          "TxnDet_ReturnInfoAdditionalInformation": {
+            "type": "string",
+            "description": "Transaction Details - Return Info Additional Information"
+          },
+          "TxnDet_StructuredCreditReferenceInfoTypeCode": {
+            "type": "string",
+            "description": "Transaction Details - Structured Credit Reference Info Type Code"
+          },
+          "TxnDet_StructuredCreditReferenceInfoTypeIssuer": {
+            "type": "string",
+            "description": "Transaction Details - Structured Credit Reference Info Type Issuer"
+          },
+          "TxnDet_StructuredCreditReferenceInfoReference": {
+            "type": "string",
+            "description": "Transaction Details - Structured Credit Reference Info Reference"
+          },
+          "TxnDet_StructuredCreditReferenceInfoTypeProprietary": {
+            "type": "string",
+            "description": "Transaction Details - Structured Credit Reference Info Type Proprietary"
+          },
+          "TxnDet_StructuredAdditionalRemittanceInformationList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_StructuredAdditionalRemittanceInformationList",
+            "eventName": "TxnDet_StructuredAdditionalRemittanceInformationList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_StructuredAdditionalRemittanceInformation": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_StructuredAdditionalRemittanceInformation",
+                "eventName": "TxnDet_StructuredAdditionalRemittanceInformation",
+                "domainName": "IFEvent",
+                "description": "Transaction Details - Structured Additional Remittance Information",
+                "properties": [
+                  {
+                    "TxnDet_StructuredAdditionalRemittanceInformation": {
+                      "type": "string",
+                      "description": "Transaction Details - Structured Additional Remittance Information"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "TxnDet_SwiftTxnTypeCode": {
+            "type": "string",
+            "description": "Transaction Details - Swift Transaction Type Code"
+          },
+          "TxnDet_RelatedPartiesSchemeNameProprietary": {
+            "type": "string",
+            "description": "Transaction Details - Related Parties Scheme Name Proprietary"
+          },
+          "TxnDet_CreditorAccountTypeProprietary": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Account Type Proprietary"
+          },
+          "TxnDet_CreditorAccountIdSchemeNameCode": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Account Id Scheme Name Code"
+          },
+          "TxnDet_CreditorAccountIdSchemeNameProprietary": {
+            "type": "string",
+            "description": "Transaction Details - Creditor Account Id Scheme Name Proprietary"
+          },
+          "TxnDet_MessageData": {
+            "type": "string",
+            "description": "Transaction Details - Message Data"
+          },
+          "TxnDet_FeeDescriptionList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_FeeDescriptionList",
+            "eventName": "TxnDet_FeeDescriptionList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_FeeDescription": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_FeeDescription",
+                "eventName": "TxnDet_FeeDescription",
+                "domainName": "IFEvent",
+                "description": "Transaction Details - Fee Description",
+                "properties": [
+                  {
+                    "TxnDet_FeeDescription": {
+                      "type": "string",
+                      "description": "Transaction Details - Fee Description"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "TxnDet_TypeOfChargeList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_TypeOfChargeList",
+            "eventName": "TxnDet_TypeOfChargeList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_TypeOfCharge": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_TypeOfCharge",
+                "eventName": "TxnDet_TypeOfCharge",
+                "domainName": "IFEvent",
+                "description": "Transaction Details - Type Of Charge",
+                "properties": [
+                  {
+                    "TxnDet_TypeOfCharge": {
+                      "type": "string",
+                      "description": "Transaction Details - Type Of Charge"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "TxnDet_ChargeAmountFeeCurrencyList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_ChargeAmountFeeCurrencyList",
+            "eventName": "TxnDet_ChargeAmountFeeCurrencyList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_ChargeAmountFeeCurrency": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_ChargeAmountFeeCurrency",
+                "eventName": "TxnDet_ChargeAmountFeeCurrency",
+                "domainName": "IFEvent",
+                "description": "Transaction Details - Charge Amount Fee Currency",
+                "properties": [
+                  {
+                    "TxnDet_ChargeAmountFeeCurrency": {
+                      "type": "string",
+                      "description": "Transaction Details - Charge Amount Fee Currency"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

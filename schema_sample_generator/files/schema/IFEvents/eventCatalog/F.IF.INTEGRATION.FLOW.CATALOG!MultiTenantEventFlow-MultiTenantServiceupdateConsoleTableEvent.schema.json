@@ -1,0 +1,128 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:MultiTenantEventFlow-MultiTenantServiceupdateConsoleTableEvent",
+  "type": "object",
+  "eventName": "MultiTenantEventFlow-MultiTenantServiceupdateConsoleTableEvent",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {}
+    },
+    "tenantdetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:tenantdetails",
+      "eventName": "tenantdetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "targetRecordId": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:targetRecordId",
+            "eventName": "targetRecordId",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "tenantgroupid": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:tenantgroupid",
+      "eventName": "tenantgroupid",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "tenanttypecheck": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:tenanttypecheck",
+      "eventName": "tenanttypecheck",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "tenantcontactdetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:tenantcontactdetails",
+      "eventName": "tenantcontactdetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "contactType": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:contactType",
+            "eventName": "contactType",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "messageformat": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:messageformat",
+      "eventName": "messageformat",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {}
+      ]
+    },
+    "otherdetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:otherdetails",
+      "eventName": "otherdetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {}
+      ]
+    },
+    "ofsload": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ofsload",
+      "eventName": "ofsload",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "response": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:response",
+      "eventName": "response",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {}
+      ]
+    }
+  }
+}

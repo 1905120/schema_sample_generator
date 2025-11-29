@@ -1,0 +1,381 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:AUBPAYBillerManagementIFExitPoints-BillerRequestFlow",
+  "type": "object",
+  "eventName": "AUBPAYBillerManagementIFExitPoints-BillerRequestFlow",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "id": {
+      "type": "string",
+      "description": ""
+    },
+    "requestType": {
+      "type": "string",
+      "description": ""
+    },
+    "billerShortName": {
+      "type": "string",
+      "description": ""
+    },
+    "billerLongName": {
+      "type": "string",
+      "description": ""
+    },
+    "mastBillerInd": {
+      "type": "string",
+      "description": ""
+    },
+    "mastBillerCode": {
+      "type": "string",
+      "description": ""
+    },
+    "billerInstCode": {
+      "type": "string",
+      "description": ""
+    },
+    "paymentMethodGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:paymentMethodGroup",
+      "eventName": "paymentMethodGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "paymentMethod": {
+            "type": "string",
+            "description": ""
+          },
+          "maxAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "minAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "custRefName": {
+      "type": "string",
+      "description": ""
+    },
+    "custRefLocation": {
+      "type": "string",
+      "description": ""
+    },
+    "validLengthList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:validLengthList",
+      "eventName": "validLengthList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "validLength": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:validLength",
+          "eventName": "validLength",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "validLength": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "crnPositionGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:crnPositionGroup",
+      "eventName": "crnPositionGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "crnPosition": {
+            "type": "string",
+            "description": ""
+          },
+          "fixedValue": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "varCrnInd": {
+      "type": "string",
+      "description": ""
+    },
+    "valRuleName": {
+      "type": "string",
+      "description": ""
+    },
+    "customChkDigitRule": {
+      "type": "string",
+      "description": ""
+    },
+    "chkDigitRuleName": {
+      "type": "string",
+      "description": ""
+    },
+    "chkDigitLength": {
+      "type": "string",
+      "description": ""
+    },
+    "customCrnPositionGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:customCrnPositionGroup",
+      "eventName": "customCrnPositionGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "customCrnPosition": {
+            "type": "string",
+            "description": ""
+          },
+          "customCrnWeight": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "startFrom": {
+      "type": "string",
+      "description": ""
+    },
+    "addResultDigits": {
+      "type": "string",
+      "description": ""
+    },
+    "divideResultBy": {
+      "type": "string",
+      "description": ""
+    },
+    "subtractResultFrom": {
+      "type": "string",
+      "description": ""
+    },
+    "keepZero": {
+      "type": "string",
+      "description": ""
+    },
+    "activationDate": {
+      "type": "string",
+      "description": ""
+    },
+    "publishBmfImmediate": {
+      "type": "string",
+      "description": ""
+    },
+    "anzsicIndustryCode": {
+      "type": "string",
+      "description": ""
+    },
+    "clientId": {
+      "type": "string",
+      "description": ""
+    },
+    "requestStatus": {
+      "type": "string",
+      "description": ""
+    },
+    "closureReason": {
+      "type": "string",
+      "description": ""
+    },
+    "billerStatus": {
+      "type": "string",
+      "description": ""
+    },
+    "overrideList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:overrideList",
+      "eventName": "overrideList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "override": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:override",
+          "eventName": "override",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "override": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "recordStatus": {
+      "type": "string",
+      "description": ""
+    },
+    "currNo": {
+      "type": "string",
+      "description": ""
+    },
+    "inputterList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:inputterList",
+      "eventName": "inputterList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "inputter": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:inputter",
+          "eventName": "inputter",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "inputter": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "dateTimeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:dateTimeList",
+      "eventName": "dateTimeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "dateTime": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:dateTime",
+          "eventName": "dateTime",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "dateTime": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "authoriser": {
+      "type": "string",
+      "description": ""
+    },
+    "coCode": {
+      "type": "string",
+      "description": ""
+    },
+    "deptCode": {
+      "type": "string",
+      "description": ""
+    },
+    "auditorCode": {
+      "type": "string",
+      "description": ""
+    },
+    "auditDateTime": {
+      "type": "string",
+      "description": ""
+    }
+  }
+}

@@ -1,0 +1,197 @@
+{
+    "$id": "",
+    "$schema": "",
+    "description": "Event for amendment of Limit product",
+    "type": "object",
+    "domainName": "holdings",
+    "eventName": "creditLimits.updateLimitProduct.productUpdated",
+    "required": [
+       "specversion",
+       "type",
+       "source",
+       "subject",
+       "id",
+       "data"
+    ],
+    "properties": {
+        "specversion": {
+            "type": "string",
+            "description": "Specifies the version of the CloudEvents specification"
+        },
+        "type": {
+            "type": "string",
+            "description": "Describe the type of event"
+        },
+        "subject": {
+            "type": "string"
+        },
+        "source": {
+            "type": "string",
+            "description": "Specifies the Event Source"
+        },
+        "id": {
+            "type": "string",
+            "description": "The unique event identifier"
+        },
+        "time": {
+            "type": "string",
+            "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+            "description": "The timestamp of when the occurrence happened"
+        },
+        "correlationid": {
+            "type": "string",
+            "description": "UUID Message id of the event which caused this event"
+        },
+        "serviceid": {
+            "type": "string",
+            "description": "Additional information about the client application"
+        },
+        "channelid": {
+            "type": "string",
+            "description": "Optional identifier applicable for channel requests"
+        },
+        "organizationid": {
+            "type": "string"
+        },
+        "tenantid": {
+            "type": "string"
+        },
+        "businesskey": {
+            "type": "string"
+        },
+        "sequenceno": {
+            "type": "integer"
+        },      
+        "authorization": {
+            "type": "string"
+        },
+        "customfilterid": {
+            "type": "string"
+        },
+        "operationinstanceid": {
+            "type": "string"
+        },
+        "sequenceinstanceid": {
+            "type": "string"
+        },
+        "priority": {
+            "type": "integer"
+        },
+        "data": {
+            "type": "object",
+            "id": "urn:jsonschema:creditLimitsupdateLimitProductproductUpdated",
+            "properties": { 
+                "productId": {
+                  "type": "string",
+                  "description": "Contains the unique identifier of the product, e.g. the product id of the arrangement account."
+                },
+                "companyCode": {
+                  "type": "string",
+                  "description": "The identifier of the underlying Entity/Company/Branch."
+                },
+                "productName": {
+                  "type": "string",
+                  "description": "Product name of the bank for this account, proprietary definition."
+                },
+                "productDescription": {
+                  "type": "string",
+                  "description": "Indicates the description of the Product"
+                },
+                "nonRevolving": {
+                  "type": "string",
+                  "description": "Indicates whether the nature of limit product is revolving or non revolving."
+                },
+                "limitProductType": {
+                  "type": "string",
+                  "description": "Identifies the nature of limit product and where this could be linked to a Foreign Exchange, Account or one that allows Time Bands definition."
+                },
+                "productLevel": {
+                  "type": "string",
+                  "description": "Indicates the type of limit to be created in product hierarchy structure."
+                },
+                "exposurePercentage": {
+                  "type": "string",
+                  "description": "Indicates the percentage for each transaction movement that is to be monitored against the limit amount."
+                },
+                "mnemonic": {
+                  "type": "string",
+                  "description": "Shortcut code for referring an Entity/Company/Branch."
+                },
+                "globalStructure": {
+                  "type": "string",
+                  "description": "Indicates whether the limit is under global product structure."
+                },
+                "childProducts": {
+                    "type": "array",
+                    "description": "Indicates the child product reference that is the child to the current product.",
+                    "items": { 
+                       "id": "urn:jsonschema:ChildProducts",
+                        "properties": {
+                            "childProductId": {
+                              "type": "string",
+                              "description": "Identifier of the Limit product that is child to the current product"
+                            }
+                        }
+                    }
+                },
+                "allowBufferLimit": {
+                  "type": "string",
+                  "description": "Indicates whether buffer limit is allowed at the limit product levels."
+                },
+                "sharedProductStructure": {
+                  "type": "string",
+                  "description": "Indicate whether the limit product is under a shared limit structure or not."
+                },
+                "parentProduct": {
+                  "type": "string",
+                  "description": "Contains the parent product name."
+                },
+                "childProductLevel": {
+                  "type": "string",
+                  "description": "Indicates the no of sub product levels can be defined"
+                },
+                "systemId": {
+                  "type": "string",
+                  "description": "System ID of the originating transaction"
+                },
+                "sourceSystemDate": {
+                  "type": "string",
+                  "description": "Indicates the date on which transaction is created in the current backend system."
+                },
+                "sourceSystem": {
+                  "type": "string",
+                  "description": "Specifies an alternative short name to refer the current backend system"
+                },
+                "intradayAllowed": {
+                  "type": "string",
+                  "description": "Indicates whether the credit limits are allowed to hold intraday limit amount details"
+                },
+                "startTime": {
+                  "type": "string",
+                  "description": "Contains the time job was started"
+                },
+                "endTime": {
+                  "type": "string",
+                  "description": "Contains the time the job  ended."
+                },
+                "exchangeRateType": {
+                  "type": "string",
+                  "description": "Indicates the exchange rate type to be used during revaluation process. Allowed values are BUY-BUY, BUY-SEL, BUY-MID, SEL-BUY, SEL-SEL, SEL-MID, MID-BUY, MID-SEL and MID-MID"
+                },
+                "allowedSubAllocationProducts": {
+                    "type": "array",
+                    "description": "Indicates the limit products that allows sub allocation of limits. Limit products can be retrieved using the endpoint - /holdings/creditLimits/products",
+                    "items": { 
+                       "id": "urn:jsonschema:AllowedSubAllocationProducts",
+                        "properties": {
+                            "allowedSubAllocationProduct": {
+                              "type": "string",
+                              "description": "Indicates the limit products that allows sub allocation of limits. Limit products can be retrieved using the endpoint - /holdings/creditLimits/products"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

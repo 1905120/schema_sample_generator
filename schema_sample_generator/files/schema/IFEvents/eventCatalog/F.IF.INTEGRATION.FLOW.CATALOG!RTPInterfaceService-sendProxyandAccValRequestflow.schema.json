@@ -1,0 +1,99 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:RTPInterfaceService-sendProxyandAccValRequestflow",
+  "type": "object",
+  "eventName": "RTPInterfaceService-sendProxyandAccValRequestflow",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "irequestdetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:irequestdetails",
+      "eventName": "irequestdetails",
+      "domainName": "IFEvent",
+      "description": "RTP Request Details",
+      "properties": [
+        {
+          "transactionReference": {
+            "type": "string",
+            "description": ""
+          },
+          "companyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "debitAccount": {
+            "type": "string",
+            "description": ""
+          },
+          "proxyId": {
+            "type": "string",
+            "description": ""
+          },
+          "creditAccount": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorId": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

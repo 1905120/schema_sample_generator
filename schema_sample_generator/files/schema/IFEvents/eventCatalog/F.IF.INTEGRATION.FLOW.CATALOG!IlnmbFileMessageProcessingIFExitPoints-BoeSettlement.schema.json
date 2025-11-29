@@ -1,0 +1,229 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:IlnmbFileMessageProcessingIFExitPoints-BoeSettlement",
+  "type": "object",
+  "eventName": "IlnmbFileMessageProcessingIFExitPoints-BoeSettlement",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "portOfDischarge": {
+      "type": "string",
+      "description": ""
+    },
+    "billOfEntryDate": {
+      "type": "string",
+      "description": ""
+    },
+    "IECode": {
+      "type": "string",
+      "description": ""
+    },
+    "ADCode": {
+      "type": "string",
+      "description": ""
+    },
+    "billClosureIndicator": {
+      "type": "string",
+      "description": ""
+    },
+    "invoiceSerialNoGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:invoiceSerialNoGroup",
+      "eventName": "invoiceSerialNoGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "invoiceSerialNo": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "billOfEntryNumber": {
+      "type": "string",
+      "description": ""
+    },
+    "recordIndicator": {
+      "type": "string",
+      "description": ""
+    },
+    "invoiceNoGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:invoiceNoGroup",
+      "eventName": "invoiceNoGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "invoiceNo": {
+            "type": "string",
+            "description": ""
+          },
+          "invoiceAmtlc": {
+            "type": "string",
+            "description": ""
+          },
+          "outwardReferenceNumberSubGroup": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:outwardReferenceNumberSubGroup",
+            "eventName": "outwardReferenceNumberSubGroup",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "outwardReferenceNumber": {
+                  "type": "string",
+                  "description": ""
+                },
+                "invoiceAmt": {
+                  "type": "string",
+                  "description": ""
+                },
+                "paymentReferenceNumber": {
+                  "type": "string",
+                  "description": ""
+                },
+                "index": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "paymentPartyGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:paymentPartyGroup",
+      "eventName": "paymentPartyGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "paymentPartySubGroup": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:paymentPartySubGroup",
+            "eventName": "paymentPartySubGroup",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "paymentParty": {
+                  "type": "string",
+                  "description": ""
+                },
+                "index": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "remittanceCurrencyGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:remittanceCurrencyGroup",
+      "eventName": "remittanceCurrencyGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "remittanceCurrencySubGroup": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:remittanceCurrencySubGroup",
+            "eventName": "remittanceCurrencySubGroup",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "remittanceCurrency": {
+                  "type": "string",
+                  "description": ""
+                },
+                "index": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:ResponseService-emitDelRespAlertFlow",
+  "type": "object",
+  "eventName": "ResponseService-emitDelRespAlertFlow",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "ideliveryrespalert": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ideliveryrespalert",
+      "eventName": "ideliveryrespalert",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "ResponseId": {
+            "type": "string",
+            "description": ""
+          },
+          "ResponseSenderRef": {
+            "type": "string",
+            "description": ""
+          },
+          "ResponseType": {
+            "type": "string",
+            "description": ""
+          },
+          "ResponseClass": {
+            "type": "string",
+            "description": ""
+          },
+          "ResponseSource": {
+            "type": "string",
+            "description": ""
+          },
+          "ErrorCodes": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:ErrorCodes",
+            "eventName": "ErrorCodes",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "ErrorDescription": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:ErrorDescription",
+            "eventName": "ErrorDescription",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "OrigRequestRef": {
+            "type": "string",
+            "description": ""
+          },
+          "OrigTransactionRef": {
+            "type": "string",
+            "description": ""
+          },
+          "OrigBulkRef": {
+            "type": "string",
+            "description": ""
+          },
+          "OrigMessageType": {
+            "type": "string",
+            "description": ""
+          },
+          "ResponseMsg": {
+            "type": "string",
+            "description": ""
+          },
+          "ResponseStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "DeOHeaderId": {
+            "type": "string",
+            "description": ""
+          },
+          "Comments": {
+            "type": "string",
+            "description": ""
+          },
+          "ResponseApplication": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

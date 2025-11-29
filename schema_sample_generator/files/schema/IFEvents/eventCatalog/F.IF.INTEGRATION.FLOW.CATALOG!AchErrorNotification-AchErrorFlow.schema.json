@@ -1,0 +1,116 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:AchErrorNotification-AchErrorFlow",
+  "type": "object",
+  "eventName": "AchErrorNotification-AchErrorFlow",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "id": {
+      "type": "string",
+      "description": "Unique transaction reference"
+    },
+    "fileId": {
+      "type": "string",
+      "description": "@id of ACH file"
+    },
+    "fileName": {
+      "type": "string",
+      "description": "Name of the ACH file which is loaded."
+    },
+    "logDate": {
+      "type": "string",
+      "description": "Date recorded during error messages logged."
+    },
+    "logTime": {
+      "type": "string",
+      "description": "Date time recorded during error messages logged."
+    },
+    "remarksList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:remarksList",
+      "eventName": "remarksList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "remarks": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:remarks",
+          "eventName": "remarks",
+          "domainName": "IFEvent",
+          "description": "Error message details recorded during runtime.",
+          "properties": [
+            {
+              "remarks": {
+                "type": "string",
+                "description": "Error message details recorded during runtime."
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "serviceName": {
+      "type": "string",
+      "description": "Name of the TSA service which capture the runtime error messages."
+    }
+  }
+}

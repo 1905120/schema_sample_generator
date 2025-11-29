@@ -1,0 +1,189 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:FinancialReporting-ReStatReportHead",
+  "type": "object",
+  "eventName": "FinancialReporting-ReStatReportHead",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        }
+      }
+    },
+    "id1": {
+      "type": "string",
+      "description": ""
+    },
+    "description1List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:description1List",
+      "eventName": "description1List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "description1": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:description1",
+          "eventName": "description1",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "description1": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "inclGaapTypeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:inclGaapTypeList",
+      "eventName": "inclGaapTypeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "inclGaapType": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:inclGaapType",
+          "eventName": "inclGaapType",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "inclGaapType": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "recordStatus": {
+      "type": "string",
+      "description": ""
+    },
+    "currNo": {
+      "type": "string",
+      "description": ""
+    },
+    "inputter1List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:inputter1List",
+      "eventName": "inputter1List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "inputter1": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:inputter1",
+          "eventName": "inputter1",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "inputter1": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "dateTimeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:dateTimeList",
+      "eventName": "dateTimeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "dateTime": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:dateTime",
+          "eventName": "dateTime",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "dateTime": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "authoriser": {
+      "type": "string",
+      "description": ""
+    },
+    "coCode": {
+      "type": "string",
+      "description": ""
+    },
+    "deptCode1": {
+      "type": "string",
+      "description": ""
+    },
+    "auditorCode": {
+      "type": "string",
+      "description": ""
+    },
+    "auditDateTime": {
+      "type": "string",
+      "description": ""
+    }
+  }
+}

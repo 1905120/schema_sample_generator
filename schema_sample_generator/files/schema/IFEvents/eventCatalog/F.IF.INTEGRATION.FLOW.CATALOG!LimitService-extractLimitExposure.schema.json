@@ -1,0 +1,178 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:LimitService-extractLimitExposure",
+  "type": "object",
+  "eventName": "LimitService-extractLimitExposure",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "limitexposure": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:limitexposure",
+      "eventName": "limitexposure",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "limitId": {
+            "type": "string",
+            "description": ""
+          },
+          "limitCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "limitProduct": {
+            "type": "string",
+            "description": ""
+          },
+          "limitCustomer": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:limitCustomer",
+            "eventName": "limitCustomer",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "internalAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "advisedAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "limitType": {
+            "type": "string",
+            "description": ""
+          },
+          "reducingLimit": {
+            "type": "string",
+            "description": ""
+          },
+          "onlineAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "subAllocationGiven": {
+            "type": "string",
+            "description": ""
+          },
+          "subAllocationTaken": {
+            "type": "string",
+            "description": ""
+          },
+          "commitmentAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "outstandingAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "availableAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "timeCodes": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:timeCodes",
+            "eventName": "timeCodes",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "timeCode": {
+                  "type": "string",
+                  "description": ""
+                },
+                "onlineAmount": {
+                  "type": "string",
+                  "description": ""
+                },
+                "subAllocationGiven": {
+                  "type": "string",
+                  "description": ""
+                },
+                "subAllocationTaken": {
+                  "type": "string",
+                  "description": ""
+                },
+                "commitmentAmount": {
+                  "type": "string",
+                  "description": ""
+                },
+                "outstandingAmount": {
+                  "type": "string",
+                  "description": ""
+                },
+                "availableAmount": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

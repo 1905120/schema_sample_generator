@@ -1,0 +1,475 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:ClearingService-AcInwardEntry",
+  "type": "object",
+  "eventName": "ClearingService-AcInwardEntry",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "iacinwardentry": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:iacinwardentry",
+      "eventName": "iacinwardentry",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "Id": {
+            "type": "string",
+            "description": ""
+          },
+          "AccountNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "CompanyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "AmountLcy": {
+            "type": "string",
+            "description": ""
+          },
+          "TransactionCode": {
+            "type": "string",
+            "description": ""
+          },
+          "TheirReference": {
+            "type": "string",
+            "description": ""
+          },
+          "Narrative": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Narrative",
+            "eventName": "Narrative",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "PlCategory": {
+            "type": "string",
+            "description": ""
+          },
+          "CustomerId": {
+            "type": "string",
+            "description": ""
+          },
+          "AccountOfficer": {
+            "type": "string",
+            "description": ""
+          },
+          "ProductCategory": {
+            "type": "string",
+            "description": ""
+          },
+          "ValueDate": {
+            "type": "string",
+            "description": ""
+          },
+          "Currency": {
+            "type": "string",
+            "description": ""
+          },
+          "AmountFcy": {
+            "type": "string",
+            "description": ""
+          },
+          "ExchangeRate": {
+            "type": "string",
+            "description": ""
+          },
+          "NegotiatedRefNum": {
+            "type": "string",
+            "description": ""
+          },
+          "PositionType": {
+            "type": "string",
+            "description": ""
+          },
+          "OurReference": {
+            "type": "string",
+            "description": ""
+          },
+          "ReversalMarker": {
+            "type": "string",
+            "description": ""
+          },
+          "ExposureDate": {
+            "type": "string",
+            "description": ""
+          },
+          "CurrencyMarket": {
+            "type": "string",
+            "description": ""
+          },
+          "LocalRefName": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:LocalRefName",
+            "eventName": "LocalRefName",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "LocalRefValue": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:LocalRefValue",
+            "eventName": "LocalRefValue",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "DepartmentCode": {
+            "type": "string",
+            "description": ""
+          },
+          "TransReference": {
+            "type": "string",
+            "description": ""
+          },
+          "SystemId": {
+            "type": "string",
+            "description": ""
+          },
+          "BookingDate": {
+            "type": "string",
+            "description": ""
+          },
+          "StmtNo": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:StmtNo",
+            "eventName": "StmtNo",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Override": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Override",
+            "eventName": "Override",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "RecordStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "CurrNo": {
+            "type": "string",
+            "description": ""
+          },
+          "Inputter": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Inputter",
+            "eventName": "Inputter",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "DateTime": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:DateTime",
+            "eventName": "DateTime",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Authoriser": {
+            "type": "string",
+            "description": ""
+          },
+          "SuspenseCategory": {
+            "type": "string",
+            "description": ""
+          },
+          "SuspnseValueDate": {
+            "type": "string",
+            "description": ""
+          },
+          "SuppressPosition": {
+            "type": "string",
+            "description": ""
+          },
+          "CrfType": {
+            "type": "string",
+            "description": ""
+          },
+          "CrfTxnCode": {
+            "type": "string",
+            "description": ""
+          },
+          "CrfCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "CrfAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "CrfMatDate": {
+            "type": "string",
+            "description": ""
+          },
+          "CrfProdCat": {
+            "type": "string",
+            "description": ""
+          },
+          "PmType": {
+            "type": "string",
+            "description": ""
+          },
+          "DealerDesk": {
+            "type": "string",
+            "description": ""
+          },
+          "Counterparty": {
+            "type": "string",
+            "description": ""
+          },
+          "ErrorMessage": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:ErrorMessage",
+            "eventName": "ErrorMessage",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "SuspReason": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:SuspReason",
+            "eventName": "SuspReason",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "SuspFtId": {
+            "type": "string",
+            "description": ""
+          },
+          "EntryPosted": {
+            "type": "string",
+            "description": ""
+          },
+          "DraftPayeeName": {
+            "type": "string",
+            "description": ""
+          },
+          "Sign": {
+            "type": "string",
+            "description": ""
+          },
+          "AddDetailRequestSource": {
+            "type": "string",
+            "description": ""
+          },
+          "OriginalAccount": {
+            "type": "string",
+            "description": ""
+          },
+          "ReservationKey": {
+            "type": "string",
+            "description": ""
+          },
+          "RequestType": {
+            "type": "string",
+            "description": ""
+          },
+          "SessionNo": {
+            "type": "string",
+            "description": ""
+          },
+          "ClearingResult": {
+            "type": "string",
+            "description": ""
+          },
+          "UniqueBatchRef": {
+            "type": "string",
+            "description": ""
+          },
+          "ExternalBatchRef": {
+            "type": "string",
+            "description": ""
+          },
+          "Status": {
+            "type": "string",
+            "description": ""
+          },
+          "NoTxnBatch": {
+            "type": "string",
+            "description": ""
+          },
+          "NoSuccessTxn": {
+            "type": "string",
+            "description": ""
+          },
+          "NoSuspTxn": {
+            "type": "string",
+            "description": ""
+          },
+          "NoFailTxn": {
+            "type": "string",
+            "description": ""
+          },
+          "ParentRequestType": {
+            "type": "string",
+            "description": ""
+          },
+          "AcFaId": {
+            "type": "string",
+            "description": ""
+          },
+          "SplitExposureDate": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:SplitExposureDate",
+            "eventName": "SplitExposureDate",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "SplitExposureAmt": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:SplitExposureAmt",
+            "eventName": "SplitExposureAmt",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "OrigRawEntry": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:OrigRawEntry",
+            "eventName": "OrigRawEntry",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "IntBookReqId": {
+            "type": "string",
+            "description": ""
+          },
+          "FaStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "RequestAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "RequestCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "JournalId": {
+            "type": "string",
+            "description": ""
+          },
+          "SubAccount": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

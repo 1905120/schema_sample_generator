@@ -1,0 +1,467 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:AMLPaymentOrder-POPIApiNewFlow",
+  "type": "object",
+  "eventName": "AMLPaymentOrder-POPIApiNewFlow",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "id": {
+      "type": "string",
+      "description": ""
+    },
+    "debitAccount": {
+      "type": "string",
+      "description": ""
+    },
+    "debitAccountIban": {
+      "type": "string",
+      "description": ""
+    },
+    "debitAmount": {
+      "type": "string",
+      "description": ""
+    },
+    "debitCcy": {
+      "type": "string",
+      "description": ""
+    },
+    "orderingCustName": {
+      "type": "string",
+      "description": ""
+    },
+    "orderingCustomer": {
+      "type": "string",
+      "description": ""
+    },
+    "orderingPostAddrLineList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:orderingPostAddrLineList",
+      "eventName": "orderingPostAddrLineList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "orderingPostAddrLine": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:orderingPostAddrLine",
+          "eventName": "orderingPostAddrLine",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "orderingPostAddrLine": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "orderingPostAddressType": {
+      "type": "string",
+      "description": ""
+    },
+    "orderingPostBox": {
+      "type": "string",
+      "description": ""
+    },
+    "orderingPostCode": {
+      "type": "string",
+      "description": ""
+    },
+    "paymentAmount": {
+      "type": "string",
+      "description": ""
+    },
+    "paymentCurrency": {
+      "type": "string",
+      "description": ""
+    },
+    "paymentOrderProduct": {
+      "type": "string",
+      "description": ""
+    },
+    "chargeBearer": {
+      "type": "string",
+      "description": ""
+    },
+    "creditAccount": {
+      "type": "string",
+      "description": ""
+    },
+    "creditAccountIban": {
+      "type": "string",
+      "description": ""
+    },
+    "creditAmount": {
+      "type": "string",
+      "description": ""
+    },
+    "debitValueDate": {
+      "type": "string",
+      "description": ""
+    },
+    "creditCurrency": {
+      "type": "string",
+      "description": ""
+    },
+    "benAccountLocation": {
+      "type": "string",
+      "description": ""
+    },
+    "benIdentifier": {
+      "type": "string",
+      "description": ""
+    },
+    "benPostAddrLineList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:benPostAddrLineList",
+      "eventName": "benPostAddrLineList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "benPostAddrLine": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:benPostAddrLine",
+          "eventName": "benPostAddrLine",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "benPostAddrLine": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "benPostAddressType": {
+      "type": "string",
+      "description": ""
+    },
+    "beneficiaryAccountNo": {
+      "type": "string",
+      "description": ""
+    },
+    "beneficiaryCustomer": {
+      "type": "string",
+      "description": ""
+    },
+    "beneficiaryId": {
+      "type": "string",
+      "description": ""
+    },
+    "beneficiaryName": {
+      "type": "string",
+      "description": ""
+    },
+    "beneficiaryStreetName": {
+      "type": "string",
+      "description": ""
+    },
+    "beneficiaryTownLocation": {
+      "type": "string",
+      "description": ""
+    },
+    "beneficiaryTownName": {
+      "type": "string",
+      "description": ""
+    },
+    "CreditCustomerName1List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:CreditCustomerName1List",
+      "eventName": "CreditCustomerName1List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "CreditCustomerName1": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:CreditCustomerName1",
+          "eventName": "CreditCustomerName1",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "CreditCustomerName1": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "CreditCustomerName2List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:CreditCustomerName2List",
+      "eventName": "CreditCustomerName2List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "CreditCustomerName2": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:CreditCustomerName2",
+          "eventName": "CreditCustomerName2",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "CreditCustomerName2": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "CreditCustomerShortNameList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:CreditCustomerShortNameList",
+      "eventName": "CreditCustomerShortNameList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "CreditCustomerShortName": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:CreditCustomerShortName",
+          "eventName": "CreditCustomerShortName",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "CreditCustomerShortName": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "CreditCustomerAddList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:CreditCustomerAddList",
+      "eventName": "CreditCustomerAddList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "CreditCustomerAdd": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:CreditCustomerAdd",
+          "eventName": "CreditCustomerAdd",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "CreditCustomerAdd": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "CreditCustomerAddrItm1List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:CreditCustomerAddrItm1List",
+      "eventName": "CreditCustomerAddrItm1List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "CreditCustomerAddrItm1": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:CreditCustomerAddrItm1",
+          "eventName": "CreditCustomerAddrItm1",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "CreditCustomerAddrItm1": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "CreditCustomerAddrItm2List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:CreditCustomerAddrItm2List",
+      "eventName": "CreditCustomerAddrItm2List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "CreditCustomerAddrItm2": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:CreditCustomerAddrItm2",
+          "eventName": "CreditCustomerAddrItm2",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "CreditCustomerAddrItm2": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "CreditCustomerAddCntry": {
+      "type": "string",
+      "description": ""
+    },
+    "CreditCustomerNationlty": {
+      "type": "string",
+      "description": ""
+    },
+    "CreditCustomerResidence": {
+      "type": "string",
+      "description": ""
+    },
+    "CreditCustomerResidValGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:CreditCustomerResidValGroup",
+      "eventName": "CreditCustomerResidValGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "CreditCustomerResidVal": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "CreditCustomerStreetList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:CreditCustomerStreetList",
+      "eventName": "CreditCustomerStreetList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "CreditCustomerStreet": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:CreditCustomerStreet",
+          "eventName": "CreditCustomerStreet",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "CreditCustomerStreet": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

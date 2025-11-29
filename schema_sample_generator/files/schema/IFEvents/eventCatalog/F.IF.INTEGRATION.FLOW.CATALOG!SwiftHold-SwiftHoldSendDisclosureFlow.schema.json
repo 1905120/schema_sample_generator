@@ -1,0 +1,247 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:SwiftHold-SwiftHoldSendDisclosureFlow",
+  "type": "object",
+  "eventName": "SwiftHold-SwiftHoldSendDisclosureFlow",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "CompanyId": {
+      "type": "string",
+      "description": ""
+    },
+    "PaymentOrderProduct": {
+      "type": "string",
+      "description": ""
+    },
+    "DisclosureEmail": {
+      "type": "string",
+      "description": ""
+    },
+    "DisclosureSentTime": {
+      "type": "string",
+      "description": ""
+    },
+    "Status": {
+      "type": "string",
+      "description": ""
+    },
+    "Countdown": {
+      "type": "string",
+      "description": ""
+    },
+    "Counter": {
+      "type": "string",
+      "description": ""
+    },
+    "CountdownPeriod": {
+      "type": "string",
+      "description": ""
+    },
+    "ProofOfPaymentIndicator": {
+      "type": "string",
+      "description": ""
+    },
+    "SenderName": {
+      "type": "string",
+      "description": ""
+    },
+    "DebitMainAccount": {
+      "type": "string",
+      "description": ""
+    },
+    "TransferDate": {
+      "type": "string",
+      "description": ""
+    },
+    "PaymentAmount": {
+      "type": "string",
+      "description": ""
+    },
+    "CustomerId": {
+      "type": "string",
+      "description": ""
+    },
+    "AddressList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:AddressList",
+      "eventName": "AddressList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "Address": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:Address",
+          "eventName": "Address",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "Address": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "BeneficiaryName": {
+      "type": "string",
+      "description": ""
+    },
+    "LocationList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:LocationList",
+      "eventName": "LocationList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "Location": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:Location",
+          "eventName": "Location",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "Location": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "BeneficiaryBank": {
+      "type": "string",
+      "description": ""
+    },
+    "BankTransfer": {
+      "type": "string",
+      "description": ""
+    },
+    "TransferAmountToBeneficiary": {
+      "type": "string",
+      "description": ""
+    },
+    "FeeDescriptionGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:FeeDescriptionGroup",
+      "eventName": "FeeDescriptionGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "FeeDescription": {
+            "type": "string",
+            "description": ""
+          },
+          "FeeType": {
+            "type": "string",
+            "description": ""
+          },
+          "ChargeAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "TotalDebitFromSender": {
+      "type": "string",
+      "description": ""
+    },
+    "NotificationEmail": {
+      "type": "string",
+      "description": ""
+    },
+    "ConfirmationCode": {
+      "type": "string",
+      "description": ""
+    },
+    "DeliveryId": {
+      "type": "string",
+      "description": ""
+    },
+    "exchangeRate": {
+      "type": "string",
+      "description": ""
+    },
+    "channel": {
+      "type": "string",
+      "description": ""
+    },
+    "Currency": {
+      "type": "string",
+      "description": ""
+    }
+  }
+}

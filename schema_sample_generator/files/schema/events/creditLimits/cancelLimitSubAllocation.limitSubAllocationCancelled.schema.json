@@ -1,0 +1,139 @@
+{
+    "$id": "",
+    "$schema": "",
+    "description": "",
+    "type": "object",
+    "domainName": "holdings",
+    "eventName": "creditLimits.cancelLimitSubAllocation.limitSubAllocationCancelled",
+    "required": [
+       "specversion",
+       "type",
+       "source",
+       "subject",
+       "id",
+       "data"
+    ],
+    "properties": {
+        "specversion": {
+            "type": "string",
+            "description": "Specifies the version of the CloudEvents specification"
+        },
+        "type": {
+            "type": "string",
+            "description": "Describe the type of event"
+        },
+        "subject": {
+            "type": "string"
+        },
+        "source": {
+            "type": "string",
+            "description": "Specifies the Event Source"
+        },
+        "id": {
+            "type": "string",
+            "description": "The unique event identifier"
+        },
+        "time": {
+            "type": "string",
+            "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+            "description": "The timestamp of when the occurrence happened"
+        },
+        "correlationid": {
+            "type": "string",
+            "description": "UUID Message id of the event which caused this event"
+        },
+        "serviceid": {
+            "type": "string",
+            "description": "Additional information about the client application"
+        },
+        "channelid": {
+            "type": "string",
+            "description": "Optional identifier applicable for channel requests"
+        },
+        "organizationid": {
+            "type": "string"
+        },
+        "tenantid": {
+            "type": "string"
+        },
+        "businesskey": {
+            "type": "string"
+        },
+        "sequenceno": {
+            "type": "integer"
+        },      
+        "authorization": {
+            "type": "string"
+        },
+        "customfilterid": {
+            "type": "string"
+        },
+        "operationinstanceid": {
+            "type": "string"
+        },
+        "sequenceinstanceid": {
+            "type": "string"
+        },
+        "priority": {
+            "type": "integer"
+        },
+        "data": {
+            "type": "object",
+            "id": "urn:jsonschema:creditLimitsCancelLimitSubAllocationLimitSubAlllocationCancelled",
+            "properties": { 
+                "subAllocationId": {
+                  "type": "string",
+                  "description": "Indicates the identifier of the limit sub allocation."
+                },
+                "subAllocationFromLimit": {
+                  "type": "string",
+                  "description": "Indicates the credit line or sub limit or branch which is giving the sub allocation i.e. Information about the origin of a sub allocation"
+                },
+                "subAllocationToLimit": {
+                  "type": "string",
+                  "description": "Indicates the credit line or sub limit or branch which is receiving the sub allocation i.e. Information about the destination of a sub allocation"
+                },
+                "notes": {
+                  "type": "string",
+                  "description": "Notes to facilitate the use of the function"
+                },
+                "effectiveDate": {
+                  "type": "string",
+                  "description": "Contains the identifier for the transaction date. Dates are expected in ‘YYYYMMDD’ format"
+                },
+                "expiryDate": {
+                  "type": "string",
+                  "description": "Indicates the date on which the arrangement, offer or privilege expires"
+                },
+                "subAllocationCurrency": {
+                  "type": "string",
+                  "description": "Identifies the currency of the sub allocation and it can be different from limit currency. This is the 3-letter ISO 4217 code of the currency."
+                },
+                "subAllocationAmount": {
+                  "type": "string",
+                  "description": "Indicates the amount which gets sub allocated from one limit to another limit."
+                },
+                "autoRestoreAllocation": {
+                  "type": "string",
+                  "description": "Decides how the sub allocated amount should be restored to the allocation given limit during the expiry of a sub allocation. Possible values are Y, N & MAXIMUM, whereas, Y indicates the total sub allocated amount will be restored during the expiry, N indicates the sub allocated amount will be restored only if sufficient amount is available in the sub allocation taken limit, otherwise the sub allocation expiry date will be moved to next working date, MAXIMUM indicates if the sufficient amount is not available in the sub allocation taken limit, the partially available amount will be restored to the allocation given limit during the expiry of a sub allocation."
+                },
+                "tenor": {
+                  "type": "string",
+                  "description": "Indicates time sub-divisions of a limit, each of which is available for a different maturity period of contracts associated with the limit"
+                },
+                "sourceSystem": {
+                  "type": "string",
+                  "description": "Specifies an alternative short name to refer the current backend system"
+                },
+                "sourceSystemDate": {
+                  "type": "string",
+                  "description": "Indicates the date on which transaction is created in the current backend system."
+                },
+                "systemId": {
+                  "type": "string",
+                  "description": "System ID of the originating transaction"
+                }
+            }
+        }
+    }
+}

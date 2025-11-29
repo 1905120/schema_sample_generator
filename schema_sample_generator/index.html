@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Viewer & Sample Creator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Left Sidebar - File List -->
+        <div class="sidebar hidden">
+            <div id="sidebar-id" class="sidebar-header">
+                <button id="refreshBtn" class="refresh-btn">↻</button>
+            </div>
+            <div id="fileList" class="file-list">
+                <div class="loading">Loading files...</div>
+            </div>
+        </div>
+
+        <!-- Right Content Area -->
+        <div class="content expanded">
+            <!-- Top Section - File Content -->
+            <div class="content-top">
+                <div class="content-header">
+                    <div class="header-left">
+                        <button id="menuToggle" class="menu-toggle">☰</button>
+                        <h3 id="fileName">Select a file</h3>
+                    </div>
+                    <button id="createSampleBtn" class="create-sample-btn" disabled>Create Sample</button>
+                </div>
+                <div id="fileContent" class="file-content">
+                    <div class="placeholder">Click on a file from the left to view its content</div>
+                </div>
+            </div>
+
+            <!-- Bottom Section - Response -->
+            <div class="content-bottom">
+                <div class="response-header">
+                    <h3>Response</h3>
+                    <span id="responseStatus" class="status-badge"></span>
+                </div>
+                <div id="responseContent" class="response-content">
+                    <div class="placeholder">Response will appear here after clicking "Create Sample"</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

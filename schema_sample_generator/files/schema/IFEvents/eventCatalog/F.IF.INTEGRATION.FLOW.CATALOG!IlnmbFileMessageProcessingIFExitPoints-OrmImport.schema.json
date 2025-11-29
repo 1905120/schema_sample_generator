@@ -1,0 +1,340 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:IlnmbFileMessageProcessingIFExitPoints-OrmImport",
+  "type": "object",
+  "eventName": "IlnmbFileMessageProcessingIFExitPoints-OrmImport",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "outwardReferenceNumber": {
+      "type": "string",
+      "description": ""
+    },
+    "Amount": {
+      "type": "string",
+      "description": ""
+    },
+    "currencyCode": {
+      "type": "string",
+      "description": ""
+    },
+    "paymentDate": {
+      "type": "string",
+      "description": ""
+    },
+    "isCapitalGoods": {
+      "type": "string",
+      "description": ""
+    },
+    "recordIndicator": {
+      "type": "string",
+      "description": ""
+    },
+    "remarksList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:remarksList",
+      "eventName": "remarksList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "remarks": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:remarks",
+          "eventName": "remarks",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "remarks": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "paymentTerms": {
+      "type": "string",
+      "description": ""
+    },
+    "ADCode": {
+      "type": "string",
+      "description": ""
+    },
+    "legalIdGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:legalIdGroup",
+      "eventName": "legalIdGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "legalId": {
+            "type": "string",
+            "description": ""
+          },
+          "LegalDocName": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "IENameList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:IENameList",
+      "eventName": "IENameList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "IEName": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:IEName",
+          "eventName": "IEName",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "IEName": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "buildingNumber": {
+      "type": "string",
+      "description": ""
+    },
+    "AddressList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:AddressList",
+      "eventName": "AddressList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "Address": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:Address",
+          "eventName": "Address",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "Address": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "StreetList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:StreetList",
+      "eventName": "StreetList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "Street": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:Street",
+          "eventName": "Street",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "Street": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "PostCodeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:PostCodeList",
+      "eventName": "PostCodeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "PostCode": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:PostCode",
+          "eventName": "PostCode",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "PostCode": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "ContrySubdivision": {
+      "type": "string",
+      "description": ""
+    },
+    "partyRoleGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:partyRoleGroup",
+      "eventName": "partyRoleGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "partyRole": {
+            "type": "string",
+            "description": ""
+          },
+          "SWIFT": {
+            "type": "string",
+            "description": ""
+          },
+          "beneficiaryAccountNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "beneficiaryName": {
+            "type": "string",
+            "description": ""
+          },
+          "beneficiaryCountry": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "purposeCodeGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:purposeCodeGroup",
+      "eventName": "purposeCodeGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "purposeCodeSubGroup": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:purposeCodeSubGroup",
+            "eventName": "purposeCodeSubGroup",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "purposeCode": {
+                  "type": "string",
+                  "description": ""
+                },
+                "index": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

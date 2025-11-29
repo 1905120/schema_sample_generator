@@ -1,0 +1,325 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:ppclnvAccRepReq-ppclnvAccRepReq",
+  "type": "object",
+  "eventName": "ppclnvAccRepReq-ppclnvAccRepReq",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "VERSION": {
+      "type": "string",
+      "description": ""
+    },
+    "id": {
+      "type": "string",
+      "description": ""
+    },
+    "reportIdentificationGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:reportIdentificationGroup",
+      "eventName": "reportIdentificationGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "reportIdentification": {
+            "type": "string",
+            "description": ""
+          },
+          "reqRespMsgNameid": {
+            "type": "string",
+            "description": ""
+          },
+          "accountIban": {
+            "type": "string",
+            "description": ""
+          },
+          "accountOtherIdentification": {
+            "type": "string",
+            "description": ""
+          },
+          "accountTypeCode": {
+            "type": "string",
+            "description": ""
+          },
+          "accountTypeProp": {
+            "type": "string",
+            "description": ""
+          },
+          "bicfi": {
+            "type": "string",
+            "description": ""
+          },
+          "accountOwnerMemberId": {
+            "type": "string",
+            "description": ""
+          },
+          "accountOwnerOtherid": {
+            "type": "string",
+            "description": ""
+          },
+          "reportSequenceFromSubGroup": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:reportSequenceFromSubGroup",
+            "eventName": "reportSequenceFromSubGroup",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "reportSequenceFrom": {
+                  "type": "string",
+                  "description": ""
+                },
+                "reportSequenceTo": {
+                  "type": "string",
+                  "description": ""
+                },
+                "index": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "respMessageId": {
+            "type": "string",
+            "description": ""
+          },
+          "respMessageType": {
+            "type": "string",
+            "description": ""
+          },
+          "status": {
+            "type": "string",
+            "description": ""
+          },
+          "reportingPeriodFrom": {
+            "type": "string",
+            "description": ""
+          },
+          "reportingPeriodTo": {
+            "type": "string",
+            "description": ""
+          },
+          "reportingPeriodType": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "auditDateTime": {
+      "type": "string",
+      "description": ""
+    },
+    "auditorCode": {
+      "type": "string",
+      "description": ""
+    },
+    "authoriser": {
+      "type": "string",
+      "description": ""
+    },
+    "clearing": {
+      "type": "string",
+      "description": ""
+    },
+    "coCode": {
+      "type": "string",
+      "description": ""
+    },
+    "contextNameGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:contextNameGroup",
+      "eventName": "contextNameGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "contextName": {
+            "type": "string",
+            "description": ""
+          },
+          "contextValue": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "creationDateTime": {
+      "type": "string",
+      "description": ""
+    },
+    "currNo": {
+      "type": "string",
+      "description": ""
+    },
+    "dateTimeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:dateTimeList",
+      "eventName": "dateTimeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "dateTime": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:dateTime",
+          "eventName": "dateTime",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "dateTime": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "deptCode": {
+      "type": "string",
+      "description": ""
+    },
+    "fileType": {
+      "type": "string",
+      "description": ""
+    },
+    "id1": {
+      "type": "string",
+      "description": ""
+    },
+    "inputterList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:inputterList",
+      "eventName": "inputterList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "inputter": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:inputter",
+          "eventName": "inputter",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "inputter": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "messageId": {
+      "type": "string",
+      "description": ""
+    },
+    "overrideList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:overrideList",
+      "eventName": "overrideList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "override": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:override",
+          "eventName": "override",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "override": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "recordStatus": {
+      "type": "string",
+      "description": ""
+    }
+  }
+}

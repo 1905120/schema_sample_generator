@@ -1,0 +1,104 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:DfAccountStatementAndDates-DfAccountStatement",
+  "type": "object",
+  "eventName": "DfAccountStatementAndDates-DfAccountStatement",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        }
+      }
+    },
+    "accountstatement": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:accountstatement",
+      "eventName": "accountstatement",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "Company_Code": {
+            "type": "string",
+            "description": ""
+          },
+          "Account_Number": {
+            "type": "string",
+            "description": ""
+          },
+          "Statement_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Date_Time": {
+            "type": "string",
+            "description": ""
+          },
+          "From_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "To_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Statement_Freq_No": {
+            "type": "string",
+            "description": ""
+          },
+          "Statement_Number": {
+            "type": "string",
+            "description": ""
+          },
+          "Statement_Production_Time": {
+            "type": "string",
+            "description": ""
+          },
+          "Record_Status": {
+            "type": "string",
+            "description": ""
+          },
+          "Inputter": {
+            "type": "string",
+            "description": ""
+          },
+          "Authoriser": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

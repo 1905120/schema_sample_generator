@@ -1,0 +1,207 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:PayeeVerificationService-sendRequestForVerificationOfPayee",
+  "type": "object",
+  "eventName": "PayeeVerificationService-sendRequestForVerificationOfPayee",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "ireqresponsedetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ireqresponsedetails",
+      "eventName": "ireqresponsedetails",
+      "domainName": "IFEvent",
+      "description": "To send the request for Verification Of payee",
+      "properties": [
+        {
+          "requestId": {
+            "type": "string",
+            "description": ""
+          },
+          "customerReference": {
+            "type": "string",
+            "description": ""
+          },
+          "companyID": {
+            "type": "string",
+            "description": ""
+          },
+          "source": {
+            "type": "string",
+            "description": ""
+          },
+          "productId": {
+            "type": "string",
+            "description": ""
+          },
+          "transferType": {
+            "type": "string",
+            "description": ""
+          },
+          "direction": {
+            "type": "string",
+            "description": ""
+          },
+          "payeeAccountNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "payeeIBAN": {
+            "type": "string",
+            "description": ""
+          },
+          "payeeName": {
+            "type": "string",
+            "description": ""
+          },
+          "payeeID": {
+            "type": "string",
+            "description": ""
+          },
+          "payeeBankBIC": {
+            "type": "string",
+            "description": ""
+          },
+          "payeeBankClearingMemeberID": {
+            "type": "string",
+            "description": ""
+          },
+          "payeeBankClearingSystemId": {
+            "type": "string",
+            "description": ""
+          },
+          "payeeBankName": {
+            "type": "string",
+            "description": ""
+          },
+          "payeeBic": {
+            "type": "string",
+            "description": ""
+          },
+          "payeeLei": {
+            "type": "string",
+            "description": ""
+          },
+          "paymentAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "paymentCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "payerBankBIC": {
+            "type": "string",
+            "description": ""
+          },
+          "additionalInformation": {
+            "type": "string",
+            "description": ""
+          },
+          "verifyPayeeStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "responseCode": {
+            "type": "string",
+            "description": ""
+          },
+          "responseDescription": {
+            "type": "string",
+            "description": ""
+          },
+          "responseId": {
+            "type": "string",
+            "description": ""
+          },
+          "creationDate": {
+            "type": "string",
+            "description": ""
+          },
+          "payeeOtherIdType": {
+            "type": "string",
+            "description": ""
+          },
+          "payeeOtherId": {
+            "type": "string",
+            "description": ""
+          },
+          "payeeOtherIdSchemeCode": {
+            "type": "string",
+            "description": ""
+          },
+          "payeeOtherIdSchemeProprietary": {
+            "type": "string",
+            "description": ""
+          },
+          "otherIdIssuer": {
+            "type": "string",
+            "description": ""
+          },
+          "payeeBankCountry": {
+            "type": "string",
+            "description": ""
+          },
+          "requestDateTime": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

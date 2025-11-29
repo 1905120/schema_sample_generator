@@ -1,0 +1,79 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:StandaloneInterfaceService-Response",
+  "type": "object",
+  "eventName": "StandaloneInterfaceService-Response",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "outresponse": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:outresponse",
+      "eventName": "outresponse",
+      "domainName": "IFEvent",
+      "description": "Response emitted for standalone request received from external system",
+      "properties": [
+        {
+          "response": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:FinancialReporting-BalanceTypes",
+  "type": "object",
+  "eventName": "FinancialReporting-BalanceTypes",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "id": {
+      "type": "string",
+      "description": "This holds the record ID and used to identify the record end to end"
+    },
+    "activityUpdate": {
+      "type": "string",
+      "description": "This field holds a flag if a dated balance file should be updated when this balance type is updated."
+    },
+    "auditDateTime": {
+      "type": "string",
+      "description": "This field indicates the audit time"
+    },
+    "auditorCode": {
+      "type": "string",
+      "description": "This field indicates the auditor code"
+    },
+    "authoriser": {
+      "type": "string",
+      "description": "This field indicates the T24 user who authorised the record"
+    },
+    "balanceTypeId": {
+      "type": "string",
+      "description": "This holds the record ID and used to identify the record end to end"
+    },
+    "COMPANY_ID": {
+      "type": "string",
+      "description": "This field indicates the T24 company under which the transaction is performed"
+    },
+    "currNo": {
+      "type": "string",
+      "description": "This field indicates the record version"
+    },
+    "dateTimeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:dateTimeList",
+      "eventName": "dateTimeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "dateTime": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:dateTime",
+          "eventName": "dateTime",
+          "domainName": "IFEvent",
+          "description": "This field indicates the date and time that the record was last committed.",
+          "properties": [
+            {
+              "dateTime": {
+                "type": "string",
+                "description": "This field indicates the date and time that the record was last committed."
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "deptCode": {
+      "type": "string",
+      "description": "This field holds the department code of the User who last modified the record"
+    },
+    "descriptionList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:descriptionList",
+      "eventName": "descriptionList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "description": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:description",
+          "eventName": "description",
+          "domainName": "IFEvent",
+          "description": "The field provides description of the Balance type",
+          "properties": [
+            {
+              "description": {
+                "type": "string",
+                "description": "The field provides description of the Balance type"
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "entryType": {
+      "type": "string",
+      "description": "This field indicates the entry type to be generated (STMT or SPECIAL)"
+    },
+    "excludeCrCheck": {
+      "type": "string",
+      "description": "This field defines if entries with this balance type should be excluded from credit check processing"
+    },
+    "finSystem": {
+      "type": "string",
+      "description": "This field holds the id of EB.FIN.SYSTEM "
+    },
+    "fwdLinkedType": {
+      "type": "string",
+      "description": "This field indicates this record as being the Linked live type to the Forward Balance type."
+    },
+    "inputterList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:inputterList",
+      "eventName": "inputterList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "inputter": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:inputter",
+          "eventName": "inputter",
+          "domainName": "IFEvent",
+          "description": "This field indicates the T24 user who created or modified the record",
+          "properties": [
+            {
+              "inputter": {
+                "type": "string",
+                "description": "This field indicates the T24 user who created or modified the record"
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "linkedLiveType": {
+      "type": "string",
+      "description": "This field defines the Balance type used when a forward movement is raised in value dated accounting"
+    },
+    "misUpdate": {
+      "type": "string",
+      "description": "This field indicates whether BALANCE.MOVEMENT record should update or not."
+    },
+    "movementSuppress": {
+      "type": "string",
+      "description": "This field holds the flag if entry records to be supressed for Internal movements"
+    },
+    "recordStatus": {
+      "type": "string",
+      "description": "This field holds the current status of the record"
+    },
+    "reportingType": {
+      "type": "string",
+      "description": "This field indicates how this balance should be used with respect to reporting."
+    },
+    "selfBalancing": {
+      "type": "string",
+      "description": "This field indicates the option for contingent type to automatically raise self balancing entries"
+    },
+    "signedType": {
+      "type": "string",
+      "description": "This field holds the flag that indicates to raise SIGN change entries"
+    },
+    "subTypeActivity": {
+      "type": "string",
+      "description": "This field indicates that the activity to be recorded by sub type"
+    },
+    "subTypeAllowed": {
+      "type": "string",
+      "description": "This field defines that balance stored should be decomposed as per the sub-type given by application"
+    },
+    "suspendBalance": {
+      "type": "string",
+      "description": "This field indicates if the balance type can be suspensed"
+    },
+    "virtualBalList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:virtualBalList",
+      "eventName": "virtualBalList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "virtualBal": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:virtualBal",
+          "eventName": "virtualBal",
+          "domainName": "IFEvent",
+          "description": "This field holds the balance types which are to be aggregated on request for the virtual balance",
+          "properties": [
+            {
+              "virtualBal": {
+                "type": "string",
+                "description": "This field holds the balance types which are to be aggregated on request for the virtual balance"
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

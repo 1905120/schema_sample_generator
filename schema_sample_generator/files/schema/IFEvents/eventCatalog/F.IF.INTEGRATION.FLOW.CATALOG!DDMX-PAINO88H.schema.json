@@ -1,0 +1,383 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:DDMX-PAINO88H",
+  "type": "object",
+  "eventName": "DDMX-PAINO88H",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "controlsum": {
+      "type": "string",
+      "description": ""
+    },
+    "initptyothrid": {
+      "type": "string",
+      "description": ""
+    },
+    "pmtinfid": {
+      "type": "string",
+      "description": ""
+    },
+    "pmtmethod": {
+      "type": "string",
+      "description": ""
+    },
+    "batchbooking": {
+      "type": "string",
+      "description": ""
+    },
+    "pmtservicelevel": {
+      "type": "string",
+      "description": ""
+    },
+    "locinstrcode": {
+      "type": "string",
+      "description": ""
+    },
+    "sequencetype": {
+      "type": "string",
+      "description": ""
+    },
+    "reqdcolldate": {
+      "type": "string",
+      "description": ""
+    },
+    "cdtrnm": {
+      "type": "string",
+      "description": ""
+    },
+    "cdtrctry": {
+      "type": "string",
+      "description": ""
+    },
+    "ctraddrline": {
+      "type": "string",
+      "description": ""
+    },
+    "cdtracctiban": {
+      "type": "string",
+      "description": ""
+    },
+    "cdtracctno": {
+      "type": "string",
+      "description": ""
+    },
+    "cdtragtbic": {
+      "type": "string",
+      "description": ""
+    },
+    "chargebearer": {
+      "type": "string",
+      "description": ""
+    },
+    "cdtrschothid": {
+      "type": "string",
+      "description": ""
+    },
+    "cdtrschothschprop": {
+      "type": "string",
+      "description": ""
+    },
+    "company": {
+      "type": "string",
+      "description": ""
+    },
+    "cusCompany": {
+      "type": "string",
+      "description": ""
+    },
+    "transRef": {
+      "type": "string",
+      "description": ""
+    },
+    "language": {
+      "type": "string",
+      "description": ""
+    },
+    "deptCode": {
+      "type": "string",
+      "description": ""
+    },
+    "customer": {
+      "type": "string",
+      "description": ""
+    },
+    "account": {
+      "type": "string",
+      "description": ""
+    },
+    "valueDate": {
+      "type": "string",
+      "description": ""
+    },
+    "appFormat": {
+      "type": "string",
+      "description": ""
+    },
+    "credbldgnb": {
+      "type": "string",
+      "description": ""
+    },
+    "credbldgnm": {
+      "type": "string",
+      "description": ""
+    },
+    "credctrysubdvsn": {
+      "type": "string",
+      "description": ""
+    },
+    "creddept": {
+      "type": "string",
+      "description": ""
+    },
+    "creddstrctnm": {
+      "type": "string",
+      "description": ""
+    },
+    "credflr": {
+      "type": "string",
+      "description": ""
+    },
+    "credpstbx": {
+      "type": "string",
+      "description": ""
+    },
+    "credpstcd": {
+      "type": "string",
+      "description": ""
+    },
+    "credroom": {
+      "type": "string",
+      "description": ""
+    },
+    "credstrtnm": {
+      "type": "string",
+      "description": ""
+    },
+    "credsubdept": {
+      "type": "string",
+      "description": ""
+    },
+    "credtwnlctnnm": {
+      "type": "string",
+      "description": ""
+    },
+    "credpstladrtwnnm": {
+      "type": "string",
+      "description": ""
+    },
+    "carrierAddrNoList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:carrierAddrNoList",
+      "eventName": "carrierAddrNoList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "carrierAddrNo": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:carrierAddrNo",
+          "eventName": "carrierAddrNo",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "carrierAddrNo": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "toAddressGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:toAddressGroup",
+      "eventName": "toAddressGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "toAddressList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:toAddressList",
+            "eventName": "toAddressList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "toAddress": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:toAddress",
+                "eventName": "toAddress",
+                "domainName": "IFEvent",
+                "description": "",
+                "properties": [
+                  {
+                    "toAddress": {
+                      "type": "string",
+                      "description": ""
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "fromAddressList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:fromAddressList",
+      "eventName": "fromAddressList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "fromAddress": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:fromAddress",
+          "eventName": "fromAddress",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "fromAddress": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "bankDate": {
+      "type": "string",
+      "description": ""
+    },
+    "copyNumberList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:copyNumberList",
+      "eventName": "copyNumberList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "copyNumber": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:copyNumber",
+          "eventName": "copyNumber",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "copyNumber": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "msgPdeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:msgPdeList",
+      "eventName": "msgPdeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "msgPde": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:msgPde",
+          "eventName": "msgPde",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "msgPde": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

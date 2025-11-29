@@ -1,0 +1,491 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:BankingFrameworkEvent-entryTt",
+  "type": "object",
+  "eventName": "BankingFrameworkEvent-entryTt",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommonDetails": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommonDetails",
+      "eventName": "eventCommonDetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "eventCommon": {
+          "type": "object",
+          "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+          "eventName": "eventCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": {
+            "application": {
+              "type": "string",
+              "description": ""
+            },
+            "companyId": {
+              "type": "string",
+              "description": ""
+            },
+            "operator": {
+              "type": "string",
+              "description": ""
+            },
+            "today": {
+              "type": "string",
+              "description": ""
+            },
+            "transactionStage": {
+              "type": "string",
+              "description": ""
+            },
+            "eventId": {
+              "type": "string",
+              "description": ""
+            },
+            "creationTime": {
+              "type": "string",
+              "description": ""
+            },
+            "customCommon": {
+              "type": "array",
+              "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+              "eventName": "customCommon",
+              "domainName": "IFEvent",
+              "description": "",
+              "properties": [
+                {
+                  "customCommon": {
+                    "type": "string",
+                    "description": ""
+                  },
+                  "name": {
+                    "type": "string",
+                    "description": ""
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "stmtentryDetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:stmtentryDetails",
+      "eventName": "stmtentryDetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "currency": {
+            "type": "string",
+            "description": "Indicates Currency Code value from the STMT.ENTRY table."
+          },
+          "processingDate": {
+            "type": "string",
+            "description": "Indicates the date on which the Entry would update the CRF"
+          },
+          "systemId": {
+            "type": "string",
+            "description": "Indicates the system by which the Entry is generated"
+          },
+          "exposureDate": {
+            "type": "string",
+            "description": "Indicates the available date of transaction amount"
+          },
+          "accountNumber": {
+            "type": "string",
+            "description": "Specifies the Account number which is updated by this Accounting Entry"
+          },
+          "accountingDate": {
+            "type": "string",
+            "description": "Indicates the Accounting date in which PL close out entries"
+          },
+          "pcPeriodEndGroup": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:pcPeriodEndGroup",
+            "eventName": "pcPeriodEndGroup",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "pcPeriodEnd": {
+                  "type": "string",
+                  "description": "Denotes PC period end date"
+                },
+                "index": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "positionType": {
+            "type": "string",
+            "description": "Indicates exchange position of current Entry"
+          },
+          "companyCode": {
+            "type": "string",
+            "description": "Indicates company code value"
+          },
+          "consolKey": {
+            "type": "string",
+            "description": "Indicates the previous day\u0027s consol key"
+          },
+          "productCategory": {
+            "type": "string",
+            "description": "Specifies category code of an Account"
+          },
+          "id": {
+            "type": "string",
+            "description": "Id of the accounting entry."
+          },
+          "maskPrint": {
+            "type": "string",
+            "description": "Denotes the mask print value from Accounting entry "
+          },
+          "Entry_BookingDate": {
+            "type": "string",
+            "description": "Indicates the run date on which the Entry is generated"
+          },
+          "Entry_Reference": {
+            "type": "string",
+            "description": "Indicates reference number by which transaction is accessed by front end Application system"
+          },
+          "Entry_ReversalIndicator": {
+            "type": "string",
+            "description": "Indicates that the Entry is the reversal of a previous Entry with the same Transaction code.  "
+          },
+          "Entry_ValueDate": {
+            "type": "string",
+            "description": "Indicates value date of an entry"
+          },
+          "coCode": {
+            "type": "string",
+            "description": "Indicates company code value."
+          }
+        }
+      ]
+    },
+    "nofileentrycalcdetailsDetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:nofileentrycalcdetailsDetails",
+      "eventName": "nofileentrycalcdetailsDetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "entrySignedAmt": {
+            "type": "string",
+            "description": "Indicates signed amount based on local currency"
+          },
+          "Entry_Amount": {
+            "type": "string",
+            "description": "Indicates amount along with transaction currency"
+          },
+          "entryAbsoluteAmt": {
+            "type": "string",
+            "description": "Denotes absolute amount based on local currency "
+          },
+          "Entry_CreditDebitIndicator": {
+            "type": "string",
+            "description": "Indicates whether it is a credit or debit based on sign of the amount"
+          },
+          "Entry_StatusCode": {
+            "type": "string",
+            "description": "Specifies Entry status and by default it is a BOOK"
+          },
+          "Entry_AdditionalInformationIndicator": {
+            "type": "string",
+            "description": "Specificies indicator of an entry"
+          },
+          "Entry_AdditionalEntryInformationList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:Entry_AdditionalEntryInformationList",
+            "eventName": "Entry_AdditionalEntryInformationList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "Entry_AdditionalEntryInformation": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:Entry_AdditionalEntryInformation",
+                "eventName": "Entry_AdditionalEntryInformation",
+                "domainName": "IFEvent",
+                "description": "Indicates Narrative details of an entry",
+                "properties": [
+                  {
+                    "Entry_AdditionalEntryInformation": {
+                      "type": "string",
+                      "description": "Indicates Narrative details of an entry"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "Entry_TransactionCodeDomainCode": {
+            "type": "string",
+            "description": "Specifies domain code of bank specific to a SYSTEM.ID / SYSTEM.ID-TRANSACTION.CODE"
+          },
+          "Entry_TransactionCodeFamilyCode": {
+            "type": "string",
+            "description": "Specifies family code of bank specific to a SYSTEM.ID / SYSTEM.ID-TRANSACTION.CODE"
+          },
+          "Entry_TransactionCodeProprietaryIssuer": {
+            "type": "string",
+            "description": "Indicates SWIFT delivery address"
+          },
+          "Entry_TransactionCodeProprietaryCode": {
+            "type": "string",
+            "description": "Indicates SWIFT Narrative of a transaction"
+          },
+          "Entry_TransactionCodeSubFamilyCode": {
+            "type": "string",
+            "description": "Specifies sub family code of bank specific to a SYSTEM.ID / SYSTEM.ID-TRANSACTION.CODE"
+          }
+        }
+      ]
+    },
+    "nofilettcalcdetailsDetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:nofilettcalcdetailsDetails",
+      "eventName": "nofilettcalcdetailsDetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "TxnDet_TransactionAmount": {
+            "type": "string",
+            "description": "Indicates the underlying Teller Transaction amount along with Currency"
+          },
+          "TxnDet_InstructedAmount": {
+            "type": "string",
+            "description": "Denotes the net amount of the underlying Teller transaction."
+          },
+          "TxnDet_CurrencyExchangeSourceCurrency": {
+            "type": "string",
+            "description": "Denotes the Currency value from Currency.2 field if CURRENCY.2 is different from local currency "
+          },
+          "TxnDet_CurrencyExchangeUnitCurrency": {
+            "type": "string",
+            "description": "Denotes the Local Currency if Currency.2 field if CURRENCY.2 is different from local currency "
+          },
+          "TxnDet_TransactionCodeDomainCode": {
+            "type": "string",
+            "description": "Specifies the business area of the underlying transaction."
+          },
+          "TxnDet_TransactionCodeFamilyCode": {
+            "type": "string",
+            "description": "Specifies the family within a domain."
+          },
+          "TxnDet_TransactionCodeSubFamilyCode": {
+            "type": "string",
+            "description": "Specifies the sub-product family within a specific family."
+          },
+          "TxnDet_CurrencyExchangeRate": {
+            "type": "string",
+            "description": "Rate from Rate.2 field of underlying Teller txn if Ccy.2 is foreign and same if Ccy.1 is foreign"
+          },
+          "TxnDet_DebtorAccountCurrency": {
+            "type": "string",
+            "description": "Denotes the debit account currency of the underlying Teller transaction"
+          },
+          "TxnDet_DebtorAccountId": {
+            "type": "string",
+            "description": "Specifies the debit side account number of teller transaction "
+          },
+          "TxnDet_CreditorAccountCurrency": {
+            "type": "string",
+            "description": "Denotes the credit account currency of underlying Teller transaction "
+          },
+          "TxnDet_CreditorAccountOtherId": {
+            "type": "string",
+            "description": "Specifies the Credit side account number of teller transaction "
+          },
+          "TxnDet_ChargesAmountList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_ChargesAmountList",
+            "eventName": "TxnDet_ChargesAmountList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_ChargesAmount": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_ChargesAmount",
+                "eventName": "TxnDet_ChargesAmount",
+                "domainName": "IFEvent",
+                "description": "Transaction charges to be paid by the charge bearer",
+                "properties": [
+                  {
+                    "TxnDet_ChargesAmount": {
+                      "type": "string",
+                      "description": "Transaction charges to be paid by the charge bearer"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "TxnDet_ChargesTypeCodeList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_ChargesTypeCodeList",
+            "eventName": "TxnDet_ChargesTypeCodeList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_ChargesTypeCode": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_ChargesTypeCode",
+                "eventName": "TxnDet_ChargesTypeCode",
+                "domainName": "IFEvent",
+                "description": "Specifies the ID of the FT.COMMISSION.TYPE / FT.CHARGE.TYPE tables",
+                "properties": [
+                  {
+                    "TxnDet_ChargesTypeCode": {
+                      "type": "string",
+                      "description": "Specifies the ID of the FT.COMMISSION.TYPE / FT.CHARGE.TYPE tables"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "TxnDet_TaxAmountList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_TaxAmountList",
+            "eventName": "TxnDet_TaxAmountList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_TaxAmount": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_TaxAmount",
+                "eventName": "TxnDet_TaxAmount",
+                "domainName": "IFEvent",
+                "description": "Specifies the tax amounts along with Currency for the underlying Teller transaction ",
+                "properties": [
+                  {
+                    "TxnDet_TaxAmount": {
+                      "type": "string",
+                      "description": "Specifies the tax amounts along with Currency for the underlying Teller transaction "
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "TxnDet_TaxCodeList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_TaxCodeList",
+            "eventName": "TxnDet_TaxCodeList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_TaxCode": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_TaxCode",
+                "eventName": "TxnDet_TaxCode",
+                "domainName": "IFEvent",
+                "description": "Holds the Tax code value from underlying Teller transaction.",
+                "properties": [
+                  {
+                    "TxnDet_TaxCode": {
+                      "type": "string",
+                      "description": "Holds the Tax code value from underlying Teller transaction."
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "tellerDetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:tellerDetails",
+      "eventName": "tellerDetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "TxnDet_ReferencesChequeNumberGroup": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_ReferencesChequeNumberGroup",
+            "eventName": "TxnDet_ReferencesChequeNumberGroup",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "TxnDet_ReferencesChequeNumber": {
+                  "type": "string",
+                  "description": "Denotes the Cheque number from CHEQUE.NUMBER field of underlying Teller "
+                },
+                "index": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "TxnDet_RemInfoUnstructuredList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_RemInfoUnstructuredList",
+            "eventName": "TxnDet_RemInfoUnstructuredList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_RemInfoUnstructured": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_RemInfoUnstructured",
+                "eventName": "TxnDet_RemInfoUnstructured",
+                "domainName": "IFEvent",
+                "description": "Holds the value from NARRATIVE.2 field of underlying Teller transaction",
+                "properties": [
+                  {
+                    "TxnDet_RemInfoUnstructured": {
+                      "type": "string",
+                      "description": "Holds the value from NARRATIVE.2 field of underlying Teller transaction"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "TxnDet_CreditorName": {
+            "type": "string",
+            "description": "Holds the PAYEE.NAME as mentioned in Cheque or Draft from Underlying teller transaction "
+          },
+          "TxnDet_RelatedDatesAcceptanceDateTime": {
+            "type": "string",
+            "description": "Denotes the System date during authorisation of underlying Teller"
+          }
+        }
+      ]
+    }
+  }
+}

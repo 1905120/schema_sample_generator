@@ -1,0 +1,133 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:DfCustomerBalanceReportingStaticData-DfAcLockedEvents",
+  "type": "object",
+  "eventName": "DfCustomerBalanceReportingStaticData-DfAcLockedEvents",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        }
+      }
+    },
+    "id": {
+      "type": "string",
+      "description": ""
+    },
+    "accountNumber": {
+      "type": "string",
+      "description": ""
+    },
+    "coCode": {
+      "type": "string",
+      "description": ""
+    },
+    "description": {
+      "type": "string",
+      "description": ""
+    },
+    "fromDate": {
+      "type": "string",
+      "description": ""
+    },
+    "toDate": {
+      "type": "string",
+      "description": ""
+    },
+    "lockedAmount": {
+      "type": "string",
+      "description": ""
+    },
+    "rcRetry": {
+      "type": "string",
+      "description": ""
+    },
+    "rcDetailId": {
+      "type": "string",
+      "description": ""
+    },
+    "blockPriority": {
+      "type": "string",
+      "description": ""
+    },
+    "transRef": {
+      "type": "string",
+      "description": ""
+    },
+    "paymentAmt": {
+      "type": "string",
+      "description": ""
+    },
+    "paymentCcy": {
+      "type": "string",
+      "description": ""
+    },
+    "recordStatus": {
+      "type": "string",
+      "description": ""
+    },
+    "inputterList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:inputterList",
+      "eventName": "inputterList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "inputter": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:inputter",
+          "eventName": "inputter",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "inputter": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "authoriser": {
+      "type": "string",
+      "description": ""
+    }
+  }
+}

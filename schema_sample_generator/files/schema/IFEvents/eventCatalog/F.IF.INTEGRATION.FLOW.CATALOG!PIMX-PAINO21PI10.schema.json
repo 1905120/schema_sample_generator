@@ -1,0 +1,1649 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:PIMX-PAINO21PI10",
+  "type": "object",
+  "eventName": "PIMX-PAINO21PI10",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "initgptynm": {
+      "type": "string",
+      "description": "Initiating Party Name"
+    },
+    "initgptyaddtype": {
+      "type": "string",
+      "description": "Initiating Party Address Type"
+    },
+    "initptypstadrlinGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:initptypstadrlinGroup",
+      "eventName": "initptypstadrlinGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "initptypstadrlinList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:initptypstadrlinList",
+            "eventName": "initptypstadrlinList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "initptypstadrlin": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:initptypstadrlin",
+                "eventName": "initptypstadrlin",
+                "domainName": "IFEvent",
+                "description": "Initiating Party Address Line",
+                "properties": [
+                  {
+                    "initptypstadrlin": {
+                      "type": "string",
+                      "description": "Initiating Party Address Line"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "initgptyidbic": {
+      "type": "string",
+      "description": "Initiating Party Identification BIC"
+    },
+    "dragtfininbic": {
+      "type": "string",
+      "description": "Debtor Agent Financial Institution BIC"
+    },
+    "dragtfininnm": {
+      "type": "string",
+      "description": "Debtor Agent Financial Institution Number"
+    },
+    "dragtpstaddtp": {
+      "type": "string",
+      "description": "Debtor Agent Postal Address Type"
+    },
+    "dragtpstaddlnGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:dragtpstaddlnGroup",
+      "eventName": "dragtpstaddlnGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "dragtpstaddlnList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:dragtpstaddlnList",
+            "eventName": "dragtpstaddlnList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "dragtpstaddln": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:dragtpstaddln",
+                "eventName": "dragtpstaddln",
+                "domainName": "IFEvent",
+                "description": "Debtor Agent Postal Address Line",
+                "properties": [
+                  {
+                    "dragtpstaddln": {
+                      "type": "string",
+                      "description": "Debtor Agent Postal Address Line"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "cragtfininbic": {
+      "type": "string",
+      "description": "Creditor Agent Financial Institution BIC"
+    },
+    "cragtfininnm": {
+      "type": "string",
+      "description": "Creditor Agent Financial Institution Number"
+    },
+    "cragtpstaddtp": {
+      "type": "string",
+      "description": "Creditor Agent Postal Address Type"
+    },
+    "cragtctry": {
+      "type": "string",
+      "description": "Creditor Agent Country"
+    },
+    "cragtpstaddlnGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:cragtpstaddlnGroup",
+      "eventName": "cragtpstaddlnGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "cragtpstaddlnList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:cragtpstaddlnList",
+            "eventName": "cragtpstaddlnList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "cragtpstaddln": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:cragtpstaddln",
+                "eventName": "cragtpstaddln",
+                "domainName": "IFEvent",
+                "description": "Creditor Agent Postal Address Line",
+                "properties": [
+                  {
+                    "cragtpstaddln": {
+                      "type": "string",
+                      "description": "Creditor Agent Postal Address Line"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "orgnlmsgnmidGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:orgnlmsgnmidGroup",
+      "eventName": "orgnlmsgnmidGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "orgnlmsgnmidList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:orgnlmsgnmidList",
+            "eventName": "orgnlmsgnmidList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "orgnlmsgnmid": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:orgnlmsgnmid",
+                "eventName": "orgnlmsgnmid",
+                "domainName": "IFEvent",
+                "description": "Original Message Name ID",
+                "properties": [
+                  {
+                    "orgnlmsgnmid": {
+                      "type": "string",
+                      "description": "Original Message Name ID"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "orggrpnboftxs": {
+      "type": "string",
+      "description": "Original Group Number Of Transactions"
+    },
+    "orggrpctrlsum": {
+      "type": "string",
+      "description": "Original Group Control Sum"
+    },
+    "grpsts": {
+      "type": "string",
+      "description": "Group Status"
+    },
+    "orderingnm": {
+      "type": "string",
+      "description": "Ordering Number"
+    },
+    "orderingpstadrtp": {
+      "type": "string",
+      "description": "Ordering Postal Address Type"
+    },
+    "orderingpstadrlnGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:orderingpstadrlnGroup",
+      "eventName": "orderingpstadrlnGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "orderingpstadrlnList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:orderingpstadrlnList",
+            "eventName": "orderingpstadrlnList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "orderingpstadrln": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:orderingpstadrln",
+                "eventName": "orderingpstadrln",
+                "domainName": "IFEvent",
+                "description": "Ordering Posting Address Line",
+                "properties": [
+                  {
+                    "orderingpstadrln": {
+                      "type": "string",
+                      "description": "Ordering Posting Address Line"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "orderingidbic": {
+      "type": "string",
+      "description": "Ordering ID BIC"
+    },
+    "grpinfstsrsncd": {
+      "type": "string",
+      "description": "Group Information Status Reason Code"
+    },
+    "grpinfstsaddlinf": {
+      "type": "string",
+      "description": "Group Information Status Additional Info"
+    },
+    "orgnlinstrid": {
+      "type": "string",
+      "description": "Original Instruction ID"
+    },
+    "orgnlendtoendid": {
+      "type": "string",
+      "description": "Original End to End ID"
+    },
+    "chrgsinfamt": {
+      "type": "string",
+      "description": "Charges Information Amount"
+    },
+    "orgtxnamt": {
+      "type": "string",
+      "description": "Original Transaction Amount"
+    },
+    "intrbksttlmdt": {
+      "type": "string",
+      "description": "Inter Bank Settlement Details"
+    },
+    "pmttpinfinstrprty": {
+      "type": "string",
+      "description": "Payment Type Information Instruction Priority"
+    },
+    "pmttpsvclvlcd": {
+      "type": "string",
+      "description": "Payment Type Service Level Code"
+    },
+    "ctgypurpcd": {
+      "type": "string",
+      "description": "Category Purpose Code"
+    },
+    "orgtxnpmtmtd": {
+      "type": "string",
+      "description": "Original Transaction Payment Mandate"
+    },
+    "rmtinfunstrdGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:rmtinfunstrdGroup",
+      "eventName": "rmtinfunstrdGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "rmtinfunstrdList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:rmtinfunstrdList",
+            "eventName": "rmtinfunstrdList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "rmtinfunstrd": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:rmtinfunstrd",
+                "eventName": "rmtinfunstrd",
+                "domainName": "IFEvent",
+                "description": "Remittance Information Unstructured",
+                "properties": [
+                  {
+                    "rmtinfunstrd": {
+                      "type": "string",
+                      "description": "Remittance Information Unstructured"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "rmtstrdissr": {
+      "type": "string",
+      "description": "Remittance Information Structured Issuer"
+    },
+    "rmtstrdnbGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:rmtstrdnbGroup",
+      "eventName": "rmtstrdnbGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "rmtstrdnbList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:rmtstrdnbList",
+            "eventName": "rmtstrdnbList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "rmtstrdnb": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:rmtstrdnb",
+                "eventName": "rmtstrdnb",
+                "domainName": "IFEvent",
+                "description": "Remittance Information Structured Number",
+                "properties": [
+                  {
+                    "rmtstrdnb": {
+                      "type": "string",
+                      "description": "Remittance Information Structured Number"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "rmtstdcrrfcd": {
+      "type": "string",
+      "description": "Remittance Information Structured Creditor Reference Code"
+    },
+    "rmtstdcrrf": {
+      "type": "string",
+      "description": "Remittance Information Structured Creditor Reference"
+    },
+    "ultmtdbtrnm": {
+      "type": "string",
+      "description": "Ultimate Debtor Name"
+    },
+    "ultdrpstladrtp": {
+      "type": "string",
+      "description": "Ultimate Debtor Postal Address Type"
+    },
+    "ultdrpstladrctry": {
+      "type": "string",
+      "description": "Ultimate Debtor Postal Address Country"
+    },
+    "ultdrpstladrlnGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ultdrpstladrlnGroup",
+      "eventName": "ultdrpstladrlnGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "ultdrpstladrlnList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:ultdrpstladrlnList",
+            "eventName": "ultdrpstladrlnList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "ultdrpstladrln": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:ultdrpstladrln",
+                "eventName": "ultdrpstladrln",
+                "domainName": "IFEvent",
+                "description": "Ultimate Debtor Postal Address Line",
+                "properties": [
+                  {
+                    "ultdrpstladrln": {
+                      "type": "string",
+                      "description": "Ultimate Debtor Postal Address Line"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "ultmtdridbic": {
+      "type": "string",
+      "description": "Ultimate Debtor Identification BIC"
+    },
+    "dbtracctiban": {
+      "type": "string",
+      "description": "Debtor Account IBAN"
+    },
+    "dbtracctid": {
+      "type": "string",
+      "description": "Debtor Account Id"
+    },
+    "dbtrccy": {
+      "type": "string",
+      "description": "Debtor Currency"
+    },
+    "cdtragtacctiban": {
+      "type": "string",
+      "description": "Creditor Agent Account IBAN"
+    },
+    "cdtragtacctd": {
+      "type": "string",
+      "description": "Creditor Agent Account Id"
+    },
+    "cdtrnm": {
+      "type": "string",
+      "description": "Creditor Name"
+    },
+    "cdtradrtp": {
+      "type": "string",
+      "description": "Creditor Address Type"
+    },
+    "cdtradrlineGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:cdtradrlineGroup",
+      "eventName": "cdtradrlineGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "cdtradrlineList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:cdtradrlineList",
+            "eventName": "cdtradrlineList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "cdtradrline": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:cdtradrline",
+                "eventName": "cdtradrline",
+                "domainName": "IFEvent",
+                "description": "Creditor Address Line",
+                "properties": [
+                  {
+                    "cdtradrline": {
+                      "type": "string",
+                      "description": "Creditor Address Line"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "cdtradrctry": {
+      "type": "string",
+      "description": "Creditor Address Country"
+    },
+    "cdtridbic": {
+      "type": "string",
+      "description": "Creditor Id BIC"
+    },
+    "cdtrid": {
+      "type": "string",
+      "description": "Creditor Id "
+    },
+    "cdtracctidiban": {
+      "type": "string",
+      "description": "Creditor Account Id IBAN"
+    },
+    "cdtracctid": {
+      "type": "string",
+      "description": "Creditor Account Id"
+    },
+    "ultmtcdtrnm": {
+      "type": "string",
+      "description": "Ultimate Creditor Name"
+    },
+    "ultmtcdtradrtp": {
+      "type": "string",
+      "description": "Ultimate Creditor Address Type"
+    },
+    "ultcdtrctry": {
+      "type": "string",
+      "description": "Ultimate Creditor Country"
+    },
+    "ultcdtrpstladrlnGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ultcdtrpstladrlnGroup",
+      "eventName": "ultcdtrpstladrlnGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "ultcdtrpstladrlnList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:ultcdtrpstladrlnList",
+            "eventName": "ultcdtrpstladrlnList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "ultcdtrpstladrln": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:ultcdtrpstladrln",
+                "eventName": "ultcdtrpstladrln",
+                "domainName": "IFEvent",
+                "description": "Ultimate Creditor Postal Address Line",
+                "properties": [
+                  {
+                    "ultcdtrpstladrln": {
+                      "type": "string",
+                      "description": "Ultimate Creditor Postal Address Line"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "ultmtcdtridbic": {
+      "type": "string",
+      "description": "Ultimate Creditor Id BIC"
+    },
+    "chrgsptybic": {
+      "type": "string",
+      "description": "Charges Party BIC"
+    },
+    "chrgsptynm": {
+      "type": "string",
+      "description": "Charges Party Name"
+    },
+    "chrgsptyadrtp": {
+      "type": "string",
+      "description": "Charges Party Address Type"
+    },
+    "chrgsptyadrlineGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:chrgsptyadrlineGroup",
+      "eventName": "chrgsptyadrlineGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "chrgsptyadrlineList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:chrgsptyadrlineList",
+            "eventName": "chrgsptyadrlineList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "chrgsptyadrline": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:chrgsptyadrline",
+                "eventName": "chrgsptyadrline",
+                "domainName": "IFEvent",
+                "description": "Charges Party Address Line",
+                "properties": [
+                  {
+                    "chrgsptyadrline": {
+                      "type": "string",
+                      "description": "Charges Party Address Line"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "rmtstdprtry": {
+      "type": "string",
+      "description": "Remittance Structured Information Proprietary"
+    },
+    "account": {
+      "type": "string",
+      "description": "Account"
+    },
+    "valueDate": {
+      "type": "string",
+      "description": "Value Date"
+    },
+    "appFormat": {
+      "type": "string",
+      "description": "Application Format"
+    },
+    "currency": {
+      "type": "string",
+      "description": "Currency"
+    },
+    "pmtinfid": {
+      "type": "string",
+      "description": "Payment Information Id"
+    },
+    "pmttpinfsvclvlcd": {
+      "type": "string",
+      "description": "Payment Type Information Service Level Code"
+    },
+    "pmttpinfctgypurp": {
+      "type": "string",
+      "description": "Payment Type Information Category Purpose Code"
+    },
+    "dbtridorgidanybic": {
+      "type": "string",
+      "description": "Debtor Id Organisation Idenfication BIC"
+    },
+    "dbtrnm": {
+      "type": "string",
+      "description": "Debtor Name"
+    },
+    "drpstadrdrctryres": {
+      "type": "string",
+      "description": "Debtor Postal Address Country of Residence"
+    },
+    "dridorgotrschmcd": {
+      "type": "string",
+      "description": "Debtor Id Organisation Other Identification Scheme Code"
+    },
+    "dridorgotrschmpr": {
+      "type": "string",
+      "description": "Debtor Id Organisation Other Identification Scheme Proprietary"
+    },
+    "dbtridorgidothrid": {
+      "type": "string",
+      "description": "Debtor Id Organisation Other Identification"
+    },
+    "drpridbirthdt": {
+      "type": "string",
+      "description": "Debtor Id Private Identification Birth Date"
+    },
+    "drpridbirthprvc": {
+      "type": "string",
+      "description": "Debtor Id Private Identification Province of Birth"
+    },
+    "drpridbirthcity": {
+      "type": "string",
+      "description": "Debtor Id Private Identification City of Birth"
+    },
+    "drpridbirthctry": {
+      "type": "string",
+      "description": "Debtor Id Private Identification Country of Birth"
+    },
+    "dbtrprvtidothrid": {
+      "type": "string",
+      "description": "Debtor Id Private Identification Other Identification"
+    },
+    "drpridotrcd": {
+      "type": "string",
+      "description": "Debtor Id Private Identification Other Identification Scheme Code"
+    },
+    "drpridotrprty": {
+      "type": "string",
+      "description": "Debtor Id Private Identification Other Identification Scheme Proprietary"
+    },
+    "drpridothrisr": {
+      "type": "string",
+      "description": "Debtor Id Private Identification Other Identification Issuer"
+    },
+    "ultmtdridorgidbic": {
+      "type": "string",
+      "description": "Ultimate Debtor Id Organisation Identification BIC"
+    },
+    "ultmtdridorgcd": {
+      "type": "string",
+      "description": "Ultimate Debtor Id Organisation Scheme Code"
+    },
+    "ultmtdridorgprtry": {
+      "type": "string",
+      "description": "Ultimate Debtor Id Organisation Scheme Proprietary"
+    },
+    "ultmtdridorgissr": {
+      "type": "string",
+      "description": "Ultimate Debtor Id Organisation Issuer"
+    },
+    "uldrpridbirthdt": {
+      "type": "string",
+      "description": "Ultimate Debtor Id Private Identification Birth Date"
+    },
+    "uldrpridbirthprvc": {
+      "type": "string",
+      "description": "Ultimate Debtor Id Private Identification Province of Birth"
+    },
+    "uldrpridbirthcity": {
+      "type": "string",
+      "description": "Ultimate Debtor Id Private Identification City of Birth"
+    },
+    "uldrpridbirthctry": {
+      "type": "string",
+      "description": "Ultimate Debtor Id Private Identification Country of Birth"
+    },
+    "uldrpridotrcd": {
+      "type": "string",
+      "description": "Ultimate Debtor Id Private Identification Other Identification Scheme Code"
+    },
+    "uldrpridotrprty": {
+      "type": "string",
+      "description": "Ultimate Debtor Id Private Identification Other Identification Scheme Proprietary"
+    },
+    "uldrpridothrisr": {
+      "type": "string",
+      "description": "Ultimate Debtor Id Private Identification Other Identification Issuer"
+    },
+    "crinfuldrothrid": {
+      "type": "string",
+      "description": "Creditor Information Ultimate Debtor Id Other Identification"
+    },
+    "cridorgidothrid": {
+      "type": "string",
+      "description": "Creditor Id Organisation Other Identification "
+    },
+    "cridorgidothrcd": {
+      "type": "string",
+      "description": "Creditor Id Organisation Other Identification Scheme Code"
+    },
+    "cridorgidothrprty": {
+      "type": "string",
+      "description": "Creditor Id Organisation Other Identification Scheme Proprietary"
+    },
+    "crpvtidbirthdt": {
+      "type": "string",
+      "description": "Creditor Private Identification Birth Date"
+    },
+    "crpvtidbirthprvc": {
+      "type": "string",
+      "description": "Creditor Private Identification Province of Birth"
+    },
+    "crpvtidbirthcity": {
+      "type": "string",
+      "description": "Creditor Private Identification City of Birth"
+    },
+    "crpvtidbirthctry": {
+      "type": "string",
+      "description": "Creditor Private Identification Country of Birth"
+    },
+    "cridpvtothrid": {
+      "type": "string",
+      "description": "Creditor Private Identification Other Identification"
+    },
+    "cridpvtothrcd": {
+      "type": "string",
+      "description": "Creditor Private Identification Other Identification Scheme Code"
+    },
+    "cridpvtothrprty": {
+      "type": "string",
+      "description": "Creditor Private Identification Other Identification Scheme Proprietary"
+    },
+    "cridpvtothrissr": {
+      "type": "string",
+      "description": "Creditor Private Identification Other Identification Issuer"
+    },
+    "crptyctctdtlmobnb": {
+      "type": "string",
+      "description": "Credit Party Creditor Contact Details Mobile Number"
+    },
+    "crptyctctdtlfaxnb": {
+      "type": "string",
+      "description": "Credit Party Creditor Contact Details Fax Number"
+    },
+    "crptyctctdtlemlad": {
+      "type": "string",
+      "description": "Credit Party Creditor Contact Details Email Address"
+    },
+    "crptyctctdtlothr": {
+      "type": "string",
+      "description": "Credit Party Creditor Contact Details Other"
+    },
+    "ulcridorgidanybic": {
+      "type": "string",
+      "description": "Ultimate Creditor Id Organisation Identification BIC"
+    },
+    "ulcridothrid": {
+      "type": "string",
+      "description": "Ultimate Creditor Id Other Identification"
+    },
+    "ulcridorgidothrcd": {
+      "type": "string",
+      "description": "Ultimate Creditor Identification Organisation Id Other Scheme Code"
+    },
+    "ulcridorgidotrprt": {
+      "type": "string",
+      "description": "Ultimate Creditor Identification Organisation Id Other Proprietary"
+    },
+    "ulcridorgidothrid": {
+      "type": "string",
+      "description": "Ultimate Creditor Identification Organisation Id Other Id"
+    },
+    "ulcrpvtidbirthdt": {
+      "type": "string",
+      "description": "Ultimate Creditor Private Identification Birth Date"
+    },
+    "ulcrpvtidbirthprv": {
+      "type": "string",
+      "description": "Ultimate Creditor Private Identification Province of Birth"
+    },
+    "ulcrpvtidbirthcty": {
+      "type": "string",
+      "description": "Ultimate Creditor Private Identification City of Birth"
+    },
+    "ulcrpvtidbirthctr": {
+      "type": "string",
+      "description": "Ultimate Creditor Private Identification Country of Birth"
+    },
+    "ulcridpvtothrid": {
+      "type": "string",
+      "description": "Ultimate Creditor Identification Private Other Id"
+    },
+    "ulcridpvtothrcd": {
+      "type": "string",
+      "description": "Ultimate Creditor Identification Private Other Scheme Code"
+    },
+    "ulcridpvtothrprty": {
+      "type": "string",
+      "description": "Ultimate Creditor Identification Private Other Proprietary"
+    },
+    "ulcridpvtothrissr": {
+      "type": "string",
+      "description": "Ultimate Creditor Identification Private Other Issuer"
+    },
+    "crftxinfcragtacct": {
+      "type": "string",
+      "description": "Creditor Transaction Information Credito Agent Account"
+    },
+    "initgptyorgidbic": {
+      "type": "string",
+      "description": "Initiating Party Organisation Id BIC"
+    },
+    "txinfendtoend": {
+      "type": "string",
+      "description": "Transaction Information End to End"
+    },
+    "txinfinstrid": {
+      "type": "string",
+      "description": "Transaction Information Instruction Id"
+    },
+    "cdtrctctdtsnm": {
+      "type": "string",
+      "description": "Creditor Contact Details Name"
+    },
+    "cdtrorgidbic": {
+      "type": "string",
+      "description": "Creditor Organisation Identification BIC"
+    },
+    "cdtrpstladrlnGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:cdtrpstladrlnGroup",
+      "eventName": "cdtrpstladrlnGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "cdtrpstladrlnList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:cdtrpstladrlnList",
+            "eventName": "cdtrpstladrlnList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "cdtrpstladrln": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:cdtrpstladrln",
+                "eventName": "cdtrpstladrln",
+                "domainName": "IFEvent",
+                "description": "Creditor Postal Address Line",
+                "properties": [
+                  {
+                    "cdtrpstladrln": {
+                      "type": "string",
+                      "description": "Creditor Postal Address Line"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "cdtrpstladrctry": {
+      "type": "string",
+      "description": "Creditor Postal Address Country"
+    },
+    "ornltxrfpmtmthd": {
+      "type": "string",
+      "description": "Original Transaction Reference Payment Method"
+    },
+    "ornltxrfinstrprty": {
+      "type": "string",
+      "description": "Original Transaction Reference Instruction Party"
+    },
+    "ornltxrfrqecdt": {
+      "type": "string",
+      "description": "Original Transaction Reference Request End Date"
+    },
+    "rmtinfstcdtrref": {
+      "type": "string",
+      "description": "Remittance Information Structured Creditor Reference"
+    },
+    "rmtinfstcdtrcd": {
+      "type": "string",
+      "description": "Remittance Information Structured Creditor Code"
+    },
+    "rmtinfstcdtrissr": {
+      "type": "string",
+      "description": "Remittance Information Structured Creditor Issuer"
+    },
+    "rmtinfustrd": {
+      "type": "string",
+      "description": "Remittance Information Unstructured"
+    },
+    "txinfandstsid": {
+      "type": "string",
+      "description": "Transaction Information and Status Id"
+    },
+    "txinfandsts": {
+      "type": "string",
+      "description": "Transaction Infromation and Status"
+    },
+    "dbtrpstladrlnGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:dbtrpstladrlnGroup",
+      "eventName": "dbtrpstladrlnGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "dbtrpstladrlnList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:dbtrpstladrlnList",
+            "eventName": "dbtrpstladrlnList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "dbtrpstladrln": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:dbtrpstladrln",
+                "eventName": "dbtrpstladrln",
+                "domainName": "IFEvent",
+                "description": "Debtor Postal Address Line",
+                "properties": [
+                  {
+                    "dbtrpstladrln": {
+                      "type": "string",
+                      "description": "Debtor Postal Address Line"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "grphdrmsgid": {
+      "type": "string",
+      "description": "Group Header Message Id"
+    },
+    "dtagtaddln": {
+      "type": "string",
+      "description": "Debtor Agent Address Line"
+    },
+    "dtpostadln": {
+      "type": "string",
+      "description": "Debtor Posting Address Line"
+    },
+    "dbpsadrlnGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:dbpsadrlnGroup",
+      "eventName": "dbpsadrlnGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "dbpsadrlnList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:dbpsadrlnList",
+            "eventName": "dbpsadrlnList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "dbpsadrln": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:dbpsadrln",
+                "eventName": "dbpsadrln",
+                "domainName": "IFEvent",
+                "description": "Debtor Postal Address Line",
+                "properties": [
+                  {
+                    "dbpsadrln": {
+                      "type": "string",
+                      "description": "Debtor Postal Address Line"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "ordcus": {
+      "type": "string",
+      "description": "Ordering Customer"
+    },
+    "ordcusnm": {
+      "type": "string",
+      "description": "Ordering Customer Number"
+    },
+    "bendept": {
+      "type": "string",
+      "description": "Beneficiary Department"
+    },
+    "bensubdept": {
+      "type": "string",
+      "description": "Beneficiary Sub Department"
+    },
+    "benstreetnm": {
+      "type": "string",
+      "description": "Beneficiary Street Name"
+    },
+    "benbuildnm": {
+      "type": "string",
+      "description": "Beneficiary Building Name"
+    },
+    "benbuildno": {
+      "type": "string",
+      "description": "Beneficiary Building Number"
+    },
+    "benpostbox": {
+      "type": "string",
+      "description": "Beneficiary Post Box"
+    },
+    "benbuildroomno": {
+      "type": "string",
+      "description": "Beneficiary Building Room Number"
+    },
+    "benpostcd": {
+      "type": "string",
+      "description": "Beneficiary Postal Code"
+    },
+    "bentwnloc": {
+      "type": "string",
+      "description": "Beneficiary Town Location "
+    },
+    "bendistrict": {
+      "type": "string",
+      "description": "Beneficairy District"
+    },
+    "benctrysubdiv": {
+      "type": "string",
+      "description": "Beneficiary Country Sub Division"
+    },
+    "benbuildflr": {
+      "type": "string",
+      "description": "Beneficiary Building Floor"
+    },
+    "bentwn": {
+      "type": "string",
+      "description": "Beneficiary Town"
+    },
+    "cdtragtlei": {
+      "type": "string",
+      "description": "Creditor Agent LEI"
+    },
+    "cdtragtnm": {
+      "type": "string",
+      "description": "Creditor Agent Name"
+    },
+    "cdtragtpostcd": {
+      "type": "string",
+      "description": "Creditor Agent Postal Code"
+    },
+    "cdtragttwn": {
+      "type": "string",
+      "description": "Creditor Agent Town"
+    },
+    "orddept": {
+      "type": "string",
+      "description": "Ordering Department"
+    },
+    "ordsubdept": {
+      "type": "string",
+      "description": "Ordering Sub Department"
+    },
+    "ordstreetnm": {
+      "type": "string",
+      "description": "Ordering Street Number"
+    },
+    "ordbuildno": {
+      "type": "string",
+      "description": "Ordering Building Number"
+    },
+    "ordbuildnm": {
+      "type": "string",
+      "description": "Ordering Building Name"
+    },
+    "ordbuildflr": {
+      "type": "string",
+      "description": "Ordering Building Floor"
+    },
+    "ordpostbox": {
+      "type": "string",
+      "description": "Ordering Post Box"
+    },
+    "ordbuildroomno": {
+      "type": "string",
+      "description": "Ordering Build Room Number"
+    },
+    "ordpostcd": {
+      "type": "string",
+      "description": "Orderng Postal Code"
+    },
+    "ordtwnloc": {
+      "type": "string",
+      "description": "Ordering Town Location"
+    },
+    "orddistrict": {
+      "type": "string",
+      "description": "Ordering District"
+    },
+    "ordctrysubdiv": {
+      "type": "string",
+      "description": "Ordering Country Sub Division"
+    },
+    "ultdbtdept": {
+      "type": "string",
+      "description": "Ultimate Debtor Department"
+    },
+    "ultdbtsubdept": {
+      "type": "string",
+      "description": "Ultimate Debtor Sub Department"
+    },
+    "ultdbtstreetnm": {
+      "type": "string",
+      "description": "Ultimate Debtor Street Name"
+    },
+    "ultdbtbuildno": {
+      "type": "string",
+      "description": "Ultimate Debtor Building Number"
+    },
+    "ultdbtbuildnm": {
+      "type": "string",
+      "description": "Ultimate Debtor Building Name"
+    },
+    "ultdbtbuildflr": {
+      "type": "string",
+      "description": "Ultimate Debtor Building Floor"
+    },
+    "ultdbtpostcd": {
+      "type": "string",
+      "description": "Ultimate Debtor Postal Code"
+    },
+    "ultdbttwnloc": {
+      "type": "string",
+      "description": "Ultimate Debtor Town Location"
+    },
+    "ultdbtdistrict": {
+      "type": "string",
+      "description": "Ultimate Debtor District"
+    },
+    "ultdbtctrysubdiv": {
+      "type": "string",
+      "description": "Ultimate Debtor Country Sub Division"
+    },
+    "ultcdtdept": {
+      "type": "string",
+      "description": "Ultimate Creditor Department"
+    },
+    "ultcdtsubdept": {
+      "type": "string",
+      "description": "Ultimate Creditor Sub Department"
+    },
+    "ultcdtstreetnm": {
+      "type": "string",
+      "description": "Ultimate Creditor Street Name"
+    },
+    "ultcdtbuildno": {
+      "type": "string",
+      "description": "Ultimate Creditor Building Number"
+    },
+    "ultcdtbuildnm": {
+      "type": "string",
+      "description": "Ultimate Creditor Building Name"
+    },
+    "ultcdtbuildflr": {
+      "type": "string",
+      "description": "Ultimate Creditor Building Floor"
+    },
+    "ultcdtbuildroomno": {
+      "type": "string",
+      "description": "Ultimate Creditor Building Room Number"
+    },
+    "ultcdtpostcd": {
+      "type": "string",
+      "description": "Ultimate Creditor Postal Code"
+    },
+    "ultcdttwnloc": {
+      "type": "string",
+      "description": "Ultimate Creditor Town Location"
+    },
+    "ultcdtdistrict": {
+      "type": "string",
+      "description": "Ultimate Creditor District"
+    },
+    "ultcdtctrysubdiv": {
+      "type": "string",
+      "description": "Ultimate Creditor Country Sub Division"
+    },
+    "ordtwn": {
+      "type": "string",
+      "description": "Ordering Town"
+    },
+    "ultcdttwn": {
+      "type": "string",
+      "description": "Ultimate Creditor Town"
+    },
+    "ultdbttwn": {
+      "type": "string",
+      "description": "Ultimate Debtor Town"
+    },
+    "dbtagtclrcd": {
+      "type": "string",
+      "description": "Debtor Agent Clearing Code"
+    },
+    "dbtagtnm": {
+      "type": "string",
+      "description": "Debtor Agent Name"
+    },
+    "dbtagtbic": {
+      "type": "string",
+      "description": "Debtor Agent BIC"
+    },
+    "ultcdtpostbox": {
+      "type": "string",
+      "description": "Ultimate Creditor Post Box"
+    },
+    "ultdbtpostbox": {
+      "type": "string",
+      "description": "Ultimate Debtor Post Box"
+    },
+    "ultdbtbuildroomno": {
+      "type": "string",
+      "description": "Ultimate Debtor Building Room Number"
+    },
+    "dbtagtidentfr": {
+      "type": "string",
+      "description": "Debtor Agent Identifier"
+    },
+    "cdtragtidentfr": {
+      "type": "string",
+      "description": "Creditor Agent Identifier"
+    },
+    "cdtragtclrcd": {
+      "type": "string",
+      "description": "Creditor Agent Clearing Code"
+    },
+    "purpprop": {
+      "type": "string",
+      "description": "Purpose Proprietary"
+    },
+    "purpcd": {
+      "type": "string",
+      "description": "Purpose Code"
+    },
+    "debtoraccblob": {
+      "type": "string",
+      "description": "Debtor Account Blob"
+    },
+    "creditoraccblob": {
+      "type": "string",
+      "description": "Creditor Account Blob"
+    },
+    "orderingidlei": {
+      "type": "string",
+      "description": "Ordering ID LEI"
+    },
+    "cdtridlei": {
+      "type": "string",
+      "description": "Creditor Id LEI"
+    },
+    "ultmtdridlei": {
+      "type": "string",
+      "description": "Ultimate Debtor Id LEI"
+    },
+    "ultmtcdtridlei": {
+      "type": "string",
+      "description": "Ultimate Creditor Id LEI"
+    },
+    "carrierAddrNoList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:carrierAddrNoList",
+      "eventName": "carrierAddrNoList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "carrierAddrNo": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:carrierAddrNo",
+          "eventName": "carrierAddrNo",
+          "domainName": "IFEvent",
+          "description": "Carrier Address Number",
+          "properties": [
+            {
+              "carrierAddrNo": {
+                "type": "string",
+                "description": "Carrier Address Number"
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "toAddressGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:toAddressGroup",
+      "eventName": "toAddressGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "toAddressList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:toAddressList",
+            "eventName": "toAddressList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "toAddress": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:toAddress",
+                "eventName": "toAddress",
+                "domainName": "IFEvent",
+                "description": "To Address",
+                "properties": [
+                  {
+                    "toAddress": {
+                      "type": "string",
+                      "description": "To Address"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "fromAddressList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:fromAddressList",
+      "eventName": "fromAddressList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "fromAddress": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:fromAddress",
+          "eventName": "fromAddress",
+          "domainName": "IFEvent",
+          "description": "From Address",
+          "properties": [
+            {
+              "fromAddress": {
+                "type": "string",
+                "description": "From Address"
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "bankDate": {
+      "type": "string",
+      "description": "Bank Date"
+    },
+    "copyNumberList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:copyNumberList",
+      "eventName": "copyNumberList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "copyNumber": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:copyNumber",
+          "eventName": "copyNumber",
+          "domainName": "IFEvent",
+          "description": "Copy Number",
+          "properties": [
+            {
+              "copyNumber": {
+                "type": "string",
+                "description": "Copy Number"
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "msgPdeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:msgPdeList",
+      "eventName": "msgPdeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "msgPde": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:msgPde",
+          "eventName": "msgPde",
+          "domainName": "IFEvent",
+          "description": "Message PDE",
+          "properties": [
+            {
+              "msgPde": {
+                "type": "string",
+                "description": "Message PDE"
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

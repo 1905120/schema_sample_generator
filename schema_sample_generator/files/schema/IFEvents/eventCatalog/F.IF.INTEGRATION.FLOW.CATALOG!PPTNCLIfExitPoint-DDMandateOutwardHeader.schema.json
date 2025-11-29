@@ -1,0 +1,136 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:PPTNCLIfExitPoint-DDMandateOutwardHeader",
+  "type": "object",
+  "eventName": "PPTNCLIfExitPoint-DDMandateOutwardHeader",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "Direction": {
+      "type": "string",
+      "description": ""
+    },
+    "OperationDate": {
+      "type": "string",
+      "description": ""
+    },
+    "ReceiversRib": {
+      "type": "string",
+      "description": ""
+    },
+    "DestinationBankCode": {
+      "type": "string",
+      "description": ""
+    },
+    "TransmittersNationalCode": {
+      "type": "string",
+      "description": ""
+    },
+    "ReferenceNumberOfMandateContract": {
+      "type": "string",
+      "description": ""
+    },
+    "ReceiverCodeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:ReceiverCodeList",
+      "eventName": "ReceiverCodeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "ReceiverCode": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:ReceiverCode",
+          "eventName": "ReceiverCode",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "ReceiverCode": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "UpdateCode": {
+      "type": "string",
+      "description": ""
+    },
+    "Id": {
+      "type": "string",
+      "description": ""
+    },
+    "TransmitterBankCode": {
+      "type": "string",
+      "description": ""
+    },
+    "CurrencyCode": {
+      "type": "string",
+      "description": ""
+    },
+    "LotNew": {
+      "type": "string",
+      "description": ""
+    }
+  }
+}

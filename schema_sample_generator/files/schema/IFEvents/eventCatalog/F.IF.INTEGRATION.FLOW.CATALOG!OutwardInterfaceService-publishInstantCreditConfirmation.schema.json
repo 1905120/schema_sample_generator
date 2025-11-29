@@ -1,0 +1,162 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:OutwardInterfaceService-publishInstantCreditConfirmation",
+  "type": "object",
+  "eventName": "OutwardInterfaceService-publishInstantCreditConfirmation",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "ipaymentdetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ipaymentdetails",
+      "eventName": "ipaymentdetails",
+      "domainName": "IFEvent",
+      "description": "Payments details enriched during the payment processing",
+      "properties": [
+        {
+          "paymentSystemReference": {
+            "type": "string",
+            "description": ""
+          },
+          "endToEndReference": {
+            "type": "string",
+            "description": ""
+          },
+          "settlementDate": {
+            "type": "string",
+            "description": ""
+          },
+          "creditAccountNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "paymentAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "paymentCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "ChargeAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "chargeAmountCurrency": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "incomingmessage": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:incomingmessage",
+      "eventName": "incomingmessage",
+      "domainName": "IFEvent",
+      "description": "Raw Incoming Message",
+      "properties": [
+        {
+          "originalCreditMsg": {
+            "type": "string",
+            "description": ""
+          },
+          "originalConfrirmationMsg": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "reserved1": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:reserved1",
+      "eventName": "reserved1",
+      "domainName": "IFEvent",
+      "description": "Reserved Field",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "reserved2": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:reserved2",
+      "eventName": "reserved2",
+      "domainName": "IFEvent",
+      "description": "Reserved Field",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "reserved3": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:reserved3",
+      "eventName": "reserved3",
+      "domainName": "IFEvent",
+      "description": "Reserved Field",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    }
+  }
+}

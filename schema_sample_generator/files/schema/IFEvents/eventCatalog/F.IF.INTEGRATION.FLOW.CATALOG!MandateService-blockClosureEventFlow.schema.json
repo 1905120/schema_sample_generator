@@ -1,0 +1,815 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:MandateService-blockClosureEventFlow",
+  "type": "object",
+  "eventName": "MandateService-blockClosureEventFlow",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "iddddirecord": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:iddddirecord",
+      "eventName": "iddddirecord",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "Id": {
+            "type": "string",
+            "description": ""
+          },
+          "Description": {
+            "type": "string",
+            "description": ""
+          },
+          "ParamId": {
+            "type": "string",
+            "description": ""
+          },
+          "CustomerNo": {
+            "type": "string",
+            "description": ""
+          },
+          "ClearSysRef": {
+            "type": "string",
+            "description": ""
+          },
+          "DestAcctNo": {
+            "type": "string",
+            "description": ""
+          },
+          "DestAcctName": {
+            "type": "string",
+            "description": ""
+          },
+          "BcSortCode": {
+            "type": "string",
+            "description": ""
+          },
+          "Currency": {
+            "type": "string",
+            "description": ""
+          },
+          "InwardAccount": {
+            "type": "string",
+            "description": ""
+          },
+          "Origin": {
+            "type": "string",
+            "description": ""
+          },
+          "CombineDdItems": {
+            "type": "string",
+            "description": ""
+          },
+          "Status": {
+            "type": "string",
+            "description": ""
+          },
+          "StatusHist": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:StatusHist",
+            "eventName": "StatusHist",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "StatusDate": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:StatusDate",
+            "eventName": "StatusDate",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "ReturnCode": {
+            "type": "string",
+            "description": ""
+          },
+          "RetReason": {
+            "type": "string",
+            "description": ""
+          },
+          "CreateDate": {
+            "type": "string",
+            "description": ""
+          },
+          "ActivityCode": {
+            "type": "string",
+            "description": ""
+          },
+          "MessageType": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:MessageType",
+            "eventName": "MessageType",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "MsgClassNo": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:MsgClassNo",
+            "eventName": "MsgClassNo",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "OvrCarrier": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:OvrCarrier",
+            "eventName": "OvrCarrier",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "OvrDelAddr": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:OvrDelAddr",
+            "eventName": "OvrDelAddr",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "SendMessage": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:SendMessage",
+            "eventName": "SendMessage",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "DeliveryRef": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:DeliveryRef",
+            "eventName": "DeliveryRef",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "StandAlone": {
+            "type": "string",
+            "description": ""
+          },
+          "CycleFrequency": {
+            "type": "string",
+            "description": ""
+          },
+          "TerminationDate": {
+            "type": "string",
+            "description": ""
+          },
+          "StandAloneAmt": {
+            "type": "string",
+            "description": ""
+          },
+          "CurrencyMarket": {
+            "type": "string",
+            "description": ""
+          },
+          "Signatory": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Signatory",
+            "eventName": "Signatory",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "FutureFrequency": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:FutureFrequency",
+            "eventName": "FutureFrequency",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "FutureAmount": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:FutureAmount",
+            "eventName": "FutureAmount",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "FutureEndDate": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:FutureEndDate",
+            "eventName": "FutureEndDate",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "RequestType": {
+            "type": "string",
+            "description": ""
+          },
+          "AcctForIntReq": {
+            "type": "string",
+            "description": ""
+          },
+          "InwardCreated": {
+            "type": "string",
+            "description": ""
+          },
+          "IbanDestAcct": {
+            "type": "string",
+            "description": ""
+          },
+          "IbanInwardAcct": {
+            "type": "string",
+            "description": ""
+          },
+          "CreditorId": {
+            "type": "string",
+            "description": ""
+          },
+          "MandateScheme": {
+            "type": "string",
+            "description": ""
+          },
+          "DebBankBic": {
+            "type": "string",
+            "description": ""
+          },
+          "DebName": {
+            "type": "string",
+            "description": ""
+          },
+          "DebAddress": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:DebAddress",
+            "eventName": "DebAddress",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "DebCountry": {
+            "type": "string",
+            "description": ""
+          },
+          "DebSignature": {
+            "type": "string",
+            "description": ""
+          },
+          "DebBicBei": {
+            "type": "string",
+            "description": ""
+          },
+          "DebDob": {
+            "type": "string",
+            "description": ""
+          },
+          "DebBirthProvnc": {
+            "type": "string",
+            "description": ""
+          },
+          "DebBirthCountry": {
+            "type": "string",
+            "description": ""
+          },
+          "DebBirthCity": {
+            "type": "string",
+            "description": ""
+          },
+          "DebOtherIdType": {
+            "type": "string",
+            "description": ""
+          },
+          "DebOtherId": {
+            "type": "string",
+            "description": ""
+          },
+          "DebSchemeCode": {
+            "type": "string",
+            "description": ""
+          },
+          "DebSchemePrpty": {
+            "type": "string",
+            "description": ""
+          },
+          "DebSchemeIssuer": {
+            "type": "string",
+            "description": ""
+          },
+          "UltDebName": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:UltDebName",
+            "eventName": "UltDebName",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "UltDebBicBei": {
+            "type": "string",
+            "description": ""
+          },
+          "UltDebDob": {
+            "type": "string",
+            "description": ""
+          },
+          "UltDebBrPrvnc": {
+            "type": "string",
+            "description": ""
+          },
+          "UltDebBrCountry": {
+            "type": "string",
+            "description": ""
+          },
+          "UltDebBrCity": {
+            "type": "string",
+            "description": ""
+          },
+          "UltDebOtIdType": {
+            "type": "string",
+            "description": ""
+          },
+          "UltDebOtherId": {
+            "type": "string",
+            "description": ""
+          },
+          "UltDebSchemeCde": {
+            "type": "string",
+            "description": ""
+          },
+          "UltDebSchmePrty": {
+            "type": "string",
+            "description": ""
+          },
+          "UltDebSchmeIssr": {
+            "type": "string",
+            "description": ""
+          },
+          "CredName": {
+            "type": "string",
+            "description": ""
+          },
+          "CredAddress": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:CredAddress",
+            "eventName": "CredAddress",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "CredCountry": {
+            "type": "string",
+            "description": ""
+          },
+          "UltCredName": {
+            "type": "string",
+            "description": ""
+          },
+          "UltCredBicBei": {
+            "type": "string",
+            "description": ""
+          },
+          "UltCredDob": {
+            "type": "string",
+            "description": ""
+          },
+          "UltCredBrPrvnc": {
+            "type": "string",
+            "description": ""
+          },
+          "UltCredBrCountry": {
+            "type": "string",
+            "description": ""
+          },
+          "UltCredBrCity": {
+            "type": "string",
+            "description": ""
+          },
+          "UltCredOtIdType": {
+            "type": "string",
+            "description": ""
+          },
+          "UltCredOtId": {
+            "type": "string",
+            "description": ""
+          },
+          "UltCredSchmeCde": {
+            "type": "string",
+            "description": ""
+          },
+          "UltCredSchPrty": {
+            "type": "string",
+            "description": ""
+          },
+          "UltCredSchIssur": {
+            "type": "string",
+            "description": ""
+          },
+          "TypeOfPayment": {
+            "type": "string",
+            "description": ""
+          },
+          "DateOfSigning": {
+            "type": "string",
+            "description": ""
+          },
+          "ContractDesc": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:ContractDesc",
+            "eventName": "ContractDesc",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "MandateType": {
+            "type": "string",
+            "description": ""
+          },
+          "StatusChngReason": {
+            "type": "string",
+            "description": ""
+          },
+          "DateLastUsed": {
+            "type": "string",
+            "description": ""
+          },
+          "LinkedDdMandate": {
+            "type": "string",
+            "description": ""
+          },
+          "AmendIndicat": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgDebAcct": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgDebBic": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgCreditorId": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgCreditorName": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgUmrRef": {
+            "type": "string",
+            "description": ""
+          },
+          "AmendEffDate": {
+            "type": "string",
+            "description": ""
+          },
+          "UndContIdent": {
+            "type": "string",
+            "description": ""
+          },
+          "DebtorBnkClearingCode": {
+            "type": "string",
+            "description": ""
+          },
+          "DebtorBankName": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:DebtorBankName",
+            "eventName": "DebtorBankName",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "DebtorBankAddress": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:DebtorBankAddress",
+            "eventName": "DebtorBankAddress",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "DebtorAcctType": {
+            "type": "string",
+            "description": ""
+          },
+          "RemittanceInfo": {
+            "type": "string",
+            "description": ""
+          },
+          "CategoryCode": {
+            "type": "string",
+            "description": ""
+          },
+          "CategProprietary": {
+            "type": "string",
+            "description": ""
+          },
+          "PurposeCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PurposeProprietary": {
+            "type": "string",
+            "description": ""
+          },
+          "MandateChannel": {
+            "type": "string",
+            "description": ""
+          },
+          "FailedTransRef": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:FailedTransRef",
+            "eventName": "FailedTransRef",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "TransactionCode": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:TransactionCode",
+            "eventName": "TransactionCode",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "FailureReasonCode": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:FailureReasonCode",
+            "eventName": "FailureReasonCode",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "SettlementDate": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:SettlementDate",
+            "eventName": "SettlementDate",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "LocalRef": {
+            "type": "string",
+            "description": ""
+          },
+          "Override": {
+            "type": "string",
+            "description": ""
+          },
+          "RecordStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "CurrNo": {
+            "type": "string",
+            "description": ""
+          },
+          "Inputter": {
+            "type": "string",
+            "description": ""
+          },
+          "DateTime": {
+            "type": "string",
+            "description": ""
+          },
+          "Authoriser": {
+            "type": "string",
+            "description": ""
+          },
+          "CoCode": {
+            "type": "string",
+            "description": ""
+          },
+          "DeptCode": {
+            "type": "string",
+            "description": ""
+          },
+          "AuditorCode": {
+            "type": "string",
+            "description": ""
+          },
+          "AuditDateTime": {
+            "type": "string",
+            "description": ""
+          },
+          "Reserved1": {
+            "type": "string",
+            "description": ""
+          },
+          "MandateService": {
+            "type": "string",
+            "description": ""
+          },
+          "CredOtherIdType": {
+            "type": "string",
+            "description": ""
+          },
+          "CredSchemeCode": {
+            "type": "string",
+            "description": ""
+          },
+          "CredSchemeProprietary": {
+            "type": "string",
+            "description": ""
+          },
+          "CredSchemeIssuer": {
+            "type": "string",
+            "description": ""
+          },
+          "ReceivedRequestId": {
+            "type": "string",
+            "description": ""
+          },
+          "OriginatedBy": {
+            "type": "string",
+            "description": ""
+          },
+          "AmendmentReason": {
+            "type": "string",
+            "description": ""
+          },
+          "MaxNoCollections": {
+            "type": "string",
+            "description": ""
+          },
+          "StartDate": {
+            "type": "string",
+            "description": ""
+          },
+          "Frequency": {
+            "type": "string",
+            "description": ""
+          },
+          "EndDate": {
+            "type": "string",
+            "description": ""
+          },
+          "PeriodStartDate": {
+            "type": "string",
+            "description": ""
+          },
+          "PeriodEndDate": {
+            "type": "string",
+            "description": ""
+          },
+          "NoOfSuccCollection": {
+            "type": "string",
+            "description": ""
+          },
+          "LatestCollectionDetId": {
+            "type": "string",
+            "description": ""
+          },
+          "PendingMandateRequest": {
+            "type": "string",
+            "description": ""
+          },
+          "RelatedMandateRequest": {
+            "type": "string",
+            "description": ""
+          },
+          "blockClosureUpdate": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

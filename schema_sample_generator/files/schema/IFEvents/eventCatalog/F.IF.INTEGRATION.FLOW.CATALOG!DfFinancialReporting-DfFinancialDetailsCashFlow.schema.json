@@ -1,0 +1,171 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:DfFinancialReporting-DfFinancialDetailsCashFlow",
+  "type": "object",
+  "eventName": "DfFinancialReporting-DfFinancialDetailsCashFlow",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        }
+      }
+    },
+    "ifinancialdetailscashflow": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ifinancialdetailscashflow",
+      "eventName": "ifinancialdetailscashflow",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "dfEntryId": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:dfEntryId",
+            "eventName": "dfEntryId",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "dfEntryType": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:dfEntryType",
+            "eventName": "dfEntryType",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "dfProcessingTime": {
+            "type": "string",
+            "description": ""
+          },
+          "dfCompanyId": {
+            "type": "string",
+            "description": ""
+          },
+          "dfCashFlowActivity": {
+            "type": "string",
+            "description": ""
+          },
+          "dfCashFlowReporting": {
+            "type": "string",
+            "description": ""
+          },
+          "dfDateTime": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:dfDateTime",
+            "eventName": "dfDateTime",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "ofindetailcashflowerror": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ofindetailcashflowerror",
+      "eventName": "ofindetailcashflowerror",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "dfEntryId": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:dfEntryId",
+            "eventName": "dfEntryId",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "dfEntryType": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:dfEntryType",
+            "eventName": "dfEntryType",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "dfProcessingTime": {
+            "type": "string",
+            "description": ""
+          },
+          "dfCompanyId": {
+            "type": "string",
+            "description": ""
+          },
+          "dfCashFlowActivity": {
+            "type": "string",
+            "description": ""
+          },
+          "dfCashFlowReporting": {
+            "type": "string",
+            "description": ""
+          },
+          "dfDateTime": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:dfDateTime",
+            "eventName": "dfDateTime",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

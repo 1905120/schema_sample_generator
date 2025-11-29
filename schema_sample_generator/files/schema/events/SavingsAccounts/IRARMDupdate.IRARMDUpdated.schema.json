@@ -1,0 +1,115 @@
+{
+    "$id": "",
+    "$schema": "",
+    "description": "Event generation for RMD calculation for account",
+    "type": "object",
+    "domainName": "holdings",
+    "eventName": "accounts.IRARMDupdate.IRARMDUpdated",
+    "required": [
+       "specversion",
+       "type",
+       "source",
+       "subject",
+       "id",
+       "data"
+    ],
+    "properties": {
+        "specversion": {
+            "type": "string",
+            "description": "Specifies the version of the CloudEvents specification"
+        },
+        "type": {
+            "type": "string",
+            "description": "Describe the type of event"
+        },
+        "subject": {
+            "type": "string"
+        },
+        "source": {
+            "type": "string",
+            "description": "Specifies the Event Source"
+        },
+        "id": {
+            "type": "string",
+            "description": "The unique event identifier"
+        },
+        "time": {
+            "type": "string",
+            "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+            "description": "The timestamp of when the occurrence happened"
+        },
+        "correlationid": {
+            "type": "string",
+            "description": "UUID Message id of the event which caused this event"
+        },
+        "serviceid": {
+            "type": "string",
+            "description": "Additional information about the client application"
+        },
+        "channelid": {
+            "type": "string",
+            "description": "Optional identifier applicable for channel requests"
+        },
+        "organizationid": {
+            "type": "string"
+        },
+        "tenantid": {
+            "type": "string"
+        },
+        "businesskey": {
+            "type": "string"
+        },
+        "sequenceno": {
+            "type": "integer"
+        },      
+        "authorization": {
+            "type": "string"
+        },
+        "customfilterid": {
+            "type": "string"
+        },
+        "operationinstanceid": {
+            "type": "string"
+        },
+        "sequenceinstanceid": {
+            "type": "string"
+        },
+        "priority": {
+            "type": "integer"
+        },
+        "data": {
+            "type": "object",
+            "id": "urn:jsonschema:accountsIRARMDupdateIRARMDUpdated",
+            "properties": { 
+                "rmdAmounts": {
+                  "type": "object",
+                  "description": "Indicates the RMD amount for an IRA account",
+
+                  "id": "urn:jsonschema:irarmd",
+                  "properties": { 
+                        "customerId": {
+                          "type": "string",
+                          "description": "Identifier of the customer"
+                        },
+                        "arrangementId": {
+                          "type": "string",
+                          "description": "Indicates an unique identifier of an account"
+                        },
+                        "planType": {
+                          "type": "string",
+                          "description": "Captures the IRA plan type"
+                        },
+                        "rmdAmount": {
+                          "type": "string",
+                          "description": "Indicates the RMD amount for an IRA account"
+                        },
+                        "distributionStartDate": {
+                          "type": "string",
+                          "description": "Contains the start date from which minimum distributions allowed for an IRA (Individual Retirement Account)."
+                        }
+                  }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,327 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:DebitOrderInterface-SendDebitOrder",
+  "type": "object",
+  "eventName": "DebitOrderInterface-SendDebitOrder",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "idebitorderid": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:idebitorderid",
+      "eventName": "idebitorderid",
+      "domainName": "IFEvent",
+      "description": "Debit Order ID",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "idebitorderrec": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:idebitorderrec",
+      "eventName": "idebitorderrec",
+      "domainName": "IFEvent",
+      "description": "Debit Order Record",
+      "properties": [
+        {
+          "DebitOrderProduct": {
+            "type": "string",
+            "description": ""
+          },
+          "CreditPartyReference": {
+            "type": "string",
+            "description": ""
+          },
+          "CreditAccountNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "CreditPartyBankCode": {
+            "type": "string",
+            "description": ""
+          },
+          "CreditPartyBranchCode": {
+            "type": "string",
+            "description": ""
+          },
+          "CreditAccountCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "CreditPartyTerminalCode": {
+            "type": "string",
+            "description": ""
+          },
+          "CreditAccountAlias": {
+            "type": "string",
+            "description": ""
+          },
+          "CreditAccountType": {
+            "type": "string",
+            "description": ""
+          },
+          "CreditPartyName": {
+            "type": "string",
+            "description": ""
+          },
+          "DebitPartyReference": {
+            "type": "string",
+            "description": ""
+          },
+          "DebitAccountNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "DebitPartyBankCode": {
+            "type": "string",
+            "description": ""
+          },
+          "DebitPartyBranchCode": {
+            "type": "string",
+            "description": ""
+          },
+          "DebitAccountAlias": {
+            "type": "string",
+            "description": ""
+          },
+          "DebitAccountCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "DebitAccountType": {
+            "type": "string",
+            "description": ""
+          },
+          "DebitPartyName": {
+            "type": "string",
+            "description": ""
+          },
+          "Narrative": {
+            "type": "string",
+            "description": ""
+          },
+          "RequestPurpose": {
+            "type": "string",
+            "description": ""
+          },
+          "RequestCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "RequestAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "RequestValidity": {
+            "type": "string",
+            "description": ""
+          },
+          "Status": {
+            "type": "string",
+            "description": ""
+          },
+          "StatusDescription": {
+            "type": "string",
+            "description": ""
+          },
+          "StatusDate": {
+            "type": "string",
+            "description": ""
+          },
+          "ResponseCode": {
+            "type": "string",
+            "description": ""
+          },
+          "ResponseDescription": {
+            "type": "string",
+            "description": ""
+          },
+          "TransactionReference": {
+            "type": "string",
+            "description": ""
+          },
+          "CreationDate": {
+            "type": "string",
+            "description": ""
+          },
+          "ExpiryDateTime": {
+            "type": "string",
+            "description": ""
+          },
+          "SuspiciousActivityScore": {
+            "type": "string",
+            "description": ""
+          },
+          "SuspiciousActivityRules": {
+            "type": "string",
+            "description": ""
+          },
+          "Direction": {
+            "type": "string",
+            "description": ""
+          },
+          "BusinessDate": {
+            "type": "string",
+            "description": ""
+          },
+          "Operation": {
+            "type": "string",
+            "description": ""
+          },
+          "RejectionReason": {
+            "type": "string",
+            "description": ""
+          },
+          "AutoAccept": {
+            "type": "string",
+            "description": ""
+          },
+          "Latitude": {
+            "type": "string",
+            "description": ""
+          },
+          "Langitude": {
+            "type": "string",
+            "description": ""
+          },
+          "OperationBySamePerson": {
+            "type": "string",
+            "description": ""
+          },
+          "EnrollmentStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "Preauthorization": {
+            "type": "string",
+            "description": ""
+          },
+          "SellerDescription": {
+            "type": "string",
+            "description": ""
+          },
+          "IpAddress": {
+            "type": "string",
+            "description": ""
+          },
+          "DeviceType": {
+            "type": "string",
+            "description": ""
+          },
+          "OperationSystem": {
+            "type": "string",
+            "description": ""
+          },
+          "SimCode": {
+            "type": "string",
+            "description": ""
+          },
+          "ImeiCode": {
+            "type": "string",
+            "description": ""
+          },
+          "MaxDateToBeReversed": {
+            "type": "string",
+            "description": ""
+          },
+          "NarrativeOfTheChargeback": {
+            "type": "string",
+            "description": ""
+          },
+          "ChargebackId": {
+            "type": "string",
+            "description": ""
+          },
+          "ChargebackStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "Recurrence": {
+            "type": "string",
+            "description": ""
+          },
+          "RecurrenceID": {
+            "type": "string",
+            "description": ""
+          },
+          "Benefit": {
+            "type": "string",
+            "description": ""
+          },
+          "Reserved3": {
+            "type": "string",
+            "description": ""
+          },
+          "Reserved2": {
+            "type": "string",
+            "description": ""
+          },
+          "Reserved1": {
+            "type": "string",
+            "description": ""
+          },
+          "LocalRef": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

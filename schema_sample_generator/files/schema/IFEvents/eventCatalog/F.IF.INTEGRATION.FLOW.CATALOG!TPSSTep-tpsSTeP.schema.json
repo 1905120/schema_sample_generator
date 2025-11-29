@@ -1,0 +1,567 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:TPSSTep-tpsSTeP",
+  "type": "object",
+  "eventName": "TPSSTep-tpsSTeP",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "ipaymentrecord": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ipaymentrecord",
+      "eventName": "ipaymentrecord",
+      "domainName": "IFEvent",
+      "description": "Payment details from POR.TRANSACTION application",
+      "properties": [
+        {
+          "companyID": {
+            "type": "string",
+            "description": ""
+          },
+          "ftNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "transactionCurrencyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "transactionAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "messageFormat": {
+            "type": "string",
+            "description": ""
+          },
+          "senderAddress": {
+            "type": "string",
+            "description": ""
+          },
+          "receiverAddress": {
+            "type": "string",
+            "description": ""
+          },
+          "originatingChannel": {
+            "type": "string",
+            "description": ""
+          },
+          "originatingSource": {
+            "type": "string",
+            "description": ""
+          },
+          "messageId": {
+            "type": "string",
+            "description": ""
+          },
+          "createDateTime": {
+            "type": "string",
+            "description": ""
+          },
+          "instructionPriority": {
+            "type": "string",
+            "description": ""
+          },
+          "instructionIdentification": {
+            "type": "string",
+            "description": ""
+          },
+          "endToEndIdentification": {
+            "type": "string",
+            "description": ""
+          },
+          "transactionIdentification": {
+            "type": "string",
+            "description": ""
+          },
+          "instructedCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "instructedAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "recordID": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "idebitpartyrecord": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:idebitpartyrecord",
+      "eventName": "idebitpartyrecord",
+      "domainName": "IFEvent",
+      "description": "Debit Party details from POR.SUPPLEMENTARY.INFO application",
+      "properties": [
+        {
+          "dpRole": {
+            "type": "string",
+            "description": ""
+          },
+          "dpNationalID": {
+            "type": "string",
+            "description": ""
+          },
+          "dpIdentifierCode": {
+            "type": "string",
+            "description": ""
+          },
+          "dpAccountLine": {
+            "type": "string",
+            "description": ""
+          },
+          "dpLine1": {
+            "type": "string",
+            "description": ""
+          },
+          "dpLine2": {
+            "type": "string",
+            "description": ""
+          },
+          "dpLine3": {
+            "type": "string",
+            "description": ""
+          },
+          "dpLine4": {
+            "type": "string",
+            "description": ""
+          },
+          "dpAccountNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "dpName": {
+            "type": "string",
+            "description": ""
+          },
+          "dpDepartment": {
+            "type": "string",
+            "description": ""
+          },
+          "dpSubDepartment": {
+            "type": "string",
+            "description": ""
+          },
+          "dpStreetName": {
+            "type": "string",
+            "description": ""
+          },
+          "dpBuildingNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "dpBuildingName": {
+            "type": "string",
+            "description": ""
+          },
+          "dpFloor": {
+            "type": "string",
+            "description": ""
+          },
+          "dpPostBox": {
+            "type": "string",
+            "description": ""
+          },
+          "dpRoom": {
+            "type": "string",
+            "description": ""
+          },
+          "dpPostCode": {
+            "type": "string",
+            "description": ""
+          },
+          "dpTownName": {
+            "type": "string",
+            "description": ""
+          },
+          "dpTownLocationName": {
+            "type": "string",
+            "description": ""
+          },
+          "dpDistrictName": {
+            "type": "string",
+            "description": ""
+          },
+          "dpCountrySubDivision": {
+            "type": "string",
+            "description": ""
+          },
+          "dpCountry": {
+            "type": "string",
+            "description": ""
+          },
+          "dpCountryOfResidence": {
+            "type": "string",
+            "description": ""
+          },
+          "dpAddressLine1": {
+            "type": "string",
+            "description": ""
+          },
+          "dpAddressLine2": {
+            "type": "string",
+            "description": ""
+          },
+          "dpAddressLine3": {
+            "type": "string",
+            "description": ""
+          },
+          "dpFinIdClrgSysIdCode": {
+            "type": "string",
+            "description": ""
+          },
+          "dpFinIdClrgSysIdProp": {
+            "type": "string",
+            "description": ""
+          },
+          "dpFinIdClrgSysMemberId": {
+            "type": "string",
+            "description": ""
+          },
+          "dpOrgFinIdLEI": {
+            "type": "string",
+            "description": ""
+          },
+          "dpOrgFinIdOtherId1": {
+            "type": "string",
+            "description": ""
+          },
+          "dpOrgFinIdOtherSchemeCode1": {
+            "type": "string",
+            "description": ""
+          },
+          "dpOrgFinIdOtherSchemeProp1": {
+            "type": "string",
+            "description": ""
+          },
+          "dpOrgFinIdOtherIssuer1": {
+            "type": "string",
+            "description": ""
+          },
+          "dpOrgFinIdOtherId2": {
+            "type": "string",
+            "description": ""
+          },
+          "dpOrgFinIdOtherSchemeCode2": {
+            "type": "string",
+            "description": ""
+          },
+          "dpOrgFinIdOtherSchemeProp2": {
+            "type": "string",
+            "description": ""
+          },
+          "dpOrgFinIdOtherIssuer2": {
+            "type": "string",
+            "description": ""
+          },
+          "recordID": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "icreditpartyrecord": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:icreditpartyrecord",
+      "eventName": "icreditpartyrecord",
+      "domainName": "IFEvent",
+      "description": "Credit Party details from POR.SUPPLEMENTARY.INFO application",
+      "properties": [
+        {
+          "cpRole": {
+            "type": "string",
+            "description": ""
+          },
+          "cpNationalID": {
+            "type": "string",
+            "description": ""
+          },
+          "cpIdentifierCode": {
+            "type": "string",
+            "description": ""
+          },
+          "cpAccountLine": {
+            "type": "string",
+            "description": ""
+          },
+          "cpLine1": {
+            "type": "string",
+            "description": ""
+          },
+          "cpLine2": {
+            "type": "string",
+            "description": ""
+          },
+          "cpLine3": {
+            "type": "string",
+            "description": ""
+          },
+          "cpLine4": {
+            "type": "string",
+            "description": ""
+          },
+          "cpAccountNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "cpName": {
+            "type": "string",
+            "description": ""
+          },
+          "cpDepartment": {
+            "type": "string",
+            "description": ""
+          },
+          "cpSubDepartment": {
+            "type": "string",
+            "description": ""
+          },
+          "cpStreetName": {
+            "type": "string",
+            "description": ""
+          },
+          "cpBuildingNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "cpBuildingName": {
+            "type": "string",
+            "description": ""
+          },
+          "cpFloor": {
+            "type": "string",
+            "description": ""
+          },
+          "cpPostBox": {
+            "type": "string",
+            "description": ""
+          },
+          "cpRoom": {
+            "type": "string",
+            "description": ""
+          },
+          "cpPostCode": {
+            "type": "string",
+            "description": ""
+          },
+          "cpTownName": {
+            "type": "string",
+            "description": ""
+          },
+          "cpTownLocationName": {
+            "type": "string",
+            "description": ""
+          },
+          "cpDistrictName": {
+            "type": "string",
+            "description": ""
+          },
+          "cpCountrySubDivision": {
+            "type": "string",
+            "description": ""
+          },
+          "cpCountry": {
+            "type": "string",
+            "description": ""
+          },
+          "cpCountryOfResidence": {
+            "type": "string",
+            "description": ""
+          },
+          "cpAddressLine1": {
+            "type": "string",
+            "description": ""
+          },
+          "cpAddressLine2": {
+            "type": "string",
+            "description": ""
+          },
+          "cpAddressLine3": {
+            "type": "string",
+            "description": ""
+          },
+          "cpFinIdClrgSysIdCode": {
+            "type": "string",
+            "description": ""
+          },
+          "cpFinIdClrgSysIdProp": {
+            "type": "string",
+            "description": ""
+          },
+          "cpFinIdClrgSysMemberId": {
+            "type": "string",
+            "description": ""
+          },
+          "cpOrgFinIdLEI": {
+            "type": "string",
+            "description": ""
+          },
+          "cpOrgFinIdOtherId1": {
+            "type": "string",
+            "description": ""
+          },
+          "cpOrgFinIdOtherSchemeCode1": {
+            "type": "string",
+            "description": ""
+          },
+          "cpOrgFinIdOtherSchemeProp1": {
+            "type": "string",
+            "description": ""
+          },
+          "cpOrgFinIdOtherIssuer1": {
+            "type": "string",
+            "description": ""
+          },
+          "cpOrgFinIdOtherId2": {
+            "type": "string",
+            "description": ""
+          },
+          "cpOrgFinIdOtherSchemeCode2": {
+            "type": "string",
+            "description": ""
+          },
+          "cpOrgFinIdOtherSchemeProp2": {
+            "type": "string",
+            "description": ""
+          },
+          "cpOrgFinIdOtherIssuer2": {
+            "type": "string",
+            "description": ""
+          },
+          "recordID": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "iinforecord": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:iinforecord",
+      "eventName": "iinforecord",
+      "domainName": "IFEvent",
+      "description": "Payment Information from POR.SUPPLEMENTARY.INFO application",
+      "properties": [
+        {
+          "infoCode": {
+            "type": "string",
+            "description": ""
+          },
+          "infoTag": {
+            "type": "string",
+            "description": ""
+          },
+          "infoTypeLineSeq": {
+            "type": "string",
+            "description": ""
+          },
+          "instrCode": {
+            "type": "string",
+            "description": ""
+          },
+          "countryCode": {
+            "type": "string",
+            "description": ""
+          },
+          "infoLine": {
+            "type": "string",
+            "description": ""
+          },
+          "recordID": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "iaddinforecord": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:iaddinforecord",
+      "eventName": "iaddinforecord",
+      "domainName": "IFEvent",
+      "description": "Additonal Payment Information from POR.SUPPLEMENTARY.INFO application",
+      "properties": [
+        {
+          "additionalInfCode": {
+            "type": "string",
+            "description": ""
+          },
+          "additionalInfTypeLineSeq": {
+            "type": "string",
+            "description": ""
+          },
+          "additionalInfTag": {
+            "type": "string",
+            "description": ""
+          },
+          "additionalInfLine": {
+            "type": "string",
+            "description": ""
+          },
+          "recordID": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

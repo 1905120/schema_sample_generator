@@ -1,0 +1,372 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:IlnmbFileMessageProcessingIFExitPoints-EdpmsCancelNonFircRealization",
+  "type": "object",
+  "eventName": "IlnmbFileMessageProcessingIFExitPoints-EdpmsCancelNonFircRealization",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "portCodeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:portCodeList",
+      "eventName": "portCodeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "portCode": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:portCode",
+          "eventName": "portCode",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "portCode": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "exportTypeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:exportTypeList",
+      "eventName": "exportTypeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "exportType": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:exportType",
+          "eventName": "exportType",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "exportType": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "formNoList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:formNoList",
+      "eventName": "formNoList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "formNo": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:formNo",
+          "eventName": "formNo",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "formNo": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "leoDateList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:leoDateList",
+      "eventName": "leoDateList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "leoDate": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:leoDate",
+          "eventName": "leoDate",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "leoDate": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "adCodeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:adCodeList",
+      "eventName": "adCodeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "adCode": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:adCode",
+          "eventName": "adCode",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "adCode": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "invoiceSerialNoGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:invoiceSerialNoGroup",
+      "eventName": "invoiceSerialNoGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "invoiceSerialNoSubGroup": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:invoiceSerialNoSubGroup",
+            "eventName": "invoiceSerialNoSubGroup",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "invoiceSerialNo": {
+                  "type": "string",
+                  "description": ""
+                },
+                "invoiceDate": {
+                  "type": "string",
+                  "description": ""
+                },
+                "index": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "recordIndicator": {
+      "type": "string",
+      "description": ""
+    },
+    "shippingBillNoGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:shippingBillNoGroup",
+      "eventName": "shippingBillNoGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "shippingBillNo": {
+            "type": "string",
+            "description": ""
+          },
+          "invoiceNoSubGroup": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:invoiceNoSubGroup",
+            "eventName": "invoiceNoSubGroup",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "invoiceNo": {
+                  "type": "string",
+                  "description": ""
+                },
+                "fobAmt": {
+                  "type": "string",
+                  "description": ""
+                },
+                "fobAmtIC": {
+                  "type": "string",
+                  "description": ""
+                },
+                "freightAmt": {
+                  "type": "string",
+                  "description": ""
+                },
+                "freightAmtIC": {
+                  "type": "string",
+                  "description": ""
+                },
+                "insuranceAmt": {
+                  "type": "string",
+                  "description": ""
+                },
+                "insuranceAmtIC": {
+                  "type": "string",
+                  "description": ""
+                },
+                "index": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "shippingBillDate": {
+      "type": "string",
+      "description": ""
+    },
+    "paymentSequence": {
+      "type": "string",
+      "description": ""
+    },
+    "IrmNumber": {
+      "type": "string",
+      "description": ""
+    },
+    "thirdParty": {
+      "type": "string",
+      "description": ""
+    },
+    "realizationCurrency": {
+      "type": "string",
+      "description": ""
+    },
+    "accountNumber": {
+      "type": "string",
+      "description": ""
+    },
+    "bankingChargesAmt": {
+      "type": "string",
+      "description": ""
+    },
+    "remitterNameList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:remitterNameList",
+      "eventName": "remitterNameList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "remitterName": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:remitterName",
+          "eventName": "remitterName",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "remitterName": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "remitterCountry": {
+      "type": "string",
+      "description": ""
+    },
+    "remittanceAdCode": {
+      "type": "string",
+      "description": ""
+    }
+  }
+}

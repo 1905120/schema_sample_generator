@@ -1,0 +1,187 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:DfFinancialReporting-DfContract",
+  "type": "object",
+  "eventName": "DfFinancialReporting-DfContract",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        }
+      }
+    },
+    "icontract": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:icontract",
+      "eventName": "icontract",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "Contbal_Key": {
+            "type": "string",
+            "description": ""
+          },
+          "Processing_Time": {
+            "type": "string",
+            "description": ""
+          },
+          "Currency": {
+            "type": "string",
+            "description": ""
+          },
+          "Customer": {
+            "type": "string",
+            "description": ""
+          },
+          "Product": {
+            "type": "string",
+            "description": ""
+          },
+          "Application": {
+            "type": "string",
+            "description": ""
+          },
+          "Interest_Rate": {
+            "type": "string",
+            "description": ""
+          },
+          "Interest_Basis": {
+            "type": "string",
+            "description": ""
+          },
+          "Interest_Spread": {
+            "type": "string",
+            "description": ""
+          },
+          "Limit_Ref": {
+            "type": "string",
+            "description": ""
+          },
+          "Consol_Key": {
+            "type": "string",
+            "description": ""
+          },
+          "Contract_Value_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Accounting_Company": {
+            "type": "string",
+            "description": ""
+          },
+          "Co_Code": {
+            "type": "string",
+            "description": ""
+          },
+          "System_Id": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "oerrordetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:oerrordetails",
+      "eventName": "oerrordetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "Contbal_Key": {
+            "type": "string",
+            "description": ""
+          },
+          "Processing_Time": {
+            "type": "string",
+            "description": ""
+          },
+          "Currency": {
+            "type": "string",
+            "description": ""
+          },
+          "Customer": {
+            "type": "string",
+            "description": ""
+          },
+          "Product": {
+            "type": "string",
+            "description": ""
+          },
+          "Application": {
+            "type": "string",
+            "description": ""
+          },
+          "Interest_Rate": {
+            "type": "string",
+            "description": ""
+          },
+          "Interest_Basis": {
+            "type": "string",
+            "description": ""
+          },
+          "Interest_Spread": {
+            "type": "string",
+            "description": ""
+          },
+          "Limit_Ref": {
+            "type": "string",
+            "description": ""
+          },
+          "Consol_Key": {
+            "type": "string",
+            "description": ""
+          },
+          "Contract_Value_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Accounting_Company": {
+            "type": "string",
+            "description": ""
+          },
+          "Co_Code": {
+            "type": "string",
+            "description": ""
+          },
+          "System_Id": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

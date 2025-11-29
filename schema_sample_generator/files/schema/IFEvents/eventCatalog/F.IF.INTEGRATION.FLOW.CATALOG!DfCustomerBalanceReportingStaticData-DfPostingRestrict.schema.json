@@ -1,0 +1,312 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:DfCustomerBalanceReportingStaticData-DfPostingRestrict",
+  "type": "object",
+  "eventName": "DfCustomerBalanceReportingStaticData-DfPostingRestrict",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "id": {
+      "type": "string",
+      "description": ""
+    },
+    "allowTxn": {
+      "type": "string",
+      "description": ""
+    },
+    "altOverride": {
+      "type": "string",
+      "description": ""
+    },
+    "auditDateTime": {
+      "type": "string",
+      "description": ""
+    },
+    "auditorCode": {
+      "type": "string",
+      "description": ""
+    },
+    "authoriser": {
+      "type": "string",
+      "description": ""
+    },
+    "blockReasonCodesList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:blockReasonCodesList",
+      "eventName": "blockReasonCodesList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "blockReasonCodes": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:blockReasonCodes",
+          "eventName": "blockReasonCodes",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "blockReasonCodes": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "Company_Id": {
+      "type": "string",
+      "description": ""
+    },
+    "currNo": {
+      "type": "string",
+      "description": ""
+    },
+    "dateTimeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:dateTimeList",
+      "eventName": "dateTimeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "dateTime": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:dateTime",
+          "eventName": "dateTime",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "dateTime": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "deptCode": {
+      "type": "string",
+      "description": ""
+    },
+    "descriptionList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:descriptionList",
+      "eventName": "descriptionList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "description": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:description",
+          "eventName": "description",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "description": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "dispoOfficer": {
+      "type": "string",
+      "description": ""
+    },
+    "inputterList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:inputterList",
+      "eventName": "inputterList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "inputter": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:inputter",
+          "eventName": "inputter",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "inputter": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "overrideList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:overrideList",
+      "eventName": "overrideList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "override": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:override",
+          "eventName": "override",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "override": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "postingRestrCode": {
+      "type": "string",
+      "description": ""
+    },
+    "recordStatus": {
+      "type": "string",
+      "description": ""
+    },
+    "restrictionType": {
+      "type": "string",
+      "description": ""
+    },
+    "txnCodeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:txnCodeList",
+      "eventName": "txnCodeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "txnCode": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:txnCode",
+          "eventName": "txnCode",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "txnCode": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "unblockReasonCodesList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:unblockReasonCodesList",
+      "eventName": "unblockReasonCodesList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "unblockReasonCodes": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:unblockReasonCodes",
+          "eventName": "unblockReasonCodes",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "unblockReasonCodes": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

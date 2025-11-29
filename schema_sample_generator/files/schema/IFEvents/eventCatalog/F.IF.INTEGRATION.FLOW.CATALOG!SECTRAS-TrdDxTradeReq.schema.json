@@ -1,0 +1,336 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:SECTRAS-TrdDxTradeReq",
+  "type": "object",
+  "eventName": "SECTRAS-TrdDxTradeReq",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "SOURCE": {
+      "type": "string",
+      "description": ""
+    },
+    "VERSION_NO": {
+      "type": "string",
+      "description": ""
+    },
+    "CORR_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "WORKFLOW_ENTRY": {
+      "type": "string",
+      "description": ""
+    },
+    "SIM_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "DELTA_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "OBJ_TYPE": {
+      "type": "string",
+      "description": ""
+    },
+    "EXT_CODE_ACCT": {
+      "type": "string",
+      "description": ""
+    },
+    "SEC_CODE_TYPE": {
+      "type": "string",
+      "description": ""
+    },
+    "SEC_CODEList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:SEC_CODEList",
+      "eventName": "SEC_CODEList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "SEC_CODE": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:SEC_CODE",
+          "eventName": "SEC_CODE",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "SEC_CODE": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "BUSINESS_YEAR_END_DATE": {
+      "type": "string",
+      "description": ""
+    },
+    "TRN_REF": {
+      "type": "string",
+      "description": ""
+    },
+    "CANC_TRN_REF": {
+      "type": "string",
+      "description": ""
+    },
+    "TRD_DATE": {
+      "type": "string",
+      "description": ""
+    },
+    "VALUE_DATE": {
+      "type": "string",
+      "description": ""
+    },
+    "CANCEL_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "CANCEL_DATE": {
+      "type": "string",
+      "description": ""
+    },
+    "TRD_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "TRD_CCY_RATE": {
+      "type": "string",
+      "description": ""
+    },
+    "PAY_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "PAY_CCY_RATE": {
+      "type": "string",
+      "description": ""
+    },
+    "BS": {
+      "type": "string",
+      "description": ""
+    },
+    "OC_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "TRD_TYPE": {
+      "type": "string",
+      "description": ""
+    },
+    "TRD_AMT_TRD_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "QTYList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:QTYList",
+      "eventName": "QTYList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "QTY": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:QTY",
+          "eventName": "QTY",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "QTY": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "PRICE": {
+      "type": "string",
+      "description": ""
+    },
+    "FEE_AMNT_TOTAL_TRD_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "TRD_TIME": {
+      "type": "string",
+      "description": ""
+    },
+    "CP_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "LS_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "STRIKE_PRICE": {
+      "type": "string",
+      "description": ""
+    },
+    "EXPIRY_DATE": {
+      "type": "string",
+      "description": ""
+    },
+    "UNDERLYING_CODE_TYPE": {
+      "type": "string",
+      "description": ""
+    },
+    "UNDERLYING_CODE": {
+      "type": "string",
+      "description": ""
+    },
+    "PREMIUM_AMNT_BASE_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "LOCATION_REF": {
+      "type": "string",
+      "description": ""
+    },
+    "LOCATION_REF_UNIQUE_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "PRICE_DATE": {
+      "type": "string",
+      "description": ""
+    },
+    "SE_MIC_CODE": {
+      "type": "string",
+      "description": ""
+    },
+    "ENTITY_CODE": {
+      "type": "string",
+      "description": ""
+    },
+    "MAINT_USER_ID": {
+      "type": "string",
+      "description": ""
+    },
+    "INDEX_FACTORList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:INDEX_FACTORList",
+      "eventName": "INDEX_FACTORList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "INDEX_FACTOR": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:INDEX_FACTOR",
+          "eventName": "INDEX_FACTOR",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "INDEX_FACTOR": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "GRANDFATHERING_TYPEList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:GRANDFATHERING_TYPEList",
+      "eventName": "GRANDFATHERING_TYPEList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "GRANDFATHERING_TYPE": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:GRANDFATHERING_TYPE",
+          "eventName": "GRANDFATHERING_TYPE",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "GRANDFATHERING_TYPE": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

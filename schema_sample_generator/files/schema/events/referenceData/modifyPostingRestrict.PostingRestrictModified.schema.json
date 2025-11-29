@@ -1,0 +1,128 @@
+{
+    "$id": "",
+    "$schema": "",
+    "description": "Indicates creation of a modification of posting Restrict record.",
+    "type": "object",
+    "domainName": "holdings",
+    "eventName": "referenceData.modifyPostingRestrict.PostingRestrictModified",
+    "required": [
+       "specversion",
+       "type",
+       "source",
+       "subject",
+       "id",
+       "data"
+    ],
+    "properties": {
+        "specversion": {
+            "type": "string",
+            "description": "Specifies the version of the CloudEvents specification"
+        },
+        "type": {
+            "type": "string",
+            "description": "Describe the type of event"
+        },
+        "subject": {
+            "type": "string"
+        },
+        "source": {
+            "type": "string",
+            "description": "Specifies the Event Source"
+        },
+        "id": {
+            "type": "string",
+            "description": "The unique event identifier"
+        },
+        "time": {
+            "type": "string",
+            "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+            "description": "The timestamp of when the occurrence happened"
+        },
+        "correlationid": {
+            "type": "string",
+            "description": "UUID Message id of the event which caused this event"
+        },
+        "serviceid": {
+            "type": "string",
+            "description": "Additional information about the client application"
+        },
+        "channelid": {
+            "type": "string",
+            "description": "Optional identifier applicable for channel requests"
+        },
+        "organizationid": {
+            "type": "string"
+        },
+        "tenantid": {
+            "type": "string"
+        },
+        "businesskey": {
+            "type": "string"
+        },
+        "sequenceno": {
+            "type": "integer"
+        },      
+        "authorization": {
+            "type": "string"
+        },
+        "customfilterid": {
+            "type": "string"
+        },
+        "operationinstanceid": {
+            "type": "string"
+        },
+        "sequenceinstanceid": {
+            "type": "string"
+        },
+        "priority": {
+            "type": "integer"
+        },
+        "data": {
+            "type": "object",
+            "id": "urn:jsonschema:referenceDatamodifyPostingRestrictPostingRestrictModified",
+            "properties": { 
+                "postingRestrictIds": {
+                  "type": "object",
+                  "description": "Identifies any restrictions for posting entries that are imposed on a Customer",
+
+                  "id": "urn:jsonschema:RestrictionIds",
+                  "properties": { 
+                        "postingRestrictId": {
+                          "type": "string",
+                          "description": "Identifies any restrictions for posting entries that are imposed on a Customer"
+                        },
+                        "descriptions": {
+                            "type": "array",
+                            "description": "Contains the description of purpose of the payment.",
+                            "items": { 
+                               "id": "urn:jsonschema:Descriptions",
+                                "properties": {
+                                    "language": {
+                                      "type": "string",
+                                      "description": "The language that the contents of the field are displayed in."
+                                    },
+                                    "postingRestrictDisplayName": {
+                                      "type": "string",
+                                      "description": "Display name of Posting Restriction, if any, applicable for the customer"
+                                    }
+                                }
+                            }
+                        }
+                  }
+                },
+                "restrictType": {
+                  "type": "string",
+                  "description": "The type of restriction that need to be applied on the activity. Allowed values are ERROR, OVERRIDE. If it is set to ERROR then the transaction triggering this activity would be completely blocked. If it is set to OVERRIDE then the transaction triggering this activity would be allowed after displaying a warning"
+                },
+                "companyReference": {
+                  "type": "string",
+                  "description": "Contains the identifier of the underlying Entity or Company or Branch"
+                },
+                "sourceSystem": {
+                  "type": "string",
+                  "description": "Specifies an alternative short name to refer the current backend system"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,254 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:BankingFrameworkEvent-entryDefault",
+  "type": "object",
+  "eventName": "BankingFrameworkEvent-entryDefault",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommonDetails": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommonDetails",
+      "eventName": "eventCommonDetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "eventCommon": {
+          "type": "object",
+          "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+          "eventName": "eventCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": {
+            "application": {
+              "type": "string",
+              "description": ""
+            },
+            "companyId": {
+              "type": "string",
+              "description": ""
+            },
+            "operator": {
+              "type": "string",
+              "description": ""
+            },
+            "today": {
+              "type": "string",
+              "description": ""
+            },
+            "transactionStage": {
+              "type": "string",
+              "description": ""
+            },
+            "eventId": {
+              "type": "string",
+              "description": ""
+            },
+            "creationTime": {
+              "type": "string",
+              "description": ""
+            },
+            "customCommon": {
+              "type": "array",
+              "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+              "eventName": "customCommon",
+              "domainName": "IFEvent",
+              "description": "",
+              "properties": [
+                {
+                  "customCommon": {
+                    "type": "string",
+                    "description": ""
+                  },
+                  "name": {
+                    "type": "string",
+                    "description": ""
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "nofileentrycalcdetailsDetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:nofileentrycalcdetailsDetails",
+      "eventName": "nofileentrycalcdetailsDetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "entryAbsoluteAmt": {
+            "type": "string",
+            "description": ""
+          },
+          "entrySignedAmt": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_Amount": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_CreditDebitIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_StatusCode": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_AdditionalInformationIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_AdditionalEntryInformationList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:Entry_AdditionalEntryInformationList",
+            "eventName": "Entry_AdditionalEntryInformationList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "Entry_AdditionalEntryInformation": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:Entry_AdditionalEntryInformation",
+                "eventName": "Entry_AdditionalEntryInformation",
+                "domainName": "IFEvent",
+                "description": "",
+                "properties": [
+                  {
+                    "Entry_AdditionalEntryInformation": {
+                      "type": "string",
+                      "description": ""
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "Entry_TransactionCodeDomainCode": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_TransactionCodeFamilyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_TransactionCodeProprietaryIssuer": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_TransactionCodeSubFamilyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_TransactionCodeProprietaryCode": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "stmtentryDetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:stmtentryDetails",
+      "eventName": "stmtentryDetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "productCategory": {
+            "type": "string",
+            "description": ""
+          },
+          "positionType": {
+            "type": "string",
+            "description": ""
+          },
+          "exposureDate": {
+            "type": "string",
+            "description": ""
+          },
+          "systemId": {
+            "type": "string",
+            "description": ""
+          },
+          "currency": {
+            "type": "string",
+            "description": ""
+          },
+          "consolKey": {
+            "type": "string",
+            "description": ""
+          },
+          "accountingDate": {
+            "type": "string",
+            "description": ""
+          },
+          "pcPeriodEndGroup": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:pcPeriodEndGroup",
+            "eventName": "pcPeriodEndGroup",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "pcPeriodEnd": {
+                  "type": "string",
+                  "description": ""
+                },
+                "index": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "maskPrint": {
+            "type": "string",
+            "description": ""
+          },
+          "processingDate": {
+            "type": "string",
+            "description": ""
+          },
+          "id": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_BookingDate": {
+            "type": "string",
+            "description": ""
+          },
+          "accountNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "companyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_Reference": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_ValueDate": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_AccountServicerReference": {
+            "type": "string",
+            "description": ""
+          },
+          "Entry_ReversalIndicator": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

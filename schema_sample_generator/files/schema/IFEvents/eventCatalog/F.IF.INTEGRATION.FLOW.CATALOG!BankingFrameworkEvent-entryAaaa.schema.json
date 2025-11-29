@@ -1,0 +1,617 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:BankingFrameworkEvent-entryAaaa",
+  "type": "object",
+  "eventName": "BankingFrameworkEvent-entryAaaa",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommonDetails": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommonDetails",
+      "eventName": "eventCommonDetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "eventCommon": {
+          "type": "object",
+          "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+          "eventName": "eventCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": {
+            "application": {
+              "type": "string",
+              "description": ""
+            },
+            "companyId": {
+              "type": "string",
+              "description": ""
+            },
+            "operator": {
+              "type": "string",
+              "description": ""
+            },
+            "today": {
+              "type": "string",
+              "description": ""
+            },
+            "transactionStage": {
+              "type": "string",
+              "description": ""
+            },
+            "eventId": {
+              "type": "string",
+              "description": ""
+            },
+            "creationTime": {
+              "type": "string",
+              "description": ""
+            },
+            "customCommon": {
+              "type": "array",
+              "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+              "eventName": "customCommon",
+              "domainName": "IFEvent",
+              "description": "",
+              "properties": [
+                {
+                  "customCommon": {
+                    "type": "string",
+                    "description": ""
+                  },
+                  "name": {
+                    "type": "string",
+                    "description": ""
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "nofileentrycalcdetailsDetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:nofileentrycalcdetailsDetails",
+      "eventName": "nofileentrycalcdetailsDetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "entryAbsoluteAmt": {
+            "type": "string",
+            "description": "Indicates absolute amount based on local currency "
+          },
+          "entrySignedAmt": {
+            "type": "string",
+            "description": "Indicates signed amount based on local currency"
+          },
+          "Entry_Amount": {
+            "type": "string",
+            "description": "Indicates amount along with transaction currency"
+          },
+          "Entry_CreditDebitIndicator": {
+            "type": "string",
+            "description": "Indicates whether it is a credit or debit based on sign of the amount"
+          },
+          "Entry_StatusCode": {
+            "type": "string",
+            "description": "Specifies Entry status and by default it is a BOOK"
+          },
+          "entryAddlInfoInd": {
+            "type": "string",
+            "description": "Specificies indicator of an entry"
+          },
+          "Entry_AdditionalEntryInformationList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:Entry_AdditionalEntryInformationList",
+            "eventName": "Entry_AdditionalEntryInformationList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "Entry_AdditionalEntryInformation": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:Entry_AdditionalEntryInformation",
+                "eventName": "Entry_AdditionalEntryInformation",
+                "domainName": "IFEvent",
+                "description": "Indicates Narrative details of an entry",
+                "properties": [
+                  {
+                    "Entry_AdditionalEntryInformation": {
+                      "type": "string",
+                      "description": "Indicates Narrative details of an entry"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "Entry_TransactionCodeDomainCode": {
+            "type": "string",
+            "description": "Specifies domain code of bank specific to a SYSTEM.ID / SYSTEM.ID-TRANSACTION.CODE"
+          },
+          "Entry_TransactionCodeSubFamilyCode": {
+            "type": "string",
+            "description": "Specifies sub family code of bank specific to a SYSTEM.ID / SYSTEM.ID-TRANSACTION.CODE"
+          },
+          "Entry_TransactionCodeProprietaryIssuer": {
+            "type": "string",
+            "description": "Indicates SWIFT delivery address"
+          },
+          "Entry_TransactionCodeProprietaryCode": {
+            "type": "string",
+            "description": "Indicates SWIFT Narrative of a transaction"
+          },
+          "Entry_TransactionCodeFamilyCode": {
+            "type": "string",
+            "description": "Specifies family code of bank specific to a SYSTEM.ID / SYSTEM.ID-TRANSACTION.CODE"
+          }
+        }
+      ]
+    },
+    "aaarrangementDetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:aaarrangementDetails",
+      "eventName": "aaarrangementDetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "arrStatus": {
+            "type": "string",
+            "description": "Indicates status of an arrangement"
+          },
+          "linkedApplIdGroup": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:linkedApplIdGroup",
+            "eventName": "linkedApplIdGroup",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "linkedApplId": {
+                  "type": "string",
+                  "description": "Specifies account number of an arrangement"
+                },
+                "index": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "productLine": {
+            "type": "string",
+            "description": "Specifies the product line of an arrangement"
+          },
+          "customerGroup": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:customerGroup",
+            "eventName": "customerGroup",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "customer": {
+                  "type": "string",
+                  "description": "Customer of the contract (Arrangement)"
+                },
+                "customerRole": {
+                  "type": "string",
+                  "description": "Role of the customer of the contract"
+                },
+                "index": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "stmtentryDetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:stmtentryDetails",
+      "eventName": "stmtentryDetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "productCategory": {
+            "type": "string",
+            "description": "Specifies category code of an Account"
+          },
+          "positionType": {
+            "type": "string",
+            "description": "Indicates exchange position of current Entry"
+          },
+          "exposureDate": {
+            "type": "string",
+            "description": "Indicates the available date of transaction amount"
+          },
+          "systemId": {
+            "type": "string",
+            "description": "Indicates the system by which the Entry is generated"
+          },
+          "currency": {
+            "type": "string",
+            "description": "Indicates SWIFT Currency Code of an entry."
+          },
+          "consolKey": {
+            "type": "string",
+            "description": "Indicates the previous day\u0027s consol key"
+          },
+          "accountingDate": {
+            "type": "string",
+            "description": "Indicates the Accounting date in PL close out entries"
+          },
+          "pcPeriodEndGroup": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:pcPeriodEndGroup",
+            "eventName": "pcPeriodEndGroup",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "pcPeriodEnd": {
+                  "type": "string",
+                  "description": "Indicates PC period end date"
+                },
+                "index": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "processingDate": {
+            "type": "string",
+            "description": "Indicates the date on which the Entry would update the CRF"
+          },
+          "accountNumber": {
+            "type": "string",
+            "description": "Specifies the Account which is updated by this Entry"
+          },
+          "Entry_BookingDate": {
+            "type": "string",
+            "description": "Indicates the run date on which the Entry is generated"
+          },
+          "coCode": {
+            "type": "string",
+            "description": "Indicates company code value."
+          },
+          "Entry_ReversalIndicator": {
+            "type": "string",
+            "description": "Indicates that the Entry is the reversal of a previous Entry with the same Transaction code.  "
+          },
+          "TxnDet_ReferencesAccountServicerReference": {
+            "type": "string",
+            "description": "Indicates reference of transaction/deal given by the Customer/correspondent bank"
+          },
+          "TxnDet_ReferencesTransactionId": {
+            "type": "string",
+            "description": "Indicates reference number by which transaction is accessed by front end Application system"
+          },
+          "Entry_ValueDate": {
+            "type": "string",
+            "description": "Indicates value date of an entry"
+          }
+        }
+      ]
+    },
+    "aaarrangementactivityDetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:aaarrangementactivityDetails",
+      "eventName": "aaarrangementactivityDetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "activity": {
+            "type": "string",
+            "description": "Current processing activity which has raised entry"
+          }
+        }
+      ]
+    },
+    "nofileaaaacalcdetailsDetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:nofileaaaacalcdetailsDetails",
+      "eventName": "nofileaaaacalcdetailsDetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "TxnDet_ChargesAmount": {
+            "type": "string",
+            "description": "Transaction charges to be paid by the charge bearer."
+          },
+          "TxnDet_ChargesBearer": {
+            "type": "string",
+            "description": "Indicates charge bearer of the payment transaction."
+          },
+          "TxnDet_ChargesCreditDebitIndicator": {
+            "type": "string",
+            "description": "Indicates whether the charge amount is a credit or debit type"
+          },
+          "TxnDet_ChargesTaxAmountList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_ChargesTaxAmountList",
+            "eventName": "TxnDet_ChargesTaxAmountList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_ChargesTaxAmount": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_ChargesTaxAmount",
+                "eventName": "TxnDet_ChargesTaxAmount",
+                "domainName": "IFEvent",
+                "description": "Indicates tax amount calculated  from charges",
+                "properties": [
+                  {
+                    "TxnDet_ChargesTaxAmount": {
+                      "type": "string",
+                      "description": "Indicates tax amount calculated  from charges"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "TxnDet_ChargesTaxIdentificationList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_ChargesTaxIdentificationList",
+            "eventName": "TxnDet_ChargesTaxIdentificationList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_ChargesTaxIdentification": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_ChargesTaxIdentification",
+                "eventName": "TxnDet_ChargesTaxIdentification",
+                "domainName": "IFEvent",
+                "description": "Unique reference to identify the nature of the tax levied such as Value Added Tax(VAT).",
+                "properties": [
+                  {
+                    "TxnDet_ChargesTaxIdentification": {
+                      "type": "string",
+                      "description": "Unique reference to identify the nature of the tax levied such as Value Added Tax(VAT)."
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "TxnDet_ChargesTypeCode": {
+            "type": "string",
+            "description": "Specifies the type of charge code"
+          },
+          "TxnDet_TransactionCodeDomainCode": {
+            "type": "string",
+            "description": "Specifies the business area of the underlying transaction."
+          },
+          "TxnDet_TransactionCodeFamilyCode": {
+            "type": "string",
+            "description": "Specifies the family within a domain."
+          },
+          "TxnDet_InstructedAmount": {
+            "type": "string",
+            "description": "Indicates the commitment amount of the contract."
+          },
+          "TxnDet_InterestAmount": {
+            "type": "string",
+            "description": "Indicates interest amount raised from current transaction."
+          },
+          "TxnDet_InterestCreditDebitIndicatorList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_InterestCreditDebitIndicatorList",
+            "eventName": "TxnDet_InterestCreditDebitIndicatorList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_InterestCreditDebitIndicator": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_InterestCreditDebitIndicator",
+                "eventName": "TxnDet_InterestCreditDebitIndicator",
+                "domainName": "IFEvent",
+                "description": "Indicates whether the interest amount is a credit or debit type",
+                "properties": [
+                  {
+                    "TxnDet_InterestCreditDebitIndicator": {
+                      "type": "string",
+                      "description": "Indicates whether the interest amount is a credit or debit type"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "TxnDet_InterestFromDateTime": {
+            "type": "string",
+            "description": "Date at which the interest period starts."
+          },
+          "interestPercentageList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:interestPercentageList",
+            "eventName": "interestPercentageList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "interestPercentage": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:interestPercentage",
+                "eventName": "interestPercentage",
+                "domainName": "IFEvent",
+                "description": "Specifies rate of interest for the current period.",
+                "properties": [
+                  {
+                    "interestPercentage": {
+                      "type": "string",
+                      "description": "Specifies rate of interest for the current period."
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "TxnDet_InterestTaxAmountList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_InterestTaxAmountList",
+            "eventName": "TxnDet_InterestTaxAmountList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_InterestTaxAmount": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_InterestTaxAmount",
+                "eventName": "TxnDet_InterestTaxAmount",
+                "domainName": "IFEvent",
+                "description": "Indicates tax amount calculated  from interest",
+                "properties": [
+                  {
+                    "TxnDet_InterestTaxAmount": {
+                      "type": "string",
+                      "description": "Indicates tax amount calculated  from interest"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "TxnDet_InterestTaxIdentificationList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_InterestTaxIdentificationList",
+            "eventName": "TxnDet_InterestTaxIdentificationList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_InterestTaxIdentification": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_InterestTaxIdentification",
+                "eventName": "TxnDet_InterestTaxIdentification",
+                "domainName": "IFEvent",
+                "description": "Unique reference to identify the nature of the tax levied such as Value Added Tax(VAT).",
+                "properties": [
+                  {
+                    "TxnDet_InterestTaxIdentification": {
+                      "type": "string",
+                      "description": "Unique reference to identify the nature of the tax levied such as Value Added Tax(VAT)."
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "TxnDet_InterestToDateTime": {
+            "type": "string",
+            "description": "Date at which the interest period ends."
+          },
+          "TxnDet_RelatedDatesEndDate": {
+            "type": "string",
+            "description": "Maturity date of the contract."
+          },
+          "TxnDet_RelatedDatesStartDate": {
+            "type": "string",
+            "description": "Start date of the contract."
+          },
+          "TxnDet_CurrencyExchangeSourceCurrency": {
+            "type": "string",
+            "description": "Currency of the Debit account involved in the transaction."
+          },
+          "TxnDet_TransactionCodeSubFamilyCode": {
+            "type": "string",
+            "description": "Specifies the sub-product family within a specific family."
+          },
+          "TxnDet_CurrencyExchangeTargetCurrency": {
+            "type": "string",
+            "description": "Currency of the Credit account involved in the transaction."
+          },
+          "TxnDet_ChargesTotalChargesAndTaxAmountList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_ChargesTotalChargesAndTaxAmountList",
+            "eventName": "TxnDet_ChargesTotalChargesAndTaxAmountList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_ChargesTotalChargesAndTaxAmount": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_ChargesTotalChargesAndTaxAmount",
+                "eventName": "TxnDet_ChargesTotalChargesAndTaxAmount",
+                "domainName": "IFEvent",
+                "description": "Total amount of charges and taxes raised from an entry",
+                "properties": [
+                  {
+                    "TxnDet_ChargesTotalChargesAndTaxAmount": {
+                      "type": "string",
+                      "description": "Total amount of charges and taxes raised from an entry"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "TxnDet_InterestTotalInterestAndTaxAmountList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_InterestTotalInterestAndTaxAmountList",
+            "eventName": "TxnDet_InterestTotalInterestAndTaxAmountList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "TxnDet_InterestTotalInterestAndTaxAmount": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:TxnDet_InterestTotalInterestAndTaxAmount",
+                "eventName": "TxnDet_InterestTotalInterestAndTaxAmount",
+                "domainName": "IFEvent",
+                "description": "Total amount of interests and taxes raised from an entry",
+                "properties": [
+                  {
+                    "TxnDet_InterestTotalInterestAndTaxAmount": {
+                      "type": "string",
+                      "description": "Total amount of interests and taxes raised from an entry"
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

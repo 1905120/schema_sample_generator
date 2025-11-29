@@ -1,0 +1,2419 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:letterOfCredit-letterOfCreditFlow",
+  "type": "object",
+  "eventName": "letterOfCredit-letterOfCreditFlow",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "lcCurrency": {
+      "type": "string",
+      "description": ""
+    },
+    "adviseThruCustno": {
+      "type": "string",
+      "description": ""
+    },
+    "adviseThruDealAddressList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:adviseThruDealAddressList",
+      "eventName": "adviseThruDealAddressList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "adviseThruDealAddress": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:adviseThruDealAddress",
+          "eventName": "adviseThruDealAddress",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "adviseThruDealAddress": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "advisingBkCustno": {
+      "type": "string",
+      "description": ""
+    },
+    "advisingBankkDealAddressList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:advisingBankkDealAddressList",
+      "eventName": "advisingBankkDealAddressList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "advisingBankkDealAddress": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:advisingBankkDealAddress",
+          "eventName": "advisingBankkDealAddress",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "advisingBankkDealAddress": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "applicantCustno": {
+      "type": "string",
+      "description": ""
+    },
+    "applicantCustDealAddressList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:applicantCustDealAddressList",
+      "eventName": "applicantCustDealAddressList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "applicantCustDealAddress": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:applicantCustDealAddress",
+          "eventName": "applicantCustDealAddress",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "applicantCustDealAddress": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "applicantBankList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:applicantBankList",
+      "eventName": "applicantBankList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "applicantBank": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:applicantBank",
+          "eventName": "applicantBank",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "applicantBank": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "assnCustnoGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:assnCustnoGroup",
+      "eventName": "assnCustnoGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "assnCustno": {
+            "type": "string",
+            "description": ""
+          },
+          "assnDealAddressList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:assnDealAddressList",
+            "eventName": "assnDealAddressList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "assnDealAddress": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:assnDealAddress",
+                "eventName": "assnDealAddress",
+                "domainName": "IFEvent",
+                "description": "",
+                "properties": [
+                  {
+                    "assnDealAddress": {
+                      "type": "string",
+                      "description": ""
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "availWithCustno": {
+      "type": "string",
+      "description": ""
+    },
+    "availableWithList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:availableWithList",
+      "eventName": "availableWithList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "availableWith": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:availableWith",
+          "eventName": "availableWith",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "availableWith": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "avalCustNo": {
+      "type": "string",
+      "description": ""
+    },
+    "avalCustDealAddressList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:avalCustDealAddressList",
+      "eventName": "avalCustDealAddressList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "avalCustDealAddress": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:avalCustDealAddress",
+          "eventName": "avalCustDealAddress",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "avalCustDealAddress": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "beneficiaryCustno": {
+      "type": "string",
+      "description": ""
+    },
+    "beneficiaryDealAddressList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:beneficiaryDealAddressList",
+      "eventName": "beneficiaryDealAddressList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "beneficiaryDealAddress": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:beneficiaryDealAddress",
+          "eventName": "beneficiaryDealAddress",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "beneficiaryDealAddress": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "thirdPartyCustno": {
+      "type": "string",
+      "description": ""
+    },
+    "thirdPartyDealAddressList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:thirdPartyDealAddressList",
+      "eventName": "thirdPartyDealAddressList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "thirdPartyDealAddress": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:thirdPartyDealAddress",
+          "eventName": "thirdPartyDealAddress",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "thirdPartyDealAddress": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "reqConfBnk": {
+      "type": "string",
+      "description": ""
+    },
+    "reqConfBnkDealAddressList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:reqConfBnkDealAddressList",
+      "eventName": "reqConfBnkDealAddressList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "reqConfBnkDealAddress": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:reqConfBnkDealAddress",
+          "eventName": "reqConfBnkDealAddress",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "reqConfBnkDealAddress": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "riskParty": {
+      "type": "string",
+      "description": ""
+    },
+    "draweeCustNo": {
+      "type": "string",
+      "description": ""
+    },
+    "draweeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:draweeList",
+      "eventName": "draweeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "drawee": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:drawee",
+          "eventName": "drawee",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "drawee": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "shipDespatch": {
+      "type": "string",
+      "description": ""
+    },
+    "otherDespatchDet": {
+      "type": "string",
+      "description": ""
+    },
+    "transportation": {
+      "type": "string",
+      "description": ""
+    },
+    "finalDestination": {
+      "type": "string",
+      "description": ""
+    },
+    "issuingBankNo": {
+      "type": "string",
+      "description": ""
+    },
+    "issuingBankDealAddressList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:issuingBankDealAddressList",
+      "eventName": "issuingBankDealAddressList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "issuingBankDealAddress": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:issuingBankDealAddress",
+          "eventName": "issuingBankDealAddress",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "issuingBankDealAddress": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "nonBankIssuerId": {
+      "type": "string",
+      "description": ""
+    },
+    "nonBankIssuerDealAddressList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:nonBankIssuerDealAddressList",
+      "eventName": "nonBankIssuerDealAddressList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "nonBankIssuerDealAddress": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:nonBankIssuerDealAddress",
+          "eventName": "nonBankIssuerDealAddress",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "nonBankIssuerDealAddress": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "negWithBankList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:negWithBankList",
+      "eventName": "negWithBankList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "negWithBank": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:negWithBank",
+          "eventName": "negWithBank",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "negWithBank": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "fcmEnable": {
+      "type": "string",
+      "description": ""
+    },
+    "fcmDetails": {
+      "type": "string",
+      "description": ""
+    },
+    "id": {
+      "type": "string",
+      "description": ""
+    },
+    "amount": {
+      "type": "string",
+      "description": ""
+    },
+    "adviseThruCustnoName1List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:adviseThruCustnoName1List",
+      "eventName": "adviseThruCustnoName1List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "adviseThruCustnoName1": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:adviseThruCustnoName1",
+          "eventName": "adviseThruCustnoName1",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "adviseThruCustnoName1": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "adviseThruCustnoName2List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:adviseThruCustnoName2List",
+      "eventName": "adviseThruCustnoName2List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "adviseThruCustnoName2": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:adviseThruCustnoName2",
+          "eventName": "adviseThruCustnoName2",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "adviseThruCustnoName2": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "adviseThruCustnoStreetList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:adviseThruCustnoStreetList",
+      "eventName": "adviseThruCustnoStreetList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "adviseThruCustnoStreet": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:adviseThruCustnoStreet",
+          "eventName": "adviseThruCustnoStreet",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "adviseThruCustnoStreet": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "adviseThruCustnoTownCountryList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:adviseThruCustnoTownCountryList",
+      "eventName": "adviseThruCustnoTownCountryList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "adviseThruCustnoTownCountry": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:adviseThruCustnoTownCountry",
+          "eventName": "adviseThruCustnoTownCountry",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "adviseThruCustnoTownCountry": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "advisingBankCustnoName1List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:advisingBankCustnoName1List",
+      "eventName": "advisingBankCustnoName1List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "advisingBankCustnoName1": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:advisingBankCustnoName1",
+          "eventName": "advisingBankCustnoName1",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "advisingBankCustnoName1": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "advisingBankCustnoName2List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:advisingBankCustnoName2List",
+      "eventName": "advisingBankCustnoName2List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "advisingBankCustnoName2": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:advisingBankCustnoName2",
+          "eventName": "advisingBankCustnoName2",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "advisingBankCustnoName2": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "advisingBankCustnoStreetList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:advisingBankCustnoStreetList",
+      "eventName": "advisingBankCustnoStreetList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "advisingBankCustnoStreet": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:advisingBankCustnoStreet",
+          "eventName": "advisingBankCustnoStreet",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "advisingBankCustnoStreet": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "advisingBankCustnoTownCountryList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:advisingBankCustnoTownCountryList",
+      "eventName": "advisingBankCustnoTownCountryList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "advisingBankCustnoTownCountry": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:advisingBankCustnoTownCountry",
+          "eventName": "advisingBankCustnoTownCountry",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "advisingBankCustnoTownCountry": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "applicantCustName1List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:applicantCustName1List",
+      "eventName": "applicantCustName1List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "applicantCustName1": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:applicantCustName1",
+          "eventName": "applicantCustName1",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "applicantCustName1": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "applicantCustName2List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:applicantCustName2List",
+      "eventName": "applicantCustName2List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "applicantCustName2": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:applicantCustName2",
+          "eventName": "applicantCustName2",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "applicantCustName2": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "applicantCustStreetList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:applicantCustStreetList",
+      "eventName": "applicantCustStreetList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "applicantCustStreet": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:applicantCustStreet",
+          "eventName": "applicantCustStreet",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "applicantCustStreet": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "applicantCustTownCountryList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:applicantCustTownCountryList",
+      "eventName": "applicantCustTownCountryList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "applicantCustTownCountry": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:applicantCustTownCountry",
+          "eventName": "applicantCustTownCountry",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "applicantCustTownCountry": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "applicantBankName1Group": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:applicantBankName1Group",
+      "eventName": "applicantBankName1Group",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "applicantBankName1List": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:applicantBankName1List",
+            "eventName": "applicantBankName1List",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "applicantBankName1": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:applicantBankName1",
+                "eventName": "applicantBankName1",
+                "domainName": "IFEvent",
+                "description": "",
+                "properties": [
+                  {
+                    "applicantBankName1": {
+                      "type": "string",
+                      "description": ""
+                    },
+                    "language": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "applicantBankName2Group": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:applicantBankName2Group",
+      "eventName": "applicantBankName2Group",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "applicantBankName2List": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:applicantBankName2List",
+            "eventName": "applicantBankName2List",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "applicantBankName2": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:applicantBankName2",
+                "eventName": "applicantBankName2",
+                "domainName": "IFEvent",
+                "description": "",
+                "properties": [
+                  {
+                    "applicantBankName2": {
+                      "type": "string",
+                      "description": ""
+                    },
+                    "language": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "applicantBankStreetGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:applicantBankStreetGroup",
+      "eventName": "applicantBankStreetGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "applicantBankStreetList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:applicantBankStreetList",
+            "eventName": "applicantBankStreetList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "applicantBankStreet": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:applicantBankStreet",
+                "eventName": "applicantBankStreet",
+                "domainName": "IFEvent",
+                "description": "",
+                "properties": [
+                  {
+                    "applicantBankStreet": {
+                      "type": "string",
+                      "description": ""
+                    },
+                    "language": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "applicantBankTownCountryGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:applicantBankTownCountryGroup",
+      "eventName": "applicantBankTownCountryGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "applicantBankTownCountryList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:applicantBankTownCountryList",
+            "eventName": "applicantBankTownCountryList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "applicantBankTownCountry": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:applicantBankTownCountry",
+                "eventName": "applicantBankTownCountry",
+                "domainName": "IFEvent",
+                "description": "",
+                "properties": [
+                  {
+                    "applicantBankTownCountry": {
+                      "type": "string",
+                      "description": ""
+                    },
+                    "language": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "assnCustName1Group": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:assnCustName1Group",
+      "eventName": "assnCustName1Group",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "assnCustName1List": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:assnCustName1List",
+            "eventName": "assnCustName1List",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "assnCustName1": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:assnCustName1",
+                "eventName": "assnCustName1",
+                "domainName": "IFEvent",
+                "description": "",
+                "properties": [
+                  {
+                    "assnCustName1": {
+                      "type": "string",
+                      "description": ""
+                    },
+                    "language": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "assnCustName2Group": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:assnCustName2Group",
+      "eventName": "assnCustName2Group",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "assnCustName2List": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:assnCustName2List",
+            "eventName": "assnCustName2List",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "assnCustName2": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:assnCustName2",
+                "eventName": "assnCustName2",
+                "domainName": "IFEvent",
+                "description": "",
+                "properties": [
+                  {
+                    "assnCustName2": {
+                      "type": "string",
+                      "description": ""
+                    },
+                    "language": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "assnCustStreetGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:assnCustStreetGroup",
+      "eventName": "assnCustStreetGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "assnCustStreetList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:assnCustStreetList",
+            "eventName": "assnCustStreetList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "assnCustStreet": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:assnCustStreet",
+                "eventName": "assnCustStreet",
+                "domainName": "IFEvent",
+                "description": "",
+                "properties": [
+                  {
+                    "assnCustStreet": {
+                      "type": "string",
+                      "description": ""
+                    },
+                    "language": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "assnCustTownCountryGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:assnCustTownCountryGroup",
+      "eventName": "assnCustTownCountryGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "assnCustTownCountryList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:assnCustTownCountryList",
+            "eventName": "assnCustTownCountryList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "assnCustTownCountry": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:assnCustTownCountry",
+                "eventName": "assnCustTownCountry",
+                "domainName": "IFEvent",
+                "description": "",
+                "properties": [
+                  {
+                    "assnCustTownCountry": {
+                      "type": "string",
+                      "description": ""
+                    },
+                    "language": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "availWithCustnoName1List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:availWithCustnoName1List",
+      "eventName": "availWithCustnoName1List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "availWithCustnoName1": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:availWithCustnoName1",
+          "eventName": "availWithCustnoName1",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "availWithCustnoName1": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "availWithCustnoName2List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:availWithCustnoName2List",
+      "eventName": "availWithCustnoName2List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "availWithCustnoName2": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:availWithCustnoName2",
+          "eventName": "availWithCustnoName2",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "availWithCustnoName2": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "availWithCustnoStreetList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:availWithCustnoStreetList",
+      "eventName": "availWithCustnoStreetList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "availWithCustnoStreet": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:availWithCustnoStreet",
+          "eventName": "availWithCustnoStreet",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "availWithCustnoStreet": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "availWithCustnoTownCountryList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:availWithCustnoTownCountryList",
+      "eventName": "availWithCustnoTownCountryList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "availWithCustnoTownCountry": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:availWithCustnoTownCountry",
+          "eventName": "availWithCustnoTownCountry",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "availWithCustnoTownCountry": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "avalCustName1List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:avalCustName1List",
+      "eventName": "avalCustName1List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "avalCustName1": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:avalCustName1",
+          "eventName": "avalCustName1",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "avalCustName1": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "avalCustName2List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:avalCustName2List",
+      "eventName": "avalCustName2List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "avalCustName2": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:avalCustName2",
+          "eventName": "avalCustName2",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "avalCustName2": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "avalCustStreetList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:avalCustStreetList",
+      "eventName": "avalCustStreetList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "avalCustStreet": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:avalCustStreet",
+          "eventName": "avalCustStreet",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "avalCustStreet": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "avalCustTownCountryList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:avalCustTownCountryList",
+      "eventName": "avalCustTownCountryList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "avalCustTownCountry": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:avalCustTownCountry",
+          "eventName": "avalCustTownCountry",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "avalCustTownCountry": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "beneficiaryCustName1List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:beneficiaryCustName1List",
+      "eventName": "beneficiaryCustName1List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "beneficiaryCustName1": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:beneficiaryCustName1",
+          "eventName": "beneficiaryCustName1",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "beneficiaryCustName1": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "beneficiaryCustName2List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:beneficiaryCustName2List",
+      "eventName": "beneficiaryCustName2List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "beneficiaryCustName2": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:beneficiaryCustName2",
+          "eventName": "beneficiaryCustName2",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "beneficiaryCustName2": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "beneficiaryCustStreetList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:beneficiaryCustStreetList",
+      "eventName": "beneficiaryCustStreetList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "beneficiaryCustStreet": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:beneficiaryCustStreet",
+          "eventName": "beneficiaryCustStreet",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "beneficiaryCustStreet": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "beneficiaryCustTownCountryList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:beneficiaryCustTownCountryList",
+      "eventName": "beneficiaryCustTownCountryList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "beneficiaryCustTownCountry": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:beneficiaryCustTownCountry",
+          "eventName": "beneficiaryCustTownCountry",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "beneficiaryCustTownCountry": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "thirdPartyCustnoName1List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:thirdPartyCustnoName1List",
+      "eventName": "thirdPartyCustnoName1List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "thirdPartyCustnoName1": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:thirdPartyCustnoName1",
+          "eventName": "thirdPartyCustnoName1",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "thirdPartyCustnoName1": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "thirdPartyCustnoName2List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:thirdPartyCustnoName2List",
+      "eventName": "thirdPartyCustnoName2List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "thirdPartyCustnoName2": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:thirdPartyCustnoName2",
+          "eventName": "thirdPartyCustnoName2",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "thirdPartyCustnoName2": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "thirdPartyCustnoStreetList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:thirdPartyCustnoStreetList",
+      "eventName": "thirdPartyCustnoStreetList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "thirdPartyCustnoStreet": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:thirdPartyCustnoStreet",
+          "eventName": "thirdPartyCustnoStreet",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "thirdPartyCustnoStreet": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "thirdPartyCustnoTownCountryList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:thirdPartyCustnoTownCountryList",
+      "eventName": "thirdPartyCustnoTownCountryList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "thirdPartyCustnoTownCountry": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:thirdPartyCustnoTownCountry",
+          "eventName": "thirdPartyCustnoTownCountry",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "thirdPartyCustnoTownCountry": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "reqConfBankName1List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:reqConfBankName1List",
+      "eventName": "reqConfBankName1List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "reqConfBankName1": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:reqConfBankName1",
+          "eventName": "reqConfBankName1",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "reqConfBankName1": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "reqConfBankName2List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:reqConfBankName2List",
+      "eventName": "reqConfBankName2List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "reqConfBankName2": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:reqConfBankName2",
+          "eventName": "reqConfBankName2",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "reqConfBankName2": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "reqConfBankStreetList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:reqConfBankStreetList",
+      "eventName": "reqConfBankStreetList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "reqConfBankStreet": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:reqConfBankStreet",
+          "eventName": "reqConfBankStreet",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "reqConfBankStreet": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "reqConfBankTownCountryList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:reqConfBankTownCountryList",
+      "eventName": "reqConfBankTownCountryList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "reqConfBankTownCountry": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:reqConfBankTownCountry",
+          "eventName": "reqConfBankTownCountry",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "reqConfBankTownCountry": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "riskPartyName1List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:riskPartyName1List",
+      "eventName": "riskPartyName1List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "riskPartyName1": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:riskPartyName1",
+          "eventName": "riskPartyName1",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "riskPartyName1": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "riskPartyName2List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:riskPartyName2List",
+      "eventName": "riskPartyName2List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "riskPartyName2": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:riskPartyName2",
+          "eventName": "riskPartyName2",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "riskPartyName2": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "riskPartyStreetList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:riskPartyStreetList",
+      "eventName": "riskPartyStreetList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "riskPartyStreet": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:riskPartyStreet",
+          "eventName": "riskPartyStreet",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "riskPartyStreet": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "riskPartyTownCountryList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:riskPartyTownCountryList",
+      "eventName": "riskPartyTownCountryList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "riskPartyTownCountry": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:riskPartyTownCountry",
+          "eventName": "riskPartyTownCountry",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "riskPartyTownCountry": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "draweeCustnoName1List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:draweeCustnoName1List",
+      "eventName": "draweeCustnoName1List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "draweeCustnoName1": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:draweeCustnoName1",
+          "eventName": "draweeCustnoName1",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "draweeCustnoName1": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "draweeCustnoName2List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:draweeCustnoName2List",
+      "eventName": "draweeCustnoName2List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "draweeCustnoName2": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:draweeCustnoName2",
+          "eventName": "draweeCustnoName2",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "draweeCustnoName2": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "draweeCustnoStreetList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:draweeCustnoStreetList",
+      "eventName": "draweeCustnoStreetList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "draweeCustnoStreet": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:draweeCustnoStreet",
+          "eventName": "draweeCustnoStreet",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "draweeCustnoStreet": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "draweeCustnoTownCountryList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:draweeCustnoTownCountryList",
+      "eventName": "draweeCustnoTownCountryList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "draweeCustnoTownCountry": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:draweeCustnoTownCountry",
+          "eventName": "draweeCustnoTownCountry",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "draweeCustnoTownCountry": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "issuingBankName1List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:issuingBankName1List",
+      "eventName": "issuingBankName1List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "issuingBankName1": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:issuingBankName1",
+          "eventName": "issuingBankName1",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "issuingBankName1": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "issuingBankName2List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:issuingBankName2List",
+      "eventName": "issuingBankName2List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "issuingBankName2": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:issuingBankName2",
+          "eventName": "issuingBankName2",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "issuingBankName2": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "issuingBankStreetList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:issuingBankStreetList",
+      "eventName": "issuingBankStreetList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "issuingBankStreet": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:issuingBankStreet",
+          "eventName": "issuingBankStreet",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "issuingBankStreet": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "issuingBankTownCountryList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:issuingBankTownCountryList",
+      "eventName": "issuingBankTownCountryList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "issuingBankTownCountry": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:issuingBankTownCountry",
+          "eventName": "issuingBankTownCountry",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "issuingBankTownCountry": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "nonBankIssuerName1List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:nonBankIssuerName1List",
+      "eventName": "nonBankIssuerName1List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "nonBankIssuerName1": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:nonBankIssuerName1",
+          "eventName": "nonBankIssuerName1",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "nonBankIssuerName1": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "nonBankIssuerName2List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:nonBankIssuerName2List",
+      "eventName": "nonBankIssuerName2List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "nonBankIssuerName2": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:nonBankIssuerName2",
+          "eventName": "nonBankIssuerName2",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "nonBankIssuerName2": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "nonBankIssuerStreetList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:nonBankIssuerStreetList",
+      "eventName": "nonBankIssuerStreetList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "nonBankIssuerStreet": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:nonBankIssuerStreet",
+          "eventName": "nonBankIssuerStreet",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "nonBankIssuerStreet": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "nonBankIssuerTownCountryList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:nonBankIssuerTownCountryList",
+      "eventName": "nonBankIssuerTownCountryList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "nonBankIssuerTownCountry": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:nonBankIssuerTownCountry",
+          "eventName": "nonBankIssuerTownCountry",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "nonBankIssuerTownCountry": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "negWithBankName1Group": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:negWithBankName1Group",
+      "eventName": "negWithBankName1Group",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "negWithBankName1List": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:negWithBankName1List",
+            "eventName": "negWithBankName1List",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "negWithBankName1": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:negWithBankName1",
+                "eventName": "negWithBankName1",
+                "domainName": "IFEvent",
+                "description": "",
+                "properties": [
+                  {
+                    "negWithBankName1": {
+                      "type": "string",
+                      "description": ""
+                    },
+                    "language": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "negWithBankName2Group": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:negWithBankName2Group",
+      "eventName": "negWithBankName2Group",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "negWithBankName2List": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:negWithBankName2List",
+            "eventName": "negWithBankName2List",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "negWithBankName2": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:negWithBankName2",
+                "eventName": "negWithBankName2",
+                "domainName": "IFEvent",
+                "description": "",
+                "properties": [
+                  {
+                    "negWithBankName2": {
+                      "type": "string",
+                      "description": ""
+                    },
+                    "language": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "negWithBankStreetGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:negWithBankStreetGroup",
+      "eventName": "negWithBankStreetGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "negWithBankStreetList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:negWithBankStreetList",
+            "eventName": "negWithBankStreetList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "negWithBankStreet": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:negWithBankStreet",
+                "eventName": "negWithBankStreet",
+                "domainName": "IFEvent",
+                "description": "",
+                "properties": [
+                  {
+                    "negWithBankStreet": {
+                      "type": "string",
+                      "description": ""
+                    },
+                    "language": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "negWithBankTownCountryGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:negWithBankTownCountryGroup",
+      "eventName": "negWithBankTownCountryGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "negWithBankTownCountryList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:negWithBankTownCountryList",
+            "eventName": "negWithBankTownCountryList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "negWithBankTownCountry": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:negWithBankTownCountry",
+                "eventName": "negWithBankTownCountry",
+                "domainName": "IFEvent",
+                "description": "",
+                "properties": [
+                  {
+                    "negWithBankTownCountry": {
+                      "type": "string",
+                      "description": ""
+                    },
+                    "language": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

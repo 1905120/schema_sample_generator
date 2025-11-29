@@ -1,0 +1,2083 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:RTPInterfaceService-sendCustResponseFlow",
+  "type": "object",
+  "eventName": "RTPInterfaceService-sendCustResponseFlow",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "ireceivedfiledetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ireceivedfiledetails",
+      "eventName": "ireceivedfiledetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "sourceType": {
+            "type": "string",
+            "description": ""
+          },
+          "fileName": {
+            "type": "string",
+            "description": ""
+          },
+          "fileReference": {
+            "type": "string",
+            "description": ""
+          },
+          "fileReferenceIncoming": {
+            "type": "string",
+            "description": ""
+          },
+          "queueName": {
+            "type": "string",
+            "description": ""
+          },
+          "receivedDateTime": {
+            "type": "string",
+            "description": ""
+          },
+          "companyID": {
+            "type": "string",
+            "description": ""
+          },
+          "requestFormat": {
+            "type": "string",
+            "description": ""
+          },
+          "statusCodeReceivedFile": {
+            "type": "string",
+            "description": ""
+          },
+          "errorCode": {
+            "type": "string",
+            "description": ""
+          },
+          "errorInformation": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:errorInformation",
+            "eventName": "errorInformation",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "acknackGeneratedIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "acknackMessage": {
+            "type": "string",
+            "description": ""
+          },
+          "rtpReasonCode": {
+            "type": "string",
+            "description": ""
+          },
+          "rtpMsgID": {
+            "type": "string",
+            "description": ""
+          },
+          "numberOfRecords": {
+            "type": "string",
+            "description": ""
+          },
+          "sourceCompany": {
+            "type": "string",
+            "description": ""
+          },
+          "hdrCreDtm": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "irtporder": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:irtporder",
+      "eventName": "irtporder",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "receivedDateTime": {
+            "type": "string",
+            "description": ""
+          },
+          "rtpScheme": {
+            "type": "string",
+            "description": ""
+          },
+          "customerId": {
+            "type": "string",
+            "description": ""
+          },
+          "incomingRequestType": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorId": {
+            "type": "string",
+            "description": ""
+          },
+          "rtpDirection": {
+            "type": "string",
+            "description": ""
+          },
+          "subject": {
+            "type": "string",
+            "description": ""
+          },
+          "currency": {
+            "type": "string",
+            "description": ""
+          },
+          "instructedAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "expiryDate": {
+            "type": "string",
+            "description": ""
+          },
+          "requestedExpiryDate": {
+            "type": "string",
+            "description": ""
+          },
+          "expiryDateExtensionResponse": {
+            "type": "string",
+            "description": ""
+          },
+          "amtModificationAllowed": {
+            "type": "string",
+            "description": ""
+          },
+          "attachmentFileName": {
+            "type": "string",
+            "description": ""
+          },
+          "attachmentContentType": {
+            "type": "string",
+            "description": ""
+          },
+          "attachmenSignature": {
+            "type": "string",
+            "description": ""
+          },
+          "attachmentPath": {
+            "type": "string",
+            "description": ""
+          },
+          "payerProxyIdType": {
+            "type": "string",
+            "description": ""
+          },
+          "payerProxyId": {
+            "type": "string",
+            "description": ""
+          },
+          "debitAccountNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "debitAccountIban": {
+            "type": "string",
+            "description": ""
+          },
+          "maximumInstallmentsAllowed": {
+            "type": "string",
+            "description": ""
+          },
+          "remittanceInformation": {
+            "type": "string",
+            "description": ""
+          },
+          "billName": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorReferenceInformation": {
+            "type": "string",
+            "description": ""
+          },
+          "billingPeriodFrom": {
+            "type": "string",
+            "description": ""
+          },
+          "billingPeriodTo": {
+            "type": "string",
+            "description": ""
+          },
+          "remittanceIdentification": {
+            "type": "string",
+            "description": ""
+          },
+          "remittanceLocationMethod": {
+            "type": "string",
+            "description": ""
+          },
+          "remittanceLocationDetails": {
+            "type": "string",
+            "description": ""
+          },
+          "paymentChargeBearer": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorType": {
+            "type": "string",
+            "description": ""
+          },
+          "endToEndId": {
+            "type": "string",
+            "description": ""
+          },
+          "requestedExecutionDate": {
+            "type": "string",
+            "description": ""
+          },
+          "payerResponse": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorResponse": {
+            "type": "string",
+            "description": ""
+          },
+          "additionalInfoToRequestor": {
+            "type": "string",
+            "description": ""
+          },
+          "additionalInfoToPayer": {
+            "type": "string",
+            "description": ""
+          },
+          "amountModifiedByPayer": {
+            "type": "string",
+            "description": ""
+          },
+          "outstandingAmountToPay": {
+            "type": "string",
+            "description": ""
+          },
+          "rtpCurrentState": {
+            "type": "string",
+            "description": ""
+          },
+          "rejectCode": {
+            "type": "string",
+            "description": ""
+          },
+          "rtpStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "errorInformation": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:errorInformation",
+            "eventName": "errorInformation",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "notesToRequestor": {
+            "type": "string",
+            "description": ""
+          },
+          "notesToPayer": {
+            "type": "string",
+            "description": ""
+          },
+          "ackAmtByRequestor": {
+            "type": "string",
+            "description": ""
+          },
+          "instalmentPaidDate": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:instalmentPaidDate",
+            "eventName": "instalmentPaidDate",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "instalmentAmount": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:instalmentAmount",
+            "eventName": "instalmentAmount",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "paymentPurpose": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:paymentPurpose",
+            "eventName": "paymentPurpose",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "ourPaymentSystemReference": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:ourPaymentSystemReference",
+            "eventName": "ourPaymentSystemReference",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "acceptanceDateTime": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:acceptanceDateTime",
+            "eventName": "acceptanceDateTime",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "paymentStatus": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:paymentStatus",
+            "eventName": "paymentStatus",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "paymentRejectionReason": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:paymentRejectionReason",
+            "eventName": "paymentRejectionReason",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "priority": {
+            "type": "string",
+            "description": ""
+          },
+          "paymentMethod": {
+            "type": "string",
+            "description": ""
+          },
+          "payerName": {
+            "type": "string",
+            "description": ""
+          },
+          "payerPstlAdrStrtNm": {
+            "type": "string",
+            "description": ""
+          },
+          "payerPstlAdrBldgNb": {
+            "type": "string",
+            "description": ""
+          },
+          "payerPstlAdrPstCd": {
+            "type": "string",
+            "description": ""
+          },
+          "payerPstlAdrTwnNm": {
+            "type": "string",
+            "description": ""
+          },
+          "payerPstlAdrCtry": {
+            "type": "string",
+            "description": ""
+          },
+          "payerDateOfBirth": {
+            "type": "string",
+            "description": ""
+          },
+          "payerCityOfBirth": {
+            "type": "string",
+            "description": ""
+          },
+          "payerCountryOfBirth": {
+            "type": "string",
+            "description": ""
+          },
+          "payerFinInstBic": {
+            "type": "string",
+            "description": ""
+          },
+          "payerFinInstNcc": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorFinInstBic": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorFinInstNcc": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorName": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorPstlAdrStrtNm": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorPstlAdrBldgNb": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorPstlAdrPstCd": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorPstlAdrTwnNm": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorPstlAdrCtry": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorDteOfBirth": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorCityOfBirth": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorcountryOfBirth": {
+            "type": "string",
+            "description": ""
+          },
+          "creditAccountIban": {
+            "type": "string",
+            "description": ""
+          },
+          "creditAccountNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "portalInfoBasketId": {
+            "type": "string",
+            "description": ""
+          },
+          "portalInfoElectronicAdr": {
+            "type": "string",
+            "description": ""
+          },
+          "rtpChargeAccount": {
+            "type": "string",
+            "description": ""
+          },
+          "rtpChargeAccountCcy": {
+            "type": "string",
+            "description": ""
+          },
+          "rtpChargeType": {
+            "type": "string",
+            "description": ""
+          },
+          "rtpChargeDescription": {
+            "type": "string",
+            "description": ""
+          },
+          "rtpChargeCcy": {
+            "type": "string",
+            "description": ""
+          },
+          "rtpChargeAmt": {
+            "type": "string",
+            "description": ""
+          },
+          "chargeAccountCcyAmt": {
+            "type": "string",
+            "description": ""
+          },
+          "sendersReferenceIncoming": {
+            "type": "string",
+            "description": ""
+          },
+          "fullMsgcontent": {
+            "type": "string",
+            "description": ""
+          },
+          "rtpMsgId": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:rtpMsgId",
+            "eventName": "rtpMsgId",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "ackStatus": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:ackStatus",
+            "eventName": "ackStatus",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "pymtInfoSerLevelCode": {
+            "type": "string",
+            "description": ""
+          },
+          "auditTrail": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:auditTrail",
+            "eventName": "auditTrail",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "contextName": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:contextName",
+            "eventName": "contextName",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "contextValue": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:contextValue",
+            "eventName": "contextValue",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "paymentOrderStatus": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:paymentOrderStatus",
+            "eventName": "paymentOrderStatus",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "paymentOrderReference": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:paymentOrderReference",
+            "eventName": "paymentOrderReference",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "rtpInternalStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "accValidationResponse": {
+            "type": "string",
+            "description": ""
+          },
+          "amounttoPay": {
+            "type": "string",
+            "description": ""
+          },
+          "messageType": {
+            "type": "string",
+            "description": ""
+          },
+          "debitAccountLocation": {
+            "type": "string",
+            "description": ""
+          },
+          "creditAccountLocation": {
+            "type": "string",
+            "description": ""
+          },
+          "notesToRequestorHist": {
+            "type": "string",
+            "description": ""
+          },
+          "notesToPayerHist": {
+            "type": "string",
+            "description": ""
+          },
+          "sentFileReference": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:sentFileReference",
+            "eventName": "sentFileReference",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "requestorProxyIdType": {
+            "type": "string",
+            "description": ""
+          },
+          "paymentDate": {
+            "type": "string",
+            "description": ""
+          },
+          "incomingMsgReference": {
+            "type": "string",
+            "description": ""
+          },
+          "investigationId": {
+            "type": "string",
+            "description": ""
+          },
+          "approvalType": {
+            "type": "string",
+            "description": ""
+          },
+          "inHouseRtp": {
+            "type": "string",
+            "description": ""
+          },
+          "recallMsgId": {
+            "type": "string",
+            "description": ""
+          },
+          "localRef": {
+            "type": "string",
+            "description": ""
+          },
+          "override": {
+            "type": "string",
+            "description": ""
+          },
+          "recordStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "currNo": {
+            "type": "string",
+            "description": ""
+          },
+          "inputter": {
+            "type": "string",
+            "description": ""
+          },
+          "dateTime": {
+            "type": "string",
+            "description": ""
+          },
+          "authoriser": {
+            "type": "string",
+            "description": ""
+          },
+          "coCode": {
+            "type": "string",
+            "description": ""
+          },
+          "deptCode": {
+            "type": "string",
+            "description": ""
+          },
+          "auditorCode": {
+            "type": "string",
+            "description": ""
+          },
+          "auditDateTime": {
+            "type": "string",
+            "description": ""
+          },
+          "reasonProprietary": {
+            "type": "string",
+            "description": ""
+          },
+          "recallRejectFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "accessToken": {
+            "type": "string",
+            "description": ""
+          },
+          "localInstrumentProp": {
+            "type": "string",
+            "description": ""
+          },
+          "localInstrumentCode": {
+            "type": "string",
+            "description": ""
+          },
+          "earlyPaymentMethod": {
+            "type": "string",
+            "description": ""
+          },
+          "rejectDescription": {
+            "type": "string",
+            "description": ""
+          },
+          "paymentOrderProduct": {
+            "type": "string",
+            "description": ""
+          },
+          "paymentTime": {
+            "type": "string",
+            "description": ""
+          },
+          "instalmentPaidtime": {
+            "type": "string",
+            "description": ""
+          },
+          "cancelReasonCode": {
+            "type": "string",
+            "description": ""
+          },
+          "cancelReasonDescription": {
+            "type": "string",
+            "description": ""
+          },
+          "cancelRejectCode": {
+            "type": "string",
+            "description": ""
+          },
+          "cancelRejectDescription": {
+            "type": "string",
+            "description": ""
+          },
+          "remittanceInfoToPayer": {
+            "type": "string",
+            "description": ""
+          },
+          "payerBic": {
+            "type": "string",
+            "description": ""
+          },
+          "payerLei": {
+            "type": "string",
+            "description": ""
+          },
+          "payerOtherIdType": {
+            "type": "string",
+            "description": ""
+          },
+          "payerOtherId": {
+            "type": "string",
+            "description": ""
+          },
+          "payerSchemeCode": {
+            "type": "string",
+            "description": ""
+          },
+          "payerSchemeProp": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorBic": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorLei": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorOtherIdType": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorOtherId": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorSchemeCode": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorSchemeProp": {
+            "type": "string",
+            "description": ""
+          },
+          "guaranteedPaymentReq": {
+            "type": "string",
+            "description": ""
+          },
+          "uniqueEndToEndRef": {
+            "type": "string",
+            "description": ""
+          },
+          "payerPstlAddrDept": {
+            "type": "string",
+            "description": ""
+          },
+          "payerPstlAddrSubDept": {
+            "type": "string",
+            "description": ""
+          },
+          "payerPstlAddrBldgNm": {
+            "type": "string",
+            "description": ""
+          },
+          "payerPstlAddrFlr": {
+            "type": "string",
+            "description": ""
+          },
+          "payerPstlAddrPostBx": {
+            "type": "string",
+            "description": ""
+          },
+          "payerPstlAddrRoom": {
+            "type": "string",
+            "description": ""
+          },
+          "payerPstlAddrTwnLcnNm": {
+            "type": "string",
+            "description": ""
+          },
+          "payerPstlAddrDistNm": {
+            "type": "string",
+            "description": ""
+          },
+          "payerPstlAddrCtrySubDiv": {
+            "type": "string",
+            "description": ""
+          },
+          "payerPstlAddrLine": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:payerPstlAddrLine",
+            "eventName": "payerPstlAddrLine",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "payerIdIssuer": {
+            "type": "string",
+            "description": ""
+          },
+          "payerBrPrvnc": {
+            "type": "string",
+            "description": ""
+          },
+          "payerCountryResidence": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorPstlAddrDept": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorPstlAddrSubDept": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorPstlAddrBldgNm": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorPstlAddrFlr": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorPstlAddrPostBx": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorPstlAddrRoom": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorPstlAddrTwnLcnNm": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorPstlAddrDistNm": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorPstlAddrCtrySubDiv": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorPstlAddrLine": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:requestorPstlAddrLine",
+            "eventName": "requestorPstlAddrLine",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "requestorIdIssuer": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorBirthProvince": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorCountryResidence": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerBic": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerLei": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerOtId": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerOtIdType": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerIdSchCde": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerIdSchPrty": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerName": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerPstlAdrDept": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerPstlAdrSubDept": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerPstlAdrStrtNm": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerPstlAdrBlgNb": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerPstlAdrBlgNm": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerPstlAdrFlr": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerPstlAdrPostBx": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerPstlAdrRoom": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerPstlAdrPostCd": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerPstlAdrTwnNm": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerPstlAdrTwnLcnNm": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerPstlAdrDistNm": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerPstlAdrCtrySubDiv": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerPstlAdrCtry": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerPstlAdrLine": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:ultimatePayerPstlAdrLine",
+            "eventName": "ultimatePayerPstlAdrLine",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "ultimatePayerIdIssuer": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerDateOfBirth": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerBirthPrvnc": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerCityOfBirth": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerCountryOfBirth": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimatePayerCountryResidence": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorBic": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorLei": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorOtId": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorOtIdType": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorOtIdSchCde": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorOtIdSchPrty": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorName": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorPstlAdrDept": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorPstlAdrSubDept": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorPstlAdrStrtNm": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorPstlAdrBldgNb": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorPstlAdrBldgNm": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorPstlAdrFlr": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorPstlAdrPostBx": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorPstlAdrRoom": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorPstlAdrPostCd": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorPstlAdrTwnNm": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorPstlAdrTwnLcnNm": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorPstlAdrDistNm": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorPstlAdrCtrySubDiv": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorPstlAdrCtry": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorPstlAdrLine": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:ultimateRequestorPstlAdrLine",
+            "eventName": "ultimateRequestorPstlAdrLine",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "ultimateRequestorIdIssuer": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorDateOfBirth": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorBirthPrvnc": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorCityOfBirth": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorCountryOfBirth": {
+            "type": "string",
+            "description": ""
+          },
+          "ultimateRequestorCountryResidence": {
+            "type": "string",
+            "description": ""
+          },
+          "referenceID": {
+            "type": "string",
+            "description": ""
+          },
+          "readReceipt": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorFinInstClearingId": {
+            "type": "string",
+            "description": ""
+          },
+          "payerFinInstClearingId": {
+            "type": "string",
+            "description": ""
+          },
+          "InitiatingPartyName": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "irtpdetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:irtpdetails",
+      "eventName": "irtpdetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "outgoingMsgType": {
+            "type": "string",
+            "description": ""
+          },
+          "reqdExectnDate": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorName": {
+            "type": "string",
+            "description": ""
+          },
+          "requestorMmbId": {
+            "type": "string",
+            "description": ""
+          },
+          "autoRetryTimeAPI": {
+            "type": "string",
+            "description": ""
+          },
+          "companyBIC": {
+            "type": "string",
+            "description": ""
+          },
+          "noOfRetryAttemptsAPI": {
+            "type": "string",
+            "description": ""
+          },
+          "apiParamName": {
+            "type": "string",
+            "description": ""
+          },
+          "apiParamValue": {
+            "type": "string",
+            "description": ""
+          },
+          "apiLookupName": {
+            "type": "string",
+            "description": ""
+          },
+          "apiCallName": {
+            "type": "string",
+            "description": ""
+          },
+          "rtpOrderID": {
+            "type": "string",
+            "description": ""
+          },
+          "preferredBkIdentifier": {
+            "type": "string",
+            "description": ""
+          },
+          "uniqueOutReference": {
+            "type": "string",
+            "description": ""
+          },
+          "emitInvestigationIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "offSet": {
+            "type": "string",
+            "description": ""
+          },
+          "creationDateTime": {
+            "type": "string",
+            "description": ""
+          },
+          "fileReference": {
+            "type": "string",
+            "description": ""
+          },
+          "originalCreationDateTime": {
+            "type": "string",
+            "description": ""
+          },
+          "nationalClearingSystemCode": {
+            "type": "string",
+            "description": ""
+          },
+          "clearingIdentifier": {
+            "type": "string",
+            "description": ""
+          },
+          "iIncomingMessage": {
+            "type": "string",
+            "description": ""
+          },
+          "orgDeOHeader": {
+            "type": "string",
+            "description": ""
+          },
+          "orgDeIHeader": {
+            "type": "string",
+            "description": ""
+          },
+          "inwardDeIHeader": {
+            "type": "string",
+            "description": ""
+          },
+          "originalMsgType": {
+            "type": "string",
+            "description": ""
+          },
+          "originalDate": {
+            "type": "string",
+            "description": ""
+          },
+          "narrative": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:narrative",
+            "eventName": "narrative",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "orgMsgNarr": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:orgMsgNarr",
+            "eventName": "orgMsgNarr",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "orgMsgField": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:orgMsgField",
+            "eventName": "orgMsgField",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "customerNo": {
+            "type": "string",
+            "description": ""
+          },
+          "recvAddr": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:recvAddr",
+            "eventName": "recvAddr",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "ebAdviceNo": {
+            "type": "string",
+            "description": ""
+          },
+          "assignedTo": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:assignedTo",
+            "eventName": "assignedTo",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "direction": {
+            "type": "string",
+            "description": ""
+          },
+          "status": {
+            "type": "string",
+            "description": ""
+          },
+          "sendNotice": {
+            "type": "string",
+            "description": ""
+          },
+          "activityCode": {
+            "type": "string",
+            "description": ""
+          },
+          "activityDate": {
+            "type": "string",
+            "description": ""
+          },
+          "mappingKey": {
+            "type": "string",
+            "description": ""
+          },
+          "deliveryRef": {
+            "type": "string",
+            "description": ""
+          },
+          "msgSentRecvd": {
+            "type": "string",
+            "description": ""
+          },
+          "inTxnRef": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorBIC": {
+            "type": "string",
+            "description": ""
+          },
+          "iSOCancelReasonCode": {
+            "type": "string",
+            "description": ""
+          },
+          "cancelReasonCode": {
+            "type": "string",
+            "description": ""
+          },
+          "cancelAddlInfo": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:cancelAddlInfo",
+            "eventName": "cancelAddlInfo",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "iSORejectReasonCode": {
+            "type": "string",
+            "description": ""
+          },
+          "rejectReasonCode": {
+            "type": "string",
+            "description": ""
+          },
+          "rejectAddlInfo": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:rejectAddlInfo",
+            "eventName": "rejectAddlInfo",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "iSOClearingReasonCode": {
+            "type": "string",
+            "description": ""
+          },
+          "clearingReasonCode": {
+            "type": "string",
+            "description": ""
+          },
+          "clearingAddlInfo": {
+            "type": "string",
+            "description": ""
+          },
+          "acceptReject": {
+            "type": "string",
+            "description": ""
+          },
+          "acceptReasonInfo": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:acceptReasonInfo",
+            "eventName": "acceptReasonInfo",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "authRejectReason": {
+            "type": "string",
+            "description": ""
+          },
+          "origInterSettleDate": {
+            "type": "string",
+            "description": ""
+          },
+          "rejectMessageType": {
+            "type": "string",
+            "description": ""
+          },
+          "clearingMessageType": {
+            "type": "string",
+            "description": ""
+          },
+          "origMessageType": {
+            "type": "string",
+            "description": ""
+          },
+          "origTxnType": {
+            "type": "string",
+            "description": ""
+          },
+          "clearingID": {
+            "type": "string",
+            "description": ""
+          },
+          "reqExecutionDate": {
+            "type": "string",
+            "description": ""
+          },
+          "applicationID": {
+            "type": "string",
+            "description": ""
+          },
+          "errorReason": {
+            "type": "string",
+            "description": ""
+          },
+          "processIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "localRef": {
+            "type": "string",
+            "description": ""
+          },
+          "origMsgRef": {
+            "type": "string",
+            "description": ""
+          },
+          "origIntbkSetAmt": {
+            "type": "string",
+            "description": ""
+          },
+          "origIntbkSetAmtCcy": {
+            "type": "string",
+            "description": ""
+          },
+          "senderInstBIC": {
+            "type": "string",
+            "description": ""
+          },
+          "senderInstOthrId": {
+            "type": "string",
+            "description": ""
+          },
+          "orgDbtrAcc": {
+            "type": "string",
+            "description": ""
+          },
+          "orgCrdAcc": {
+            "type": "string",
+            "description": ""
+          },
+          "orgDbtrAgntBIC": {
+            "type": "string",
+            "description": ""
+          },
+          "paymentMethod": {
+            "type": "string",
+            "description": ""
+          },
+          "orgCrdAgntBIC": {
+            "type": "string",
+            "description": ""
+          },
+          "orgCrdAgntOthrId": {
+            "type": "string",
+            "description": ""
+          },
+          "orgAgntOthrId": {
+            "type": "string",
+            "description": ""
+          },
+          "orgntrOthrId": {
+            "type": "string",
+            "description": ""
+          },
+          "waiveFees": {
+            "type": "string",
+            "description": ""
+          },
+          "cancelReqId": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:cancelReqId",
+            "eventName": "cancelReqId",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "cancelReqDatetime": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:cancelReqDatetime",
+            "eventName": "cancelReqDatetime",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "roiId": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:roiId",
+            "eventName": "roiId",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "roiDatetime": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:roiDatetime",
+            "eventName": "roiDatetime",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "investigationId": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:investigationId",
+            "eventName": "investigationId",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "investigationDatetime": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:investigationDatetime",
+            "eventName": "investigationDatetime",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "endToEndId": {
+            "type": "string",
+            "description": ""
+          },
+          "creationDate": {
+            "type": "string",
+            "description": ""
+          },
+          "rcvdReference": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:rcvdReference",
+            "eventName": "rcvdReference",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "sentReference": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:sentReference",
+            "eventName": "sentReference",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "compAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "compReasonCode": {
+            "type": "string",
+            "description": ""
+          },
+          "chargesAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "chargesBic": {
+            "type": "string",
+            "description": ""
+          },
+          "claimProcDate": {
+            "type": "string",
+            "description": ""
+          },
+          "caseStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "modificationStatusId": {
+            "type": "string",
+            "description": ""
+          },
+          "modIntbkSetDte": {
+            "type": "string",
+            "description": ""
+          },
+          "instrcdForCreditorAgent": {
+            "type": "string",
+            "description": ""
+          },
+          "instrinfForCreditorAgent": {
+            "type": "string",
+            "description": ""
+          },
+          "caseType": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:caseType",
+            "eventName": "caseType",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "caseId": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:caseId",
+            "eventName": "caseId",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "caseDatetime": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:caseDatetime",
+            "eventName": "caseDatetime",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "uetrRef": {
+            "type": "string",
+            "description": ""
+          },
+          "serviceTypeId": {
+            "type": "string",
+            "description": ""
+          },
+          "forwardedToAgentBic": {
+            "type": "string",
+            "description": ""
+          },
+          "isoReasonCode": {
+            "type": "string",
+            "description": ""
+          },
+          "chargesIban": {
+            "type": "string",
+            "description": ""
+          },
+          "compIban": {
+            "type": "string",
+            "description": ""
+          },
+          "compBic": {
+            "type": "string",
+            "description": ""
+          },
+          "reqAssignmentId": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:reqAssignmentId",
+            "eventName": "reqAssignmentId",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "respAssignmentId": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:respAssignmentId",
+            "eventName": "respAssignmentId",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "invstCaseId": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:invstCaseId",
+            "eventName": "invstCaseId",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "senderClrgsysid": {
+            "type": "string",
+            "description": ""
+          },
+          "senderLei": {
+            "type": "string",
+            "description": ""
+          },
+          "receiverBic": {
+            "type": "string",
+            "description": ""
+          },
+          "receiverClrgsysid": {
+            "type": "string",
+            "description": ""
+          },
+          "receiverClrgmemid": {
+            "type": "string",
+            "description": ""
+          },
+          "receiverLei": {
+            "type": "string",
+            "description": ""
+          },
+          "origCreationDatetime": {
+            "type": "string",
+            "description": ""
+          },
+          "origTxnReference": {
+            "type": "string",
+            "description": ""
+          },
+          "cnclInitiatedBy": {
+            "type": "string",
+            "description": ""
+          },
+          "cnclCover": {
+            "type": "string",
+            "description": ""
+          },
+          "cnclViaTracker": {
+            "type": "string",
+            "description": ""
+          },
+          "origClearingSysRef": {
+            "type": "string",
+            "description": ""
+          },
+          "returnRejectRef": {
+            "type": "string",
+            "description": ""
+          },
+          "origFtNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "pendingAddlInfo": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:pendingAddlInfo",
+            "eventName": "pendingAddlInfo",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "returnAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "requestCodeInfo": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:requestCodeInfo",
+            "eventName": "requestCodeInfo",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "requestCode": {
+                  "type": "string",
+                  "description": ""
+                },
+                "additionalRequestInformation": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "contextValuePair": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:contextValuePair",
+            "eventName": "contextValuePair",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "ContextName": {
+                  "type": "string",
+                  "description": ""
+                },
+                "ContextValue": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "caseMgmtMsgConcat": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:caseMgmtMsgConcat",
+            "eventName": "caseMgmtMsgConcat",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "answer": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:answer",
+            "eventName": "answer",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "pendingStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorName": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorType": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

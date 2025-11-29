@@ -1,0 +1,166 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:RelationalReplication-RrErasureDetails",
+  "type": "object",
+  "eventName": "RelationalReplication-RrErasureDetails",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "id": {
+      "type": "string",
+      "description": ""
+    },
+    "recordIdGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:recordIdGroup",
+      "eventName": "recordIdGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "recordId": {
+            "type": "string",
+            "description": ""
+          },
+          "companyId": {
+            "type": "string",
+            "description": ""
+          },
+          "fieldNameSubGroup": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:fieldNameSubGroup",
+            "eventName": "fieldNameSubGroup",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "fieldName": {
+                  "type": "string",
+                  "description": ""
+                },
+                "purpose": {
+                  "type": "string",
+                  "description": ""
+                },
+                "eraseOption": {
+                  "type": "string",
+                  "description": ""
+                },
+                "newFieldValue": {
+                  "type": "string",
+                  "description": ""
+                },
+                "recReserved05": {
+                  "type": "string",
+                  "description": ""
+                },
+                "recReserved04": {
+                  "type": "string",
+                  "description": ""
+                },
+                "recReserved03": {
+                  "type": "string",
+                  "description": ""
+                },
+                "recReserved02": {
+                  "type": "string",
+                  "description": ""
+                },
+                "recReserved01": {
+                  "type": "string",
+                  "description": ""
+                },
+                "index": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "czCdpDataErasedTodayId": {
+      "type": "string",
+      "description": ""
+    },
+    "erasureDate": {
+      "type": "string",
+      "description": ""
+    },
+    "fileType": {
+      "type": "string",
+      "description": ""
+    },
+    "partyApplication": {
+      "type": "string",
+      "description": ""
+    },
+    "partyId": {
+      "type": "string",
+      "description": ""
+    },
+    "tableName": {
+      "type": "string",
+      "description": ""
+    }
+  }
+}

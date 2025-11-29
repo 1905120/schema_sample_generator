@@ -1,0 +1,172 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:ACH-emitCustomerNoc",
+  "type": "object",
+  "eventName": "ACH-emitCustomerNoc",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "AchCorrectionId": {
+      "type": "string",
+      "description": ""
+    },
+    "OriginalEntryId": {
+      "type": "string",
+      "description": ""
+    },
+    "NocAddendaId": {
+      "type": "string",
+      "description": ""
+    },
+    "PaymentReference": {
+      "type": "string",
+      "description": ""
+    },
+    "FTNumberList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:FTNumberList",
+      "eventName": "FTNumberList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "FTNumber": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:FTNumber",
+          "eventName": "FTNumber",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "FTNumber": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "PaymentAccount": {
+      "type": "string",
+      "description": ""
+    },
+    "PayeeAccount": {
+      "type": "string",
+      "description": ""
+    },
+    "RoutingNumber": {
+      "type": "string",
+      "description": ""
+    },
+    "PayeeName": {
+      "type": "string",
+      "description": ""
+    },
+    "PayeeID": {
+      "type": "string",
+      "description": ""
+    },
+    "Amount": {
+      "type": "string",
+      "description": ""
+    },
+    "BookingDate": {
+      "type": "string",
+      "description": ""
+    },
+    "EffectiveDate": {
+      "type": "string",
+      "description": ""
+    },
+    "ChangeCode": {
+      "type": "string",
+      "description": ""
+    },
+    "CorrectedPayeeAccount": {
+      "type": "string",
+      "description": ""
+    },
+    "CorrectedPayeeName": {
+      "type": "string",
+      "description": ""
+    },
+    "CorrectedPayeeId": {
+      "type": "string",
+      "description": ""
+    },
+    "CorrectedRoutingNumber": {
+      "type": "string",
+      "description": ""
+    },
+    "CorrectedRDFIName": {
+      "type": "string",
+      "description": ""
+    },
+    "CorrectedTxnCode": {
+      "type": "string",
+      "description": ""
+    },
+    "CorrectedAccountType": {
+      "type": "string",
+      "description": ""
+    }
+  }
+}

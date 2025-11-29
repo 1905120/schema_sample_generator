@@ -1,0 +1,198 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:IlnmbFileMessageProcessingIFExitPoints-IdpmsBoeClosureCancel",
+  "type": "object",
+  "eventName": "IlnmbFileMessageProcessingIFExitPoints-IdpmsBoeClosureCancel",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "portOfDischarge": {
+      "type": "string",
+      "description": ""
+    },
+    "billOfEntryNumber": {
+      "type": "string",
+      "description": ""
+    },
+    "billOfEntryDate": {
+      "type": "string",
+      "description": ""
+    },
+    "IECode": {
+      "type": "string",
+      "description": ""
+    },
+    "ADCode": {
+      "type": "string",
+      "description": ""
+    },
+    "recordIndicator": {
+      "type": "string",
+      "description": ""
+    },
+    "adjustmentReferenceNumber": {
+      "type": "string",
+      "description": ""
+    },
+    "closeofBillIndicator": {
+      "type": "string",
+      "description": ""
+    },
+    "adjustmentDate": {
+      "type": "string",
+      "description": ""
+    },
+    "adjustmentIndicator": {
+      "type": "string",
+      "description": ""
+    },
+    "documentNumber": {
+      "type": "string",
+      "description": ""
+    },
+    "documentDate": {
+      "type": "string",
+      "description": ""
+    },
+    "documentPort": {
+      "type": "string",
+      "description": ""
+    },
+    "invoiceNoGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:invoiceNoGroup",
+      "eventName": "invoiceNoGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "invoiceNo": {
+            "type": "string",
+            "description": ""
+          },
+          "invoiceSerialNo": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "adjustedInvoiceValueICGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:adjustedInvoiceValueICGroup",
+      "eventName": "adjustedInvoiceValueICGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "adjustedInvoiceValueIC": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "approvedBy": {
+      "type": "string",
+      "description": ""
+    },
+    "letterNumer": {
+      "type": "string",
+      "description": ""
+    },
+    "letterDate": {
+      "type": "string",
+      "description": ""
+    },
+    "RemarkList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:RemarkList",
+      "eventName": "RemarkList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "Remark": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:Remark",
+          "eventName": "Remark",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "Remark": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

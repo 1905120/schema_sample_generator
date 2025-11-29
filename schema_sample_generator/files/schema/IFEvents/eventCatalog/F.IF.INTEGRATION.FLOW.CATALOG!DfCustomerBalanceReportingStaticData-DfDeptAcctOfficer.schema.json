@@ -1,0 +1,350 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:DfCustomerBalanceReportingStaticData-DfDeptAcctOfficer",
+  "type": "object",
+  "eventName": "DfCustomerBalanceReportingStaticData-DfDeptAcctOfficer",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "Dept_Level_Desc": {
+      "type": "string",
+      "description": ""
+    },
+    "id": {
+      "type": "string",
+      "description": ""
+    },
+    "acceptMessage": {
+      "type": "string",
+      "description": ""
+    },
+    "accountOfficer": {
+      "type": "string",
+      "description": ""
+    },
+    "altDeptLevel": {
+      "type": "string",
+      "description": ""
+    },
+    "altDeptParent": {
+      "type": "string",
+      "description": ""
+    },
+    "area": {
+      "type": "string",
+      "description": ""
+    },
+    "auditDateTime": {
+      "type": "string",
+      "description": ""
+    },
+    "auditorCode": {
+      "type": "string",
+      "description": ""
+    },
+    "authoriser": {
+      "type": "string",
+      "description": ""
+    },
+    "Company_Id": {
+      "type": "string",
+      "description": ""
+    },
+    "currNo": {
+      "type": "string",
+      "description": ""
+    },
+    "customerId": {
+      "type": "string",
+      "description": ""
+    },
+    "dateTimeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:dateTimeList",
+      "eventName": "dateTimeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "dateTime": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:dateTime",
+          "eventName": "dateTime",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "dateTime": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "deliveryPoint": {
+      "type": "string",
+      "description": ""
+    },
+    "department": {
+      "type": "string",
+      "description": ""
+    },
+    "deptAcctOffCode": {
+      "type": "string",
+      "description": ""
+    },
+    "deptCode": {
+      "type": "string",
+      "description": ""
+    },
+    "deptLevel": {
+      "type": "string",
+      "description": ""
+    },
+    "deptParent": {
+      "type": "string",
+      "description": ""
+    },
+    "eventGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventGroup",
+      "eventName": "eventGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "event": {
+            "type": "string",
+            "description": ""
+          },
+          "fieldSubGroup": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:fieldSubGroup",
+            "eventName": "fieldSubGroup",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "field": {
+                  "type": "string",
+                  "description": ""
+                },
+                "operand": {
+                  "type": "string",
+                  "description": ""
+                },
+                "value": {
+                  "type": "string",
+                  "description": ""
+                },
+                "index": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "mvAlertRes6": {
+            "type": "string",
+            "description": ""
+          },
+          "mvAlertRes5": {
+            "type": "string",
+            "description": ""
+          },
+          "mvAlertRes4": {
+            "type": "string",
+            "description": ""
+          },
+          "mvAlertRes3": {
+            "type": "string",
+            "description": ""
+          },
+          "mvAlertRes2": {
+            "type": "string",
+            "description": ""
+          },
+          "mvAlertRes1": {
+            "type": "string",
+            "description": ""
+          },
+          "requestId": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "faxNo": {
+      "type": "string",
+      "description": ""
+    },
+    "inputterList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:inputterList",
+      "eventName": "inputterList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "inputter": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:inputter",
+          "eventName": "inputter",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "inputter": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "mnemonic": {
+      "type": "string",
+      "description": ""
+    },
+    "name": {
+      "type": "string",
+      "description": ""
+    },
+    "prohibitCompsList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:prohibitCompsList",
+      "eventName": "prohibitCompsList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "prohibitComps": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:prohibitComps",
+          "eventName": "prohibitComps",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "prohibitComps": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "recordStatus": {
+      "type": "string",
+      "description": ""
+    },
+    "restrToCompsList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:restrToCompsList",
+      "eventName": "restrToCompsList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "restrToComps": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:restrToComps",
+          "eventName": "restrToComps",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "restrToComps": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "telephoneNo": {
+      "type": "string",
+      "description": ""
+    },
+    "telexNo": {
+      "type": "string",
+      "description": ""
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:publishRecallResponse-publishRecallResponse",
+  "type": "object",
+  "eventName": "publishRecallResponse-publishRecallResponse",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "irecallresponse": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:irecallresponse",
+      "eventName": "irecallresponse",
+      "domainName": "IFEvent",
+      "description": "Response details for received recall request",
+      "properties": [
+        {
+          "paymentOrderRef": {
+            "type": "string",
+            "description": ""
+          },
+          "originalpaymentSystemRef": {
+            "type": "string",
+            "description": ""
+          },
+          "paymentSystemRef": {
+            "type": "string",
+            "description": ""
+          },
+          "endToEndRef": {
+            "type": "string",
+            "description": ""
+          },
+          "creditAccountNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "paymentAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "paymentCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "ChargeAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "chargeAmountCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "recallRef": {
+            "type": "string",
+            "description": ""
+          },
+          "status": {
+            "type": "string",
+            "description": ""
+          },
+          "reasonCode": {
+            "type": "string",
+            "description": ""
+          },
+          "reasonDescription": {
+            "type": "string",
+            "description": ""
+          },
+          "originalMessage": {
+            "type": "string",
+            "description": ""
+          },
+          "messageReference": {
+            "type": "string",
+            "description": ""
+          },
+          "acceptReasonCode": {
+            "type": "string",
+            "description": ""
+          },
+          "pendingReasonCode": {
+            "type": "string",
+            "description": ""
+          },
+          "additionalInformation": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "reserved1": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:reserved1",
+      "eventName": "reserved1",
+      "domainName": "IFEvent",
+      "description": "Reserved Field",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "reserved2": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:reserved2",
+      "eventName": "reserved2",
+      "domainName": "IFEvent",
+      "description": "Reserved Field",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "reserved3": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:reserved3",
+      "eventName": "reserved3",
+      "domainName": "IFEvent",
+      "description": "Reserved Field",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "reserved4": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:reserved4",
+      "eventName": "reserved4",
+      "domainName": "IFEvent",
+      "description": "Reserved Field",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    }
+  }
+}

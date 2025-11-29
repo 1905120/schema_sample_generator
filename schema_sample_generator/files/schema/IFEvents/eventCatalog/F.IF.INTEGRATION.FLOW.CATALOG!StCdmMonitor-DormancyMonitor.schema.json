@@ -1,0 +1,255 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:StCdmMonitor-DormancyMonitor",
+  "type": "object",
+  "eventName": "StCdmMonitor-DormancyMonitor",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "id": {
+      "type": "string",
+      "description": "This holds the record ID and used to identify the record end to end"
+    },
+    "auditDateTime": {
+      "type": "string",
+      "description": "This field indicates the audit time."
+    },
+    "auditorCode": {
+      "type": "string",
+      "description": "This field indicates the auditor code"
+    },
+    "authoriser": {
+      "type": "string",
+      "description": "This field indicates the T24 user who authorised the record."
+    },
+    "autoDormStatus": {
+      "type": "string",
+      "description": "This field holds the system calculated dormancy status for a customer."
+    },
+    "productIdGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:productIdGroup",
+      "eventName": "productIdGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "productId": {
+            "type": "string",
+            "description": "This field holds products which are eligible for dormancy processing."
+          },
+          "autoProductStatus": {
+            "type": "string",
+            "description": "This field indicates the current status of the product."
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "coCode": {
+      "type": "string",
+      "description": "This field indicates the T24 company under which the transaction is performed."
+    },
+    "currNo": {
+      "type": "string",
+      "description": "This field indicates the record version"
+    },
+    "currentDormStatus": {
+      "type": "string",
+      "description": "This field indicates the current status of the customer."
+    },
+    "dateOfDormancy": {
+      "type": "string",
+      "description": "This field holds the date on which AUTO.DORM.STATUS is updated."
+    },
+    "dateOfRemoval": {
+      "type": "string",
+      "description": "This field denotes the date on which dormancy reset is triggered."
+    },
+    "dateTimeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:dateTimeList",
+      "eventName": "dateTimeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "dateTime": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:dateTime",
+          "eventName": "dateTime",
+          "domainName": "IFEvent",
+          "description": "This field indicates the date and time that the record was last committed.",
+          "properties": [
+            {
+              "dateTime": {
+                "type": "string",
+                "description": "This field indicates the date and time that the record was last committed."
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "deptCode": {
+      "type": "string",
+      "description": "This field holds the department code of the User that last modified the record."
+    },
+    "dormancyRemovedBy": {
+      "type": "string",
+      "description": "This field indicates whether the dormancy reset is triggered by system or user."
+    },
+    "inputterList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:inputterList",
+      "eventName": "inputterList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "inputter": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:inputter",
+          "eventName": "inputter",
+          "domainName": "IFEvent",
+          "description": "This field indicates the T24 user who created or modified the record.",
+          "properties": [
+            {
+              "inputter": {
+                "type": "string",
+                "description": "This field indicates the T24 user who created or modified the record."
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "lastActGraceDate": {
+      "type": "string",
+      "description": "This field denotes the date until which the customer is not marked dormant."
+    },
+    "lastActivityDate": {
+      "type": "string",
+      "description": "This field holds the last activity date of the customer."
+    },
+    "manualDormStatus": {
+      "type": "string",
+      "description": "This field holds the dormancy status defined by user."
+    },
+    "manualResetActive": {
+      "type": "string",
+      "description": "This field provides the option to reset the dormancy status manually."
+    },
+    "manualStatusDate": {
+      "type": "string",
+      "description": "This field indicates the date on which MANUAL.DORM.STATUS is defined."
+    },
+    "nextCheckDate": {
+      "type": "string",
+      "description": "This field indicates the date on which dormancy check has to be triggered for a customer."
+    },
+    "overrideList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:overrideList",
+      "eventName": "overrideList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "override": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:override",
+          "eventName": "override",
+          "domainName": "IFEvent",
+          "description": "This field holds the overrides raised for the record.",
+          "properties": [
+            {
+              "override": {
+                "type": "string",
+                "description": "This field holds the overrides raised for the record."
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "recordStatus": {
+      "type": "string",
+      "description": "This field holds the current status of the record."
+    },
+    "resetComments": {
+      "type": "string",
+      "description": "This field holds the reason for reset."
+    },
+    "stCdmMonitorId": {
+      "type": "string",
+      "description": "This holds the record ID and used to identify the record end to end"
+    }
+  }
+}

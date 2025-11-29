@@ -1,0 +1,152 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:IlnmbFileMessageProcessingIFExitPoints-FIRCClosure",
+  "type": "object",
+  "eventName": "IlnmbFileMessageProcessingIFExitPoints-FIRCClosure",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "fircNumber": {
+      "type": "string",
+      "description": ""
+    },
+    "closureCurrency": {
+      "type": "string",
+      "description": ""
+    },
+    "closureAmount": {
+      "type": "string",
+      "description": ""
+    },
+    "adjustmentDate": {
+      "type": "string",
+      "description": ""
+    },
+    "approvalBy": {
+      "type": "string",
+      "description": ""
+    },
+    "ReasonForClosureList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:ReasonForClosureList",
+      "eventName": "ReasonForClosureList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "ReasonForClosure": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:ReasonForClosure",
+          "eventName": "ReasonForClosure",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "ReasonForClosure": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "closureSequenceNo": {
+      "type": "string",
+      "description": ""
+    },
+    "recordIndicator": {
+      "type": "string",
+      "description": ""
+    },
+    "remarksList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:remarksList",
+      "eventName": "remarksList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "remarks": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:remarks",
+          "eventName": "remarks",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "remarks": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "adCode": {
+      "type": "string",
+      "description": ""
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:PaymentService-sendCancelPaymentOrder",
+  "type": "object",
+  "eventName": "PaymentService-sendCancelPaymentOrder",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "ipaymentordercanceldets": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ipaymentordercanceldets",
+      "eventName": "ipaymentordercanceldets",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "source": {
+            "type": "string",
+            "description": ""
+          },
+          "transactionReference": {
+            "type": "string",
+            "description": ""
+          },
+          "paymentReference": {
+            "type": "string",
+            "description": ""
+          },
+          "cancelReason": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "reserved1": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:reserved1",
+      "eventName": "reserved1",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "reserved2": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:reserved2",
+      "eventName": "reserved2",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "reserved3": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:reserved3",
+      "eventName": "reserved3",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    }
+  }
+}

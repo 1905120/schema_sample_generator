@@ -1,0 +1,326 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:FinancialReportingService-extractAcBalanceType",
+  "type": "object",
+  "eventName": "FinancialReportingService-extractAcBalanceType",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "iacbalancetype": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:iacbalancetype",
+      "eventName": "iacbalancetype",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "dfBalanceTypeId": {
+            "type": "string",
+            "description": ""
+          },
+          "dfReportingType": {
+            "type": "string",
+            "description": ""
+          },
+          "dfBalanceTypeDesc": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:dfBalanceTypeDesc",
+            "eventName": "dfBalanceTypeDesc",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "dfProcessingTime": {
+            "type": "string",
+            "description": ""
+          },
+          "dfFinSystem": {
+            "type": "string",
+            "description": ""
+          },
+          "dfLinkedLiveType": {
+            "type": "string",
+            "description": ""
+          },
+          "dfFwdLinkedType": {
+            "type": "string",
+            "description": ""
+          },
+          "dfSelfBalancing": {
+            "type": "string",
+            "description": ""
+          },
+          "dfVirtualBal": {
+            "type": "string",
+            "description": ""
+          },
+          "dfSuspendBalance": {
+            "type": "string",
+            "description": ""
+          },
+          "dfActivityUpdate": {
+            "type": "string",
+            "description": ""
+          },
+          "dfSubTypeAllowed": {
+            "type": "string",
+            "description": ""
+          },
+          "dfSubTypeActivity": {
+            "type": "string",
+            "description": ""
+          },
+          "dfMovementSuppress": {
+            "type": "string",
+            "description": ""
+          },
+          "dfMisUpdate": {
+            "type": "string",
+            "description": ""
+          },
+          "dfEntryType": {
+            "type": "string",
+            "description": ""
+          },
+          "dfSignedType": {
+            "type": "string",
+            "description": ""
+          },
+          "efExcludeCrCheck": {
+            "type": "string",
+            "description": ""
+          },
+          "dfLocalRef": {
+            "type": "string",
+            "description": ""
+          },
+          "dfRecordStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "dfCurrNo": {
+            "type": "string",
+            "description": ""
+          },
+          "dfInputter": {
+            "type": "string",
+            "description": ""
+          },
+          "dfDateTime": {
+            "type": "string",
+            "description": ""
+          },
+          "dfAuthoriser": {
+            "type": "string",
+            "description": ""
+          },
+          "companyId": {
+            "type": "string",
+            "description": ""
+          },
+          "dfDeptCode": {
+            "type": "string",
+            "description": ""
+          },
+          "dfAuditorCode": {
+            "type": "string",
+            "description": ""
+          },
+          "dfAuditDateTime": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "oacbalancetypeerror": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:oacbalancetypeerror",
+      "eventName": "oacbalancetypeerror",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "dfBalanceTypeId": {
+            "type": "string",
+            "description": ""
+          },
+          "dfReportingType": {
+            "type": "string",
+            "description": ""
+          },
+          "dfBalanceTypeDesc": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:dfBalanceTypeDesc",
+            "eventName": "dfBalanceTypeDesc",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "dfProcessingTime": {
+            "type": "string",
+            "description": ""
+          },
+          "dfFinSystem": {
+            "type": "string",
+            "description": ""
+          },
+          "dfLinkedLiveType": {
+            "type": "string",
+            "description": ""
+          },
+          "dfFwdLinkedType": {
+            "type": "string",
+            "description": ""
+          },
+          "dfSelfBalancing": {
+            "type": "string",
+            "description": ""
+          },
+          "dfVirtualBal": {
+            "type": "string",
+            "description": ""
+          },
+          "dfSuspendBalance": {
+            "type": "string",
+            "description": ""
+          },
+          "dfActivityUpdate": {
+            "type": "string",
+            "description": ""
+          },
+          "dfSubTypeAllowed": {
+            "type": "string",
+            "description": ""
+          },
+          "dfSubTypeActivity": {
+            "type": "string",
+            "description": ""
+          },
+          "dfMovementSuppress": {
+            "type": "string",
+            "description": ""
+          },
+          "dfMisUpdate": {
+            "type": "string",
+            "description": ""
+          },
+          "dfEntryType": {
+            "type": "string",
+            "description": ""
+          },
+          "dfSignedType": {
+            "type": "string",
+            "description": ""
+          },
+          "efExcludeCrCheck": {
+            "type": "string",
+            "description": ""
+          },
+          "dfLocalRef": {
+            "type": "string",
+            "description": ""
+          },
+          "dfRecordStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "dfCurrNo": {
+            "type": "string",
+            "description": ""
+          },
+          "dfInputter": {
+            "type": "string",
+            "description": ""
+          },
+          "dfDateTime": {
+            "type": "string",
+            "description": ""
+          },
+          "dfAuthoriser": {
+            "type": "string",
+            "description": ""
+          },
+          "companyId": {
+            "type": "string",
+            "description": ""
+          },
+          "dfDeptCode": {
+            "type": "string",
+            "description": ""
+          },
+          "dfAuditorCode": {
+            "type": "string",
+            "description": ""
+          },
+          "dfAuditDateTime": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

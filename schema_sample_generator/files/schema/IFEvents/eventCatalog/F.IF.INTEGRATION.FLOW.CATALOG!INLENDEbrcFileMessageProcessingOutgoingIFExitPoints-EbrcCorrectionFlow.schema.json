@@ -1,0 +1,210 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:INLENDEbrcFileMessageProcessingOutgoingIFExitPoints-EbrcCorrectionFlow",
+  "type": "object",
+  "eventName": "INLENDEbrcFileMessageProcessingOutgoingIFExitPoints-EbrcCorrectionFlow",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "brcDate": {
+      "type": "string",
+      "description": ""
+    },
+    "ebrcId": {
+      "type": "string",
+      "description": ""
+    },
+    "brcStatus": {
+      "type": "string",
+      "description": ""
+    },
+    "id": {
+      "type": "string",
+      "description": ""
+    },
+    "billId": {
+      "type": "string",
+      "description": ""
+    },
+    "totalRealisedValue": {
+      "type": "string",
+      "description": ""
+    },
+    "totalRealisedValueInr": {
+      "type": "string",
+      "description": ""
+    },
+    "ifsc": {
+      "type": "string",
+      "description": ""
+    },
+    "errorCode": {
+      "type": "string",
+      "description": ""
+    },
+    "dateOfRealisationGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:dateOfRealisationGroup",
+      "eventName": "dateOfRealisationGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "dateOfRealisation": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "iec": {
+      "type": "string",
+      "description": ""
+    },
+    "exportPortCode": {
+      "type": "string",
+      "description": ""
+    },
+    "totalShippingBillAmount": {
+      "type": "string",
+      "description": ""
+    },
+    "shippingBillDate": {
+      "type": "string",
+      "description": ""
+    },
+    "shippingbillCcyGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:shippingbillCcyGroup",
+      "eventName": "shippingbillCcyGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "shippingbillCcy": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "currencyOfRealisationList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:currencyOfRealisationList",
+      "eventName": "currencyOfRealisationList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "currencyOfRealisation": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:currencyOfRealisation",
+          "eventName": "currencyOfRealisation",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "currencyOfRealisation": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "expNameList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:expNameList",
+      "eventName": "expNameList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "expName": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:expName",
+          "eventName": "expName",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "expName": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

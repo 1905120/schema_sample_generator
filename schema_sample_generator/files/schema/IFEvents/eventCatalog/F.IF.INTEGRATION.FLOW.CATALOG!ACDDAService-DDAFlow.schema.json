@@ -1,0 +1,255 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:ACDDAService-DDAFlow",
+  "type": "object",
+  "eventName": "ACDDAService-DDAFlow",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "outbalancereqresponse": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:outbalancereqresponse",
+      "eventName": "outbalancereqresponse",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "responseType": {
+            "type": "string",
+            "description": ""
+          },
+          "requestType": {
+            "type": "string",
+            "description": ""
+          },
+          "uniqueRef": {
+            "type": "string",
+            "description": ""
+          },
+          "companyID": {
+            "type": "string",
+            "description": ""
+          },
+          "response": {
+            "type": "string",
+            "description": ""
+          },
+          "debitAccount": {
+            "type": "string",
+            "description": ""
+          },
+          "accountCcy": {
+            "type": "string",
+            "description": ""
+          },
+          "requestedCcy": {
+            "type": "string",
+            "description": ""
+          },
+          "requestedAmt": {
+            "type": "string",
+            "description": ""
+          },
+          "requestedDate": {
+            "type": "string",
+            "description": ""
+          },
+          "ddaInitReqDate": {
+            "type": "string",
+            "description": ""
+          },
+          "ddaInitReqTime": {
+            "type": "string",
+            "description": ""
+          },
+          "origSysDate": {
+            "type": "string",
+            "description": ""
+          },
+          "origSysTime": {
+            "type": "string",
+            "description": ""
+          },
+          "origTransRef": {
+            "type": "string",
+            "description": ""
+          },
+          "lastRetryDate": {
+            "type": "string",
+            "description": ""
+          },
+          "lastRetryTime": {
+            "type": "string",
+            "description": ""
+          },
+          "retryNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "decisionReason": {
+            "type": "string",
+            "description": ""
+          },
+          "fundsAuthStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "reservationReference": {
+            "type": "string",
+            "description": ""
+          },
+          "reservationKey": {
+            "type": "string",
+            "description": ""
+          },
+          "requestSource": {
+            "type": "string",
+            "description": ""
+          },
+          "requestCode": {
+            "type": "string",
+            "description": ""
+          },
+          "requestDecision": {
+            "type": "string",
+            "description": ""
+          },
+          "approvalCode": {
+            "type": "string",
+            "description": ""
+          },
+          "sign": {
+            "type": "string",
+            "description": ""
+          },
+          "setTypeOrOrigDec": {
+            "type": "string",
+            "description": ""
+          },
+          "relInstrId": {
+            "type": "string",
+            "description": ""
+          },
+          "relDecision": {
+            "type": "string",
+            "description": ""
+          },
+          "odAmt": {
+            "type": "string",
+            "description": ""
+          },
+          "chgWaived": {
+            "type": "string",
+            "description": ""
+          },
+          "defChgAmt": {
+            "type": "string",
+            "description": ""
+          },
+          "chgAmt": {
+            "type": "string",
+            "description": ""
+          },
+          "chgDecision": {
+            "type": "string",
+            "description": ""
+          },
+          "chgWaivedReason": {
+            "type": "string",
+            "description": ""
+          },
+          "orgAaaId": {
+            "type": "string",
+            "description": ""
+          },
+          "aaaForChg": {
+            "type": "string",
+            "description": ""
+          },
+          "aaaChgAmt": {
+            "type": "string",
+            "description": ""
+          },
+          "chgResvRef": {
+            "type": "string",
+            "description": ""
+          },
+          "chgResvAmt": {
+            "type": "string",
+            "description": ""
+          },
+          "requestTypeSubType": {
+            "type": "string",
+            "description": ""
+          },
+          "cutoffDate": {
+            "type": "string",
+            "description": ""
+          },
+          "cutoffTime": {
+            "type": "string",
+            "description": ""
+          },
+          "transactionCode": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

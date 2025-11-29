@@ -1,0 +1,143 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:PPUSFIFednowService-doOutwardAdmiMapping",
+  "type": "object",
+  "eventName": "PPUSFIFednowService-doOutwardAdmiMapping",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "iadmimessage": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:iadmimessage",
+      "eventName": "iadmimessage",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "senderReference": {
+            "type": "string",
+            "description": ""
+          },
+          "fileReference": {
+            "type": "string",
+            "description": ""
+          },
+          "companyId": {
+            "type": "string",
+            "description": ""
+          },
+          "clearingChannel": {
+            "type": "string",
+            "description": ""
+          },
+          "clearingTransactionType": {
+            "type": "string",
+            "description": ""
+          },
+          "outMsgEmitFormat": {
+            "type": "string",
+            "description": ""
+          },
+          "outgoingMessageType": {
+            "type": "string",
+            "description": ""
+          },
+          "paymentDirection": {
+            "type": "string",
+            "description": ""
+          },
+          "bic": {
+            "type": "string",
+            "description": ""
+          },
+          "bankCode": {
+            "type": "string",
+            "description": ""
+          },
+          "institutionId": {
+            "type": "string",
+            "description": ""
+          },
+          "bankStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "effectiveDate": {
+            "type": "string",
+            "description": ""
+          },
+          "nationalId": {
+            "type": "string",
+            "description": ""
+          },
+          "clearingNcc": {
+            "type": "string",
+            "description": ""
+          },
+          "createdDateTime": {
+            "type": "string",
+            "description": ""
+          },
+          "connectionPartyId": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

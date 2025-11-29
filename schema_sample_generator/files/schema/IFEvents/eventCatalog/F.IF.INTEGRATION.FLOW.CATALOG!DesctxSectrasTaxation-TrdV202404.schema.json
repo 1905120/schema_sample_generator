@@ -1,0 +1,492 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:DesctxSectrasTaxation-TrdV202404",
+  "type": "object",
+  "eventName": "DesctxSectrasTaxation-TrdV202404",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "SOURCE": {
+      "type": "string",
+      "description": ""
+    },
+    "VERSION_NO": {
+      "type": "string",
+      "description": ""
+    },
+    "VERSION_NO_EXT": {
+      "type": "string",
+      "description": ""
+    },
+    "ENTITY_CODE": {
+      "type": "string",
+      "description": ""
+    },
+    "CORR_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "AMNT_INPUT_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "WORKFLOW_ENTRY": {
+      "type": "string",
+      "description": ""
+    },
+    "SIM_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "DATA_ENRICH_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "DELTA_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "OBJ_TYPE": {
+      "type": "string",
+      "description": ""
+    },
+    "EXT_CODE_ACCT": {
+      "type": "string",
+      "description": ""
+    },
+    "SEC_CODE_TYPE": {
+      "type": "string",
+      "description": ""
+    },
+    "SEC_CODE": {
+      "type": "string",
+      "description": ""
+    },
+    "SEC_PROD_TYPE": {
+      "type": "string",
+      "description": ""
+    },
+    "SEC_SHORT_CODE": {
+      "type": "string",
+      "description": ""
+    },
+    "VVT_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "DOM_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "TRN_REF": {
+      "type": "string",
+      "description": ""
+    },
+    "CANC_TRN_REF": {
+      "type": "string",
+      "description": ""
+    },
+    "POST_TRN_REF": {
+      "type": "string",
+      "description": ""
+    },
+    "TRD_DATE": {
+      "type": "string",
+      "description": ""
+    },
+    "VALUE_DATE": {
+      "type": "string",
+      "description": ""
+    },
+    "DEVIATE_INC_DATE": {
+      "type": "string",
+      "description": ""
+    },
+    "CANCEL_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "CANCEL_DATE": {
+      "type": "string",
+      "description": ""
+    },
+    "INTR_AMNT_TRD_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "PROFIT_AMNT_TRD_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "LOSS_AMNT_TRD_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "LUMP_SUM_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "LUMP_SUM_AMNT_TRD_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "AKAE_AMNT_DIFF_TRD_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "FWT_DEDU_AMNT_TRD_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "FWT_CHARG_AMNT_TRD_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "TRD_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "TRD_CCY_RATE": {
+      "type": "string",
+      "description": ""
+    },
+    "PAY_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "PAY_CCY_RATE": {
+      "type": "string",
+      "description": ""
+    },
+    "ADD_TRN_INFO": {
+      "type": "string",
+      "description": ""
+    },
+    "DETAIL_STATUS": {
+      "type": "string",
+      "description": ""
+    },
+    "DATA_PROV_CODE": {
+      "type": "string",
+      "description": ""
+    },
+    "BID": {
+      "type": "string",
+      "description": ""
+    },
+    "AGID": {
+      "type": "string",
+      "description": ""
+    },
+    "SKZ": {
+      "type": "string",
+      "description": ""
+    },
+    "MAINT_USER_ID": {
+      "type": "string",
+      "description": ""
+    },
+    "BS": {
+      "type": "string",
+      "description": ""
+    },
+    "OC_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "TRANS_METH": {
+      "type": "string",
+      "description": ""
+    },
+    "TRANS_TYPE": {
+      "type": "string",
+      "description": ""
+    },
+    "TRD_AMT_TRD_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "QTY": {
+      "type": "string",
+      "description": ""
+    },
+    "PRICE": {
+      "type": "string",
+      "description": ""
+    },
+    "FEE_AMNT_TOTAL_TRD_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "PRICE_FACTOR": {
+      "type": "string",
+      "description": ""
+    },
+    "TRD_TIME": {
+      "type": "string",
+      "description": ""
+    },
+    "QUOTE_TYPE": {
+      "type": "string",
+      "description": ""
+    },
+    "GRANDFATHERING_TYPE": {
+      "type": "string",
+      "description": ""
+    },
+    "ACQUISITION_AMNT_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "HIST_HOLDING_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "TRANS_AREA": {
+      "type": "string",
+      "description": ""
+    },
+    "EXT_TRN_REF": {
+      "type": "string",
+      "description": ""
+    },
+    "INVEST_FUND_LAW_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "INVEST_FUND_TAX_EXEMPT_RATE": {
+      "type": "string",
+      "description": ""
+    },
+    "FUND_PRE_LUMPSUM": {
+      "type": "string",
+      "description": ""
+    },
+    "FUND_ACCU_TAXFREE": {
+      "type": "string",
+      "description": ""
+    },
+    "TAX_DEPT_ACCT_PRICE": {
+      "type": "string",
+      "description": ""
+    },
+    "CP_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "LS_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "STRIKE_PRICE": {
+      "type": "string",
+      "description": ""
+    },
+    "EXPIRY_DATE": {
+      "type": "string",
+      "description": ""
+    },
+    "UNDERLYING_CODE_TYPE": {
+      "type": "string",
+      "description": ""
+    },
+    "UNDERLYING_CODE": {
+      "type": "string",
+      "description": ""
+    },
+    "OPT_REF": {
+      "type": "string",
+      "description": ""
+    },
+    "PREMIUM_AMNT_BASE_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "CLOSE_REASON": {
+      "type": "string",
+      "description": ""
+    },
+    "AMG_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "ACTUAL_SETTLE_DATE": {
+      "type": "string",
+      "description": ""
+    },
+    "REPO_LENDING_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "CUM_EX_AGREEMENT_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "BNF_SVCR_ID_TYPE": {
+      "type": "string",
+      "description": ""
+    },
+    "BNF_SVCR_ID": {
+      "type": "string",
+      "description": ""
+    },
+    "BNF_ACCT_KEY": {
+      "type": "string",
+      "description": ""
+    },
+    "BNF_ACCT_NAME": {
+      "type": "string",
+      "description": ""
+    },
+    "BNF_LAST_NAME_1": {
+      "type": "string",
+      "description": ""
+    },
+    "BNF_FIRST_NAME_1": {
+      "type": "string",
+      "description": ""
+    },
+    "BNF_BIRTH_DATE_1": {
+      "type": "string",
+      "description": ""
+    },
+    "BNF_TIN_1": {
+      "type": "string",
+      "description": ""
+    },
+    "BNF_STREET_1": {
+      "type": "string",
+      "description": ""
+    },
+    "BNF_HOUSE_1": {
+      "type": "string",
+      "description": ""
+    },
+    "BNF_POST_CODE_1": {
+      "type": "string",
+      "description": ""
+    },
+    "BNF_TOWN_1": {
+      "type": "string",
+      "description": ""
+    },
+    "BNF_CTRY_CODE_1": {
+      "type": "string",
+      "description": ""
+    },
+    "BNF_LAST_NAME_2": {
+      "type": "string",
+      "description": ""
+    },
+    "BNF_FIRST_NAME_2": {
+      "type": "string",
+      "description": ""
+    },
+    "BNF_BIRTH_DATE_2": {
+      "type": "string",
+      "description": ""
+    },
+    "BNF_TIN_2": {
+      "type": "string",
+      "description": ""
+    },
+    "BNF_STREET_2": {
+      "type": "string",
+      "description": ""
+    },
+    "BNF_HOUSE_2": {
+      "type": "string",
+      "description": ""
+    },
+    "BNF_POST_CODE_2": {
+      "type": "string",
+      "description": ""
+    },
+    "BNF_TOWN_2": {
+      "type": "string",
+      "description": ""
+    },
+    "BNF_CTRY_CODE_2": {
+      "type": "string",
+      "description": ""
+    },
+    "BNF_IBAN": {
+      "type": "string",
+      "description": ""
+    },
+    "LOCATION_REF": {
+      "type": "string",
+      "description": ""
+    },
+    "LOCATION_REF_UNIQUE_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "PAGINATION_ID": {
+      "type": "string",
+      "description": ""
+    },
+    "PRICE_DATE": {
+      "type": "string",
+      "description": ""
+    },
+    "SE_MIC_CODE": {
+      "type": "string",
+      "description": ""
+    }
+  }
+}

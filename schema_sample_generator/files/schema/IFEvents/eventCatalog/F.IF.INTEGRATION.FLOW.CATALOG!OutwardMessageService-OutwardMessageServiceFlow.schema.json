@@ -1,0 +1,135 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:OutwardMessageService-OutwardMessageServiceFlow",
+  "type": "object",
+  "eventName": "OutwardMessageService-OutwardMessageServiceFlow",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "outwardmessages": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:outwardmessages",
+      "eventName": "outwardmessages",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "OutHeaderID": {
+            "type": "string",
+            "description": ""
+          },
+          "OutCarrier": {
+            "type": "string",
+            "description": ""
+          },
+          "TransformationRule": {
+            "type": "string",
+            "description": ""
+          },
+          "IntegrationQueue": {
+            "type": "string",
+            "description": ""
+          },
+          "MaxSize": {
+            "type": "string",
+            "description": ""
+          },
+          "AppHeader": {
+            "type": "string",
+            "description": ""
+          },
+          "TechHeader": {
+            "type": "string",
+            "description": ""
+          },
+          "MessageId": {
+            "type": "string",
+            "description": ""
+          },
+          "PayLoad": {
+            "type": "string",
+            "description": ""
+          },
+          "ResubmitMsg": {
+            "type": "string",
+            "description": ""
+          },
+          "PayLoadFileName": {
+            "type": "string",
+            "description": ""
+          },
+          "AdditionalTags": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "outwardmessagesqueue": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:outwardmessagesqueue",
+      "eventName": "outwardmessagesqueue",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    }
+  }
+}

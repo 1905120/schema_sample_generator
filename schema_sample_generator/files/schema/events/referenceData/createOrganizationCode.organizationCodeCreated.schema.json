@@ -1,0 +1,180 @@
+{
+    "$id": "",
+    "$schema": "",
+    "description": "an event that indicates the creation of a new Organization code, which defines individual elements in the bank's organization along with its hierarchy details like Parent, Level, etc.",
+    "type": "object",
+    "domainName": "reference",
+    "eventName": "referenceData.createOrganizationCode.organizationCodeCreated",
+    "required": [
+       "specversion",
+       "type",
+       "source",
+       "subject",
+       "id",
+       "data"
+    ],
+    "properties": {
+        "specversion": {
+            "type": "string",
+            "description": "Specifies the version of the CloudEvents specification"
+        },
+        "type": {
+            "type": "string",
+            "description": "Describe the type of event"
+        },
+        "subject": {
+            "type": "string"
+        },
+        "source": {
+            "type": "string",
+            "description": "Specifies the Event Source"
+        },
+        "id": {
+            "type": "string",
+            "description": "The unique event identifier"
+        },
+        "time": {
+            "type": "string",
+            "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+            "description": "The timestamp of when the occurrence happened"
+        },
+        "correlationid": {
+            "type": "string",
+            "description": "UUID Message id of the event which caused this event"
+        },
+        "serviceid": {
+            "type": "string",
+            "description": "Additional information about the client application"
+        },
+        "channelid": {
+            "type": "string",
+            "description": "Optional identifier applicable for channel requests"
+        },
+        "organizationid": {
+            "type": "string"
+        },
+        "tenantid": {
+            "type": "string"
+        },
+        "businesskey": {
+            "type": "string"
+        },
+        "sequenceno": {
+            "type": "integer"
+        },      
+        "authorization": {
+            "type": "string"
+        },
+        "customfilterid": {
+            "type": "string"
+        },
+        "operationinstanceid": {
+            "type": "string"
+        },
+        "sequenceinstanceid": {
+            "type": "string"
+        },
+        "priority": {
+            "type": "integer"
+        },
+        "data": {
+            "type": "object",
+            "id": "urn:jsonschema:referenceDatacreateOrganizationCode",
+            "properties": { 
+                "organizationCode": {
+                  "type": "string",
+                  "description": "Indicates the Organization code whose pricing is given to the contract or account"
+                },
+                "organizationNames": {
+                    "type": "array",
+                    "description": "Indicates the name of the organization",
+                    "items": { 
+                       "id": "urn:jsonschema:organizationNames",
+                        "properties": {
+                            "organizationName": {
+                              "type": "string",
+                              "description": "Indicates the name of the organization"
+                            }
+                        }
+                    }
+                },
+                "organizationParent": {
+                  "type": "string",
+                  "description": "Indicates the parent organization code"
+                },
+                "organizationLevel": {
+                  "type": "string",
+                  "description": "Indicates the organization level whose pricing is given to the arrangement. For example, Area, Branch, Division, Region and State."
+                },
+                "changedAttributes": {
+                    "type": "array",
+                    "description": "Indicates the changes attributes in an application",
+                    "items": { 
+                       "id": "urn:jsonschema:changedAttributes",
+                        "properties": {
+                            "lineOfBusinessNames": {
+                                "type": "array",
+                                "description": "The name of the line of business that is defined to represent the cost centre of an organization hierarchy",
+                                "items": { 
+                                   "id": "urn:jsonschema:lineOfBusinessNames",
+                                    "properties": {
+                                        "lineOfBusinessName": {
+                                          "type": "string",
+                                          "description": "The name of the line of business that is defined to represent the cost centre of an organization hierarchy"
+                                        }
+                                    }
+                                }
+                            },
+                            "organizationNames": {
+                                "type": "array",
+                                "description": "Indicates the name of the organization",
+                                "items": { 
+                                   "id": "urn:jsonschema:organizationNames",
+                                    "properties": {
+                                        "organizationName": {
+                                          "type": "string",
+                                          "description": "Indicates the name of the organization"
+                                        }
+                                    }
+                                }
+                            },
+                            "organizationParent": {
+                              "type": "string",
+                              "description": "Indicates the parent organization code"
+                            },
+                            "organizationLevel": {
+                              "type": "string",
+                              "description": "Indicates the organization level whose pricing is given to the arrangement. For example, Area, Branch, Division, Region and State."
+                            },
+                            "organizationLevels": {
+                                "type": "array",
+                                "description": "Indicates the organization level whose pricing is given to the arrangement. For example, Area, Branch, Division, Region and State.",
+                                "items": { 
+                                   "id": "urn:jsonschema:organizationLevels",
+                                    "properties": {
+                                        "organizationLevel": {
+                                          "type": "string",
+                                          "description": "Indicates the organization level whose pricing is given to the arrangement. For example, Area, Branch, Division, Region and State."
+                                        },
+                                        "characterType": {
+                                          "type": "string",
+                                          "description": "Indicates the character type that can be used to define any attribute. Example: ALPHA, ALPHANUMERIC, NUMERIC."
+                                        },
+                                        "length": {
+                                          "type": "string",
+                                          "description": "Specifies the total length, i.e., the number of field types in the algorithm record. Allowed values are 14 and 15."
+                                        },
+                                        "checkFile": {
+                                          "type": "string",
+                                          "description": "Indicates a valid application that can be used in an attribute."
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

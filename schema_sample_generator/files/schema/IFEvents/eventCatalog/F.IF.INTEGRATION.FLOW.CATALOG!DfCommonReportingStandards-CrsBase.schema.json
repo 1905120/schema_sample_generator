@@ -1,0 +1,258 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:DfCommonReportingStandards-CrsBase",
+  "type": "object",
+  "eventName": "DfCommonReportingStandards-CrsBase",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "outresponse": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:outresponse",
+      "eventName": "outresponse",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "transactionRef": {
+            "type": "string",
+            "description": ""
+          },
+          "processingTime": {
+            "type": "string",
+            "description": ""
+          },
+          "companyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "customerId": {
+            "type": "string",
+            "description": ""
+          },
+          "statusDate": {
+            "type": "string",
+            "description": ""
+          },
+          "reportingYear": {
+            "type": "string",
+            "description": ""
+          },
+          "name1": {
+            "type": "string",
+            "description": ""
+          },
+          "indicia": {
+            "type": "string",
+            "description": ""
+          },
+          "scDocStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "reportingJurisdication": {
+            "type": "string",
+            "description": ""
+          },
+          "crsStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "taxResidence": {
+            "type": "string",
+            "description": ""
+          },
+          "customerStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "accountOfficer": {
+            "type": "string",
+            "description": ""
+          },
+          "clientType": {
+            "type": "string",
+            "description": ""
+          },
+          "CrsAccountDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:CrsAccountDetails",
+            "eventName": "CrsAccountDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "account": {
+                  "type": "string",
+                  "description": ""
+                },
+                "accOpenDate": {
+                  "type": "string",
+                  "description": ""
+                },
+                "accountType": {
+                  "type": "string",
+                  "description": ""
+                },
+                "acctPortCcy": {
+                  "type": "string",
+                  "description": ""
+                },
+                "accBalance": {
+                  "type": "string",
+                  "description": ""
+                },
+                "accExchRate": {
+                  "type": "string",
+                  "description": ""
+                },
+                "accBalUsd": {
+                  "type": "string",
+                  "description": ""
+                },
+                "reportingCcy": {
+                  "type": "string",
+                  "description": ""
+                },
+                "reportingBal": {
+                  "type": "string",
+                  "description": ""
+                },
+                "accAccountRef": {
+                  "type": "string",
+                  "description": ""
+                },
+                "accAccountAction": {
+                  "type": "string",
+                  "description": ""
+                },
+                "paymentType": {
+                  "type": "string",
+                  "description": ""
+                },
+                "paymentAmt": {
+                  "type": "string",
+                  "description": ""
+                },
+                "rcyPaymentAmt": {
+                  "type": "string",
+                  "description": ""
+                },
+                "repPymtType": {
+                  "type": "string",
+                  "description": ""
+                },
+                "conPymtAmt": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "totAccBalDep": {
+            "type": "string",
+            "description": ""
+          },
+          "totAccBalCust": {
+            "type": "string",
+            "description": ""
+          },
+          "existingNew": {
+            "type": "string",
+            "description": ""
+          },
+          "reportType": {
+            "type": "string",
+            "description": ""
+          },
+          "transCountry": {
+            "type": "string",
+            "description": ""
+          },
+          "recCountry": {
+            "type": "string",
+            "description": ""
+          },
+          "timeStamp": {
+            "type": "string",
+            "description": ""
+          },
+          "comTin": {
+            "type": "string",
+            "description": ""
+          },
+          "msgRefId": {
+            "type": "string",
+            "description": ""
+          },
+          "acctHolderType": {
+            "type": "string",
+            "description": ""
+          },
+          "deAddressKey": {
+            "type": "string",
+            "description": ""
+          },
+          "ccsiKey": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:IlnmbFileMessageProcessingIFExitPoints-WriteOfBank",
+  "type": "object",
+  "eventName": "IlnmbFileMessageProcessingIFExitPoints-WriteOfBank",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "portCode": {
+      "type": "string",
+      "description": ""
+    },
+    "exportType": {
+      "type": "string",
+      "description": ""
+    },
+    "recordIndicator": {
+      "type": "string",
+      "description": ""
+    },
+    "shippingBillNo": {
+      "type": "string",
+      "description": ""
+    },
+    "shippingBillDate": {
+      "type": "string",
+      "description": ""
+    },
+    "formNo": {
+      "type": "string",
+      "description": ""
+    },
+    "LEODate": {
+      "type": "string",
+      "description": ""
+    },
+    "adCode": {
+      "type": "string",
+      "description": ""
+    },
+    "writeoffSequence": {
+      "type": "string",
+      "description": ""
+    },
+    "billOfEntryNumber": {
+      "type": "string",
+      "description": ""
+    },
+    "billOfEntryDate": {
+      "type": "string",
+      "description": ""
+    },
+    "portOfDischarge": {
+      "type": "string",
+      "description": ""
+    },
+    "shipmentIndicator": {
+      "type": "string",
+      "description": ""
+    },
+    "invoiceNoGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:invoiceNoGroup",
+      "eventName": "invoiceNoGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "invoiceNo": {
+            "type": "string",
+            "description": ""
+          },
+          "invoiceSerialNo": {
+            "type": "string",
+            "description": ""
+          },
+          "invoiceDate": {
+            "type": "string",
+            "description": ""
+          },
+          "writeoffAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "writeOffDate": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "writeoffIndicator": {
+      "type": "string",
+      "description": ""
+    },
+    "closeOfBillIndicator": {
+      "type": "string",
+      "description": ""
+    }
+  }
+}

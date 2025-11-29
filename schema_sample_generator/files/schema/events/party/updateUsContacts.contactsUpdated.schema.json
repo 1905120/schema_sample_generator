@@ -1,0 +1,136 @@
+{
+    "$id": "",
+    "$schema": "",
+    "description": "Indicates updation of Contact Details",
+    "type": "object",
+    "domainName": "party",
+    "eventName": "party.updateUsContacts.contactsUpdated",
+    "required": [
+       "specversion",
+       "type",
+       "source",
+       "subject",
+       "id",
+       "data"
+    ],
+    "properties": {
+        "specversion": {
+            "type": "string",
+            "description": "Specifies the version of the CloudEvents specification"
+        },
+        "type": {
+            "type": "string",
+            "description": "Describe the type of event"
+        },
+        "subject": {
+            "type": "string"
+        },
+        "source": {
+            "type": "string",
+            "description": "Specifies the Event Source"
+        },
+        "id": {
+            "type": "string",
+            "description": "The unique event identifier"
+        },
+        "time": {
+            "type": "string",
+            "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+            "description": "The timestamp of when the occurrence happened"
+        },
+        "correlationid": {
+            "type": "string",
+            "description": "UUID Message id of the event which caused this event"
+        },
+        "serviceid": {
+            "type": "string",
+            "description": "Additional information about the client application"
+        },
+        "channelid": {
+            "type": "string",
+            "description": "Optional identifier applicable for channel requests"
+        },
+        "organizationid": {
+            "type": "string"
+        },
+        "tenantid": {
+            "type": "string"
+        },
+        "businesskey": {
+            "type": "string"
+        },
+        "sequenceno": {
+            "type": "integer"
+        },      
+        "authorization": {
+            "type": "string"
+        },
+        "customfilterid": {
+            "type": "string"
+        },
+        "operationinstanceid": {
+            "type": "string"
+        },
+        "sequenceinstanceid": {
+            "type": "string"
+        },
+        "priority": {
+            "type": "integer"
+        },
+        "data": {
+            "type": "object",
+            "id": "urn:jsonschema:partyupdateUsContactscontactsUpdated",
+            "properties": { 
+                "contactDetails": {
+                  "type": "object",
+                  "description": "Contains the contact details of the customer.",
+
+                  "id": "urn:jsonschema:contactDetails",
+                  "properties": { 
+                        "contactDetail": {
+                            "type": "array",
+                            "description": "Contains the contact details of the traveller",
+                            "items": { 
+                               "id": "urn:jsonschema:contactDetail",
+                                "properties": {
+                                    "contactType": {
+                                      "type": "string",
+                                      "description": "Types of contacts available to users to communicate"
+                                    },
+                                    "countryCode": {
+                                      "type": "string",
+                                      "description": "ISO Country code, IBAN number will be generated based on the structure of this country."
+                                    },
+                                    "contactData": {
+                                      "type": "string",
+                                      "description": "Indicates the contact data of customer used for communication such as phone or mobile or e-mail address."
+                                    },
+                                    "isPrimaryContact": {
+                                      "type": "string",
+                                      "description": "Indicates if the contact information provided by customer is the primary contact."
+                                    },
+                                    "devicePrivacy": {
+                                      "type": "string",
+                                      "description": "Indicates if the communication device listed can be shared. Listed indicates that the contact information can be shared. Unlisted indicates that the information cannot be made public."
+                                    }
+                                }
+                            }
+                        },
+                        "customerContactFlag": {
+                          "type": "string",
+                          "description": "Flag to indicate if Customer information was modified based on Customer request"
+                        }
+                  }
+                },
+                "previousState": {
+                  "type": "object",
+                  "description": "Contains the previous value of the attribute before the update",
+
+                  "id": "urn:jsonschema:PreviousState",
+                  "properties": { 
+                  }
+                }
+            }
+        }
+    }
+}

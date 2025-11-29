@@ -1,0 +1,380 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:DesctxSectrasTaxation-CeV202404",
+  "type": "object",
+  "eventName": "DesctxSectrasTaxation-CeV202404",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "SOURCE": {
+      "type": "string",
+      "description": ""
+    },
+    "VERSION_NO": {
+      "type": "string",
+      "description": ""
+    },
+    "VERSION_NO_EXT": {
+      "type": "string",
+      "description": ""
+    },
+    "ENTITY_CODE": {
+      "type": "string",
+      "description": ""
+    },
+    "CORR_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "AMNT_INPUT_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "WORKFLOW_ENTRY": {
+      "type": "string",
+      "description": ""
+    },
+    "SIM_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "DATA_ENRICH_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "DELTA_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "CUSTODY_DOM_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "CUM_EX_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "TAX_STMT_CBF_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "TAX_AGENT": {
+      "type": "string",
+      "description": ""
+    },
+    "OBJ_TYPE": {
+      "type": "string",
+      "description": ""
+    },
+    "EXT_CODE_ACCT": {
+      "type": "string",
+      "description": ""
+    },
+    "SEC_CODE_TYPE": {
+      "type": "string",
+      "description": ""
+    },
+    "SEC_CODE": {
+      "type": "string",
+      "description": ""
+    },
+    "SEC_PROD_TYPE": {
+      "type": "string",
+      "description": ""
+    },
+    "SEC_SHORT_CODE": {
+      "type": "string",
+      "description": ""
+    },
+    "FED_STATE_ISSUE": {
+      "type": "string",
+      "description": ""
+    },
+    "TRN_REF": {
+      "type": "string",
+      "description": ""
+    },
+    "CANC_TRN_REF": {
+      "type": "string",
+      "description": ""
+    },
+    "POST_TRN_REF": {
+      "type": "string",
+      "description": ""
+    },
+    "TRD_DATE": {
+      "type": "string",
+      "description": ""
+    },
+    "VALUE_DATE": {
+      "type": "string",
+      "description": ""
+    },
+    "DEVIATE_INC_DATE": {
+      "type": "string",
+      "description": ""
+    },
+    "CANCEL_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "CANCEL_DATE": {
+      "type": "string",
+      "description": ""
+    },
+    "QTY": {
+      "type": "string",
+      "description": ""
+    },
+    "QUOTE_TYPE": {
+      "type": "string",
+      "description": ""
+    },
+    "GROSS_AMNT_TRD_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "DIVD_PAY_TRD_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "DIVD_ISSUER_TRD_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "DIVF_PAY_TRD_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "DIV_DR_BASE_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "INTR_AMNT_TRD_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "INCOME_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "INCOME_CCY_RATE": {
+      "type": "string",
+      "description": ""
+    },
+    "PAY_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "PAY_CCY_RATE": {
+      "type": "string",
+      "description": ""
+    },
+    "FWT_DEDU_AMNT_TRD_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "FWT_CHARG_AMNT_TRD_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "FWT_VIRT_AMNT_TRD_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "FUND_DISTR_TRD_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "FUND_DISTR_EXPT_TRD_CCY": {
+      "type": "string",
+      "description": ""
+    },
+    "INVEST_FUND_TAX_EXEMPT_RATE": {
+      "type": "string",
+      "description": ""
+    },
+    "INVEST_FUND_LIQUIDATION_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "INVEST_FUND_LAW_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "ADD_TRN_INFO": {
+      "type": "string",
+      "description": ""
+    },
+    "DETAIL_STATUS": {
+      "type": "string",
+      "description": ""
+    },
+    "TAX_DEP_ACCT_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "INTR_PERIOD_FROM": {
+      "type": "string",
+      "description": ""
+    },
+    "INTR_PERIOD_TO": {
+      "type": "string",
+      "description": ""
+    },
+    "LOCATION_REF": {
+      "type": "string",
+      "description": ""
+    },
+    "LOCATION_REF_UNIQUE_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "POS_CALC": {
+      "type": "string",
+      "description": ""
+    },
+    "POS_DATE": {
+      "type": "string",
+      "description": ""
+    },
+    "EX_DATE": {
+      "type": "string",
+      "description": ""
+    },
+    "MEETING_DATE": {
+      "type": "string",
+      "description": ""
+    },
+    "RECORD_DATE": {
+      "type": "string",
+      "description": ""
+    },
+    "PAYMENT_DATE": {
+      "type": "string",
+      "description": ""
+    },
+    "QTY_VIOLATION_ANNUAL": {
+      "type": "string",
+      "description": ""
+    },
+    "QTY_VIOLATION_PERIOD_45": {
+      "type": "string",
+      "description": ""
+    },
+    "EQUITY_RELATED_INCOME_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "AMG_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "ADR_CONFIRMATION_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "REVERSE_CLAIM_COMP_PAY_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "LOAN_COMP_PAY_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "CUSTODY_CHAIN_EXT_CODE": {
+      "type": "string",
+      "description": ""
+    },
+    "FUND_INBOUND_TAX_INCOME_IND": {
+      "type": "string",
+      "description": ""
+    },
+    "PARENT_TRN_REF": {
+      "type": "string",
+      "description": ""
+    },
+    "INVESTOR_TAX_EXEMPT_PERCENT": {
+      "type": "string",
+      "description": ""
+    },
+    "TAX_SOURCE_AMNT": {
+      "type": "string",
+      "description": ""
+    },
+    "DATA_PROV_CODE": {
+      "type": "string",
+      "description": ""
+    },
+    "BID": {
+      "type": "string",
+      "description": ""
+    },
+    "AIGD": {
+      "type": "string",
+      "description": ""
+    },
+    "SKZ": {
+      "type": "string",
+      "description": ""
+    },
+    "MAINT_USER_ID": {
+      "type": "string",
+      "description": ""
+    }
+  }
+}

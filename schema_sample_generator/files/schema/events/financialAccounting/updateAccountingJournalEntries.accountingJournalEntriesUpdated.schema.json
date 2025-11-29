@@ -1,0 +1,621 @@
+{
+    "$id": "",
+    "$schema": "",
+    "description": "Event indicating the accounting movements that is generated as part of financial transaction.",
+    "type": "object",
+    "domainName": "holdings",
+    "eventName": "financialAccounting.updateAccountingJournalEntries.accountingJournalEntriesUpdated",
+    "version": "2.0.0",
+    "required": [
+       "specversion",
+       "type",
+       "source",
+       "subject",
+       "id",
+       "data"
+    ],
+    "properties": {
+        "specversion": {
+            "type": "string",
+            "description": "Specifies the version of the CloudEvents specification"
+        },
+        "type": {
+            "type": "string",
+            "description": "Describe the type of event"
+        },
+        "subject": {
+            "type": "string"
+        },
+        "source": {
+            "type": "string",
+            "description": "Specifies the Event Source"
+        },
+        "id": {
+            "type": "string",
+            "description": "The unique event identifier"
+        },
+        "time": {
+            "type": "string",
+            "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+            "description": "The timestamp of when the occurrence happened"
+        },
+        "correlationid": {
+            "type": "string",
+            "description": "UUID Message id of the event which caused this event"
+        },
+        "serviceid": {
+            "type": "string",
+            "description": "Additional information about the client application"
+        },
+        "channelid": {
+            "type": "string",
+            "description": "Optional identifier applicable for channel requests"
+        },
+        "organizationid": {
+            "type": "string"
+        },
+        "tenantid": {
+            "type": "string"
+        },
+        "businesskey": {
+            "type": "string"
+        },
+        "sequenceno": {
+            "type": "integer"
+        },      
+        "authorization": {
+            "type": "string"
+        },
+        "customfilterid": {
+            "type": "string"
+        },
+        "operationinstanceid": {
+            "type": "string"
+        },
+        "sequenceinstanceid": {
+            "type": "string"
+        },
+        "priority": {
+            "type": "integer"
+        },
+        "data": {
+            "type": "object",
+            "id": "urn:jsonschema:financialAccountingUpdateAccountingJournalEntriesAccountingJournalEntriesUpdated",
+            "properties": { 
+                "accountingCompany": {
+                  "type": "string",
+                  "description": "Indicates the accounting company of the account record"
+                },
+                "sourceSystem": {
+                  "type": "string",
+                  "description": "Specifies an alternative short name to refer the current backend system"
+                },
+                "balanceUpdateStage": {
+                  "type": "string",
+                  "description": "Indicates the process which updates the balances in the account or contract. Example of stages: Forward exposure date reached."
+                },
+                "journalEntries": {
+                    "type": "array",
+                    "description": "Indicates the record of business transactions in the accounting books of a business.",
+                    "items": { 
+                       "id": "urn:jsonschema:journalEntries",
+                        "properties": {
+                            "transactionReference": {
+                              "type": "string",
+                              "description": "Contains the identifier for the transaction in the core system"
+                            },
+                            "systemId": {
+                              "type": "string",
+                              "description": "System ID of the originating transaction"
+                            },
+                            "contractId": {
+                              "type": "string",
+                              "description": "Indicates the unique identifier of the transaction or contract which initiated the activity"
+                            },
+                            "contractSystemId": {
+                              "type": "string",
+                              "description": "The system identifier of the contract to which transaction is initiated"
+                            },
+                            "arrangementId": {
+                              "type": "string",
+                              "description": "Indicates an unique identifier of an account"
+                            },
+                            "allocationRuleId": {
+                              "type": "string",
+                              "description": "Indicates the accounting rules to be applied when accounting entries is raised"
+                            },
+                            "eventTypeId": {
+                              "type": "string",
+                              "description": "Indicates the accounting event identifier"
+                            },
+                            "journalEntryType": {
+                              "type": "string",
+                              "description": "Indicates the type of journal entry in the accounting books of a business. Valid types can be - STMT (Statement - indicates non-contingent journal entry impacting the account balances), CATEG (Categ - Indicates the journal entry impacting the Profit & Loss category of a financial institution which can be contingent and non-contingent), SPEC (Special - Indicates the journal entry impacting the Assets & Liabilities of a financial institution. Example: interest accruals, charge amortization etc.)"
+                            },
+                            "transactionCode": {
+                              "type": "string",
+                              "description": "Identifies the system internal transaction code applicable to the transaction"
+                            },
+                            "currency": {
+                              "type": "string",
+                              "description": "Identifies the currency. E.g. USD, GBP etc"
+                            },
+                            "creditDebitIndicator": {
+                              "type": "string",
+                              "description": "Identifies the type of transaction i.e. DEBIT or CREDIT"
+                            },
+                            "transactionAmount": {
+                              "type": "string",
+                              "description": "Contains the transaction amount. This is based on the currency, either local or foreign currency"
+                            },
+                            "transactionAmountLocalCurrency": {
+                              "type": "string",
+                              "description": "Indicates the transaction amount in local currency"
+                            },
+                            "exchangeRate": {
+                              "type": "string",
+                              "description": "Contains the exchange rate returned from the system. i.e. For entries over foreign currency accounts, this contains the rate which used to convert the currency amount to the local equivalent at the time of the originating transaction."
+                            },
+                            "valueDate": {
+                              "type": "string",
+                              "description": "Indicates the value date on which the underlying accounting entry is to be given value (for interest purposes)"
+                            },
+                            "exposureDate": {
+                              "type": "string",
+                              "description": "Contains the date on which the amount is available to the customer for withdrawal/usage"
+                            },
+                            "reversalIndicator": {
+                              "type": "string",
+                              "description": "Indicates whether the underlying transaction is reversed so that the details of the same could be removed from Enterprise product pricing system"
+                            },
+                            "balanceType": {
+                              "type": "string",
+                              "description": "Type of balance (e.g. current balance, credit interest accrued, deferred commission, etc.) as defined in the institution's accounting schemas."
+                            },
+                            "directAccounting": {
+                              "type": "string",
+                              "description": "Indicates that the accounting entries are raised by external application and the initiating application in backend system will store only the transaction reference."
+                            },
+                            "narratives": {
+                                "type": "array",
+                                "description": "The additional text printed on descriptive statements in addition to the standard narrative and/or reference",
+                                "items": { 
+                                   "id": "urn:jsonschema:narratives",
+                                    "properties": {
+                                        "narrative": {
+                                          "type": "string",
+                                          "description": "The additional text printed on descriptive statements in addition to the standard narrative and/or reference"
+                                        }
+                                    }
+                                }
+                            },
+                            "narrativeNames": {
+                                "type": "array",
+                                "description": "Indicates the narrative name tagged to accounting entry",
+                                "items": { 
+                                   "id": "urn:jsonschema:narrativeNames",
+                                    "properties": {
+                                        "narrativeName": {
+                                          "type": "string",
+                                          "description": "Indicates the narrative name tagged to accounting entry"
+                                        },
+                                        "narrativeValue": {
+                                          "type": "string",
+                                          "description": "Indicates the narrative name tagged to accounting entry"
+                                        }
+                                    }
+                                }
+                            },
+                            "bookingDate": {
+                              "type": "string",
+                              "description": "Indicates the date on which this business activity is booked in the underlying system. The effective date and booking date could be different if systems allow forward/back dated business transactions. Dates are expected in YYYYMMDD format. If booking date is not passed, effective date would be assumed as booking date."
+                            },
+                            "taxDatas": {
+                                "type": "array",
+                                "description": "Contains the details of accounting entry raised for tax",
+                                "items": { 
+                                   "id": "urn:jsonschema:taxDatas",
+                                    "properties": {
+                                        "taxData": {
+                                          "type": "string",
+                                          "description": "Contains the details of accounting entry raised for tax"
+                                        }
+                                    }
+                                }
+                            },
+                            "companyId": {
+                              "type": "string",
+                              "description": "Identifier of the lead company of the underlying Entity/Company/Branch for the respective contract for customer data protection purposes. Example US0010001."
+                            },
+                            "departmentId": {
+                              "type": "string",
+                              "description": "Department identifier."
+                            },
+                            "parentTransactionId": {
+                              "type": "string",
+                              "description": "Indicates the identifier of the parent transaction"
+                            },
+                            "parentSystemId": {
+                              "type": "string",
+                              "description": "Indicates the system identifier of the parent transaction"
+                            },
+                            "processingDate": {
+                              "type": "string",
+                              "description": "The date when payment instruction is processed in system."
+                            },
+                            "currencyMarket": {
+                              "type": "string",
+                              "description": "Identifies the currency market to be used to get the correct exchange and revaluation rates to be applied to each currency"
+                            },
+                            "positionType": {
+                              "type": "string",
+                              "description": "Identifies the position type. Possible values are CAS(cash position), GAP(Interest mismatch position), FXP(Foreign exchange position)"
+                            },
+                            "categoryId": {
+                              "type": "string",
+                              "description": "Unique identifier associated with the product name of the account or contract. For example: For customer/counterparty accounts, the identifier would be in the range 1000 to 9999. For ledger accounts, in the range 10000 to 19999."
+                            },
+                            "accountOfficer": {
+                              "type": "string",
+                              "description": "Identifier of Department Account Officer"
+                            },
+                            "customerId": {
+                              "type": "string",
+                              "description": "Identifier of the customer"
+                            },
+                            "entryReference": {
+                              "type": "string",
+                              "description": "It is the transaction reference. This is the identifier of the transaction on Temenos Core Banking system."
+                            },
+                            "originationReference": {
+                              "type": "string",
+                              "description": "Identifier of the account in source system, eg, a origination system."
+                            },
+                            "bookedBalance": {
+                              "type": "string",
+                              "description": "Balances of the account as per the Booking dated."
+                            },
+                            "entryDateTime": {
+                              "type": "string",
+                              "description": "Contains the payment creation time"
+                            },
+                            "onlineClearedBalance": {
+                              "type": "string",
+                              "description": "Indicates the available balance allowed to use"
+                            },
+                            "onlineActualBalance": {
+                              "type": "string",
+                              "description": "Real-time balance including all authorised transactions posted against the account, excluding any entries with a future processing date."
+                            },
+                            "workingBalance": {
+                              "type": "string",
+                              "description": "Real-time balance including all authorised transactions posted against the account and, unless it is a nostro or internal account, unauthorised debit entries."
+                            },
+                            "authoriser": {
+                              "type": "string",
+                              "description": "This indicates the user who authorized the transaction."
+                            },
+                            "maturityDate": {
+                              "type": "string",
+                              "description": "Indicates maturity date of the contract"
+                            },
+                            "uniqueFlag": {
+                              "type": "string",
+                              "description": "Flag to indicate unique row"
+                            },
+                            "consolidationKey": {
+                              "type": "string",
+                              "description": "Indicates the key into which the details of the contract will be consolidated. This will be used for general ledger reporting."
+                            },
+                            "consolidationAssetType": {
+                              "type": "string",
+                              "description": "Indicates the consolidation asset type which corresponds to the other side of the accounting entry. The system will automatically generate the 'other' side of accounting entries based on this consolidation asset type."
+                            },
+                            "merchantCategoryCode": {
+                              "type": "string",
+                              "description": "Contains the code which identifies the type of business in which merchant operates."
+                            },
+                            "acquirerId": {
+                              "type": "string",
+                              "description": "Contains the reference identifier of the acquirer"
+                            },
+                            "merchantId": {
+                              "type": "string",
+                              "description": "Contains the reference identifier of the merchant/website"
+                            },
+                            "splitExposureDetails": {
+                                "type": "array",
+                                "description": "Contains the details of split exposure date and split exposure amount. The split exposure date indicates the dates on which credit transaction will be included in cleared balance of account for withdrawal / usage.",
+                                "items": { 
+                                   "id": "urn:jsonschema:splitExposureDetails",
+                                    "properties": {
+                                        "exposureDate": {
+                                          "type": "string",
+                                          "description": "Contains the date on which the amount is available to the customer for withdrawal/usage"
+                                        },
+                                        "splitAmount": {
+                                          "type": "string",
+                                          "description": "The amount into which the existing order is to be split"
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "contractInformation": {
+                    "type": "array",
+                    "description": "Contains the details of the contract such as contract identifier, customer identifier, arrangement identifier, contract currency, alternate references, and consolidation key.",
+                    "items": { 
+                       "id": "urn:jsonschema:ContractInformation",
+                        "properties": {
+                            "companyId": {
+                              "type": "string",
+                              "description": "Identifier of the lead company of the underlying Entity/Company/Branch for the respective contract for customer data protection purposes. Example US0010001."
+                            },
+                            "contractId": {
+                              "type": "string",
+                              "description": "Indicates the unique identifier of the transaction or contract which initiated the activity"
+                            },
+                            "contractSystemId": {
+                              "type": "string",
+                              "description": "The system identifier of the contract to which transaction is initiated"
+                            },
+                            "arrangementId": {
+                              "type": "string",
+                              "description": "Indicates an unique identifier of an account"
+                            },
+                            "currency": {
+                              "type": "string",
+                              "description": "Identifies the currency. E.g. USD, GBP etc"
+                            },
+                            "customerId": {
+                              "type": "string",
+                              "description": "Identifier of the customer"
+                            },
+                            "consolidationKey": {
+                              "type": "string",
+                              "description": "Indicates the key into which the details of the contract will be consolidated. This will be used for general ledger reporting."
+                            },
+                            "alternateReferences": {
+                                "type": "array",
+                                "description": "If the new Account to be created is a shadow of another Account already exisitng in another system, then the Account reference of that system can be specified here. The value given in this field will be mapped to ALTERNATE.ID field in arrangement activity and ensure that this Account doesn't already exist in T24 with another reference (because ALTERNATE.ID would be configured to be unique across T24).",
+                                "items": { 
+                                   "id": "urn:jsonschema:AlternateReferences",
+                                    "properties": {
+                                        "alternateReferenceType": {
+                                          "type": "string",
+                                          "description": "Contains the alternate account system identifier used for defining the alternate account id."
+                                        },
+                                        "alternateId": {
+                                          "type": "string",
+                                          "description": "An Alternate Identification for the Deal. This can be used to retrieve the Deal for amendment."
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "contractBalances": {
+                    "type": "array",
+                    "description": "Contains the details of the contract with its balance such as working balance, online actual balance, online cleared balance, payable balance, receivable balance, consolidation key, available balances, balance type balances, high volume session key and unmerged balances information of an high volume account.",
+                    "items": { 
+                       "id": "urn:jsonschema:ContractBalances",
+                        "properties": {
+                            "contractId": {
+                              "type": "string",
+                              "description": "Indicates the unique identifier of the transaction or contract which initiated the activity"
+                            },
+                            "onlineClearedBalance": {
+                              "type": "string",
+                              "description": "Indicates the available balance allowed to use"
+                            },
+                            "onlineActualBalance": {
+                              "type": "string",
+                              "description": "Real-time balance including all authorised transactions posted against the account, excluding any entries with a future processing date."
+                            },
+                            "workingBalance": {
+                              "type": "string",
+                              "description": "Real-time balance including all authorised transactions posted against the account and, unless it is a nostro or internal account, unauthorised debit entries."
+                            },
+                            "payableBalance": {
+                              "type": "string",
+                              "description": "Payable balance is available balance of an account excluding Locked amount and including floatBalance."
+                            },
+                            "receivableBalance": {
+                              "type": "string",
+                              "description": "Contains the total of the future dated credit movements that are to be reflected as non-contingent receivable balances in the General Ledger."
+                            },
+                            "balanceTypeBalances": {
+                                "type": "array",
+                                "description": "Contains the details of balance types and its respective balances which is used for reporting and information purpose.",
+                                "items": { 
+                                   "id": "urn:jsonschema:BalanceTypeBalances",
+                                    "properties": {
+                                        "balanceType": {
+                                          "type": "string",
+                                          "description": "Type of balance (e.g. current balance, credit interest accrued, deferred commission, etc.) as defined in the institution's accounting schemas."
+                                        },
+                                        "balanceAmount": {
+                                          "type": "string",
+                                          "description": "Amount of the balance"
+                                        },
+                                        "unmergedBalanceAmount": {
+                                          "type": "string",
+                                          "description": "A signed floating number which indicates the balance movement amount which is not yet merged in high volume transaction account. This is the balance movement that has happened as part of this single business event and not the net result. The currency of this figure is always assumed to be the contract currency."
+                                        }
+                                    }
+                                }
+                            },
+                            "availableBalances": {
+                                "type": "array",
+                                "description": "Available balance of the account which is the projected balance which includes the net movements of both debits and credits against the account.",
+                                "items": { 
+                                   "id": "urn:jsonschema:AvailableBalances",
+                                    "properties": {
+                                        "availableBalance": {
+                                          "type": "string",
+                                          "description": "Available balance of the account which is the projected balance which includes the net movements of both debits and credits against the account."
+                                        },
+                                        "availableDate": {
+                                          "type": "string",
+                                          "description": "Indicates the date in which the forward dated, value dated, and forward exposure dated balances are held."
+                                        },
+                                        "unmergedAvailableBalance": {
+                                          "type": "string",
+                                          "description": "Indicates the debit movements which is not merged yet in the high volume transaction account. High volume transaction account provides standard account functionality in a seamless manner, avoiding any concurrency issues and allows the system to be scalable."
+                                        }
+                                    }
+                                }
+                            },
+                            "unmergedOnlineClearedBalance": {
+                              "type": "string",
+                              "description": "Indicates the online cleared balance which is not merged yet in the high volume transaction account. High volume transaction account provides standard account functionality in a seamless manner, avoiding any concurrency issues and allows the system to be scalable."
+                            },
+                            "unmergedWorkingBalance": {
+                              "type": "string",
+                              "description": "Indicates the working balance which is not merged yet in the high volume transaction account. High volume transaction account provides standard account functionality in a seamless manner, avoiding any concurrency issues and allows the system to be scalable."
+                            },
+                            "unmergedOnlineActualBalance": {
+                              "type": "string",
+                              "description": "Indicates the online actual balance which is not yet merged in the high volume transaction account. High volume transaction account provides standard account functionality in a seamless manner, avoiding any concurrency issues and allows the system to be scalable."
+                            },
+                            "highVolumeSessionKey": {
+                              "type": "string",
+                              "description": "Indicates the key generated as part of transaction to a high volume transaction account. The session key will be of format accountId!sessionId!systemDate!systemTime. Example: 11029!66396!20230418!0510."
+                            },
+                            "exposureDate": {
+                              "type": "string",
+                              "description": "Contains the date on which the amount is available to the customer for withdrawal/usage"
+                            },
+                            "processingDate": {
+                              "type": "string",
+                              "description": "The date when payment instruction is processed in system."
+                            },
+                            "balanceDateTime": {
+                              "type": "string",
+                              "description": "Indicates the time in which balances are updated in the account or contract."
+                            }
+                        }
+                    }
+                },
+                "accountActivityBalances": {
+                    "type": "array",
+                    "description": "Indicates the date when the activity balance is updated based on the activity balance type. If the activity balance type is BOOK then the activity date will be the processing date, if activity balance type is VALUE then the activity date will contain the accountId-currentMonth:valueDay. Example: 101000101-20091215",
+                    "items": { 
+                       "id": "urn:jsonschema:AccountActivityBalances",
+                        "properties": {
+                            "contractId": {
+                              "type": "string",
+                              "description": "Indicates the unique identifier of the transaction or contract which initiated the activity"
+                            },
+                            "activityBalanceDateType": {
+                              "type": "string",
+                              "description": "Indicates the balance type based on which the activity balance is updated. Valid values are BOOK - Book dated, VALUE - Value dated."
+                            },
+                            "activityBalanceDate": {
+                              "type": "string",
+                              "description": "Indicates the date when the activity balance is updated based on the activity balance type. If the activity balance type is BOOK then the activity date will be the processing date, if activity balance type is VALUE then the activity date will contain the accountId-currentMonth:valueDay. Example: 101000101-20091215"
+                            },
+                            "activityBalance": {
+                              "type": "string",
+                              "description": "Indicates the activity based balance of the contract. The balance will be based on activity balance type and activity balance date."
+                            },
+                            "creditMovement": {
+                              "type": "string",
+                              "description": "Indicates an account’s credit movement’s for a specific booking date which will not include any of the credit movements that are masked"
+                            },
+                            "debitMovement": {
+                              "type": "string",
+                              "description": "Indicates an account’s debit movement’s for a specific booking date which will not include any of the debit movements that are masked."
+                            },
+                            "highVolumeSessionKey": {
+                              "type": "string",
+                              "description": "Indicates the key generated as part of transaction to a high volume transaction account. The session key will be of format accountId!sessionId!systemDate!systemTime. Example: 11029!66396!20230418!0510."
+                            },
+                            "unmergedCreditMovement": {
+                              "type": "string",
+                              "description": "Indicates the credit movements which is not merged yet in the high volume transaction account. High volume transaction account provides standard account functionality in a seamless manner, avoiding any concurrency issues and allows the system to be scalable."
+                            },
+                            "unmergedDebitMovement": {
+                              "type": "string",
+                              "description": "Indicates the debit movements which is not merged yet in the high volume transaction account. High volume transaction account provides standard account functionality in a seamless manner, avoiding any concurrency issues and allows the system to be scalable."
+                            },
+                            "unmergedActivityBalance": {
+                              "type": "string",
+                              "description": "Indicates the activity based balance of the contract which is not yet merged in high volume transaction account. The balance will be based on activity balance type and activity balance date."
+                            },
+                            "balanceType": {
+                              "type": "string",
+                              "description": "Type of balance (e.g. current balance, credit interest accrued, deferred commission, etc.) as defined in the institution's accounting schemas."
+                            },
+                            "companyId": {
+                              "type": "string",
+                              "description": "Identifier of the lead company of the underlying Entity/Company/Branch for the respective contract for customer data protection purposes. Example US0010001."
+                            }
+                        }
+                    }
+                },
+                "debitLockedAmounts": {
+                    "type": "array",
+                    "description": "Indicates the reserved amount for a given arrangement account and balance reservation event. It's a debit type of transaction",
+                    "items": { 
+                       "id": "urn:jsonschema:DebitLockedAmounts",
+                        "properties": {
+                            "fromDate": {
+                              "type": "string",
+                              "description": "Indicates the business date from when the balance reservation event is active."
+                            },
+                            "debitLockedAmount": {
+                              "type": "string",
+                              "description": "Indicates the reserved amount for a given arrangement account and balance reservation event. It's a debit type of transaction"
+                            },
+                            "unmergedDebitFromDate": {
+                              "type": "string",
+                              "description": "Indicates the date on which the debit reservation is made to the high volume transaction account. High volume transaction account provides standard account functionality in a seamless manner, avoiding any concurrency issues and allows the system to be scalable."
+                            },
+                            "unmergedDebitLockedAmount": {
+                              "type": "string",
+                              "description": "Indicates the reserved amount which is not merged yet in high volume transaction account. It’s a debit type of transaction."
+                            },
+                            "lockedFlag": {
+                              "type": "string",
+                              "description": "Indicates whether the funds are locked till date based on cooling period. Allowed values Yes/No"
+                            }
+                        }
+                    }
+                },
+                "creditLockedAmounts": {
+                    "type": "array",
+                    "description": "Indicates the reserved amount for a given arrangement account and balance reservation event. It's a credit type of transaction",
+                    "items": { 
+                       "id": "urn:jsonschema:CreditLockedAmounts",
+                        "properties": {
+                            "fromDate": {
+                              "type": "string",
+                              "description": "Indicates the business date from when the balance reservation event is active."
+                            },
+                            "creditLockedAmount": {
+                              "type": "string",
+                              "description": "Indicates the reserved amount for a given arrangement account and balance reservation event. It's a credit type of transaction"
+                            },
+                            "unmergedCreditFromDate": {
+                              "type": "string",
+                              "description": "Indicates the date on which the credit reservation is made to the high volume transaction account. High volume transaction account provides standard account functionality in a seamless manner, avoiding any concurrency issues and allows the system to be scalable."
+                            },
+                            "unmergedCreditLockedAmount": {
+                              "type": "string",
+                              "description": "Indicates the reserved amount which is not merged yet in high volume transaction account. It’s a credit type of transaction."
+                            },
+                            "lockedFlag": {
+                              "type": "string",
+                              "description": "Indicates whether the funds are locked till date based on cooling period. Allowed values Yes/No"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

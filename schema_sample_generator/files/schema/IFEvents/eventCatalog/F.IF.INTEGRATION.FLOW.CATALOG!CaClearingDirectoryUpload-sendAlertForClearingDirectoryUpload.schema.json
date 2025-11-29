@@ -1,0 +1,160 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:CaClearingDirectoryUpload-sendAlertForClearingDirectoryUpload",
+  "type": "object",
+  "eventName": "CaClearingDirectoryUpload-sendAlertForClearingDirectoryUpload",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "UploadFileName": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:UploadFileName",
+      "eventName": "UploadFileName",
+      "domainName": "IFEvent",
+      "description": "Clearing Directory Upload File Name",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "LineNumbers": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:LineNumbers",
+      "eventName": "LineNumbers",
+      "domainName": "IFEvent",
+      "description": "Failed Clearing directory Line Numbers ",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "LineRecords": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:LineRecords",
+      "eventName": "LineRecords",
+      "domainName": "IFEvent",
+      "description": "Failed Clearing directory records ",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "FailureReasons": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:FailureReasons",
+      "eventName": "FailureReasons",
+      "domainName": "IFEvent",
+      "description": "Reason for Failure during upload",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "icommondata": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:icommondata",
+      "eventName": "icommondata",
+      "domainName": "IFEvent",
+      "description": "Common Payment Details",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "reserved1": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:reserved1",
+      "eventName": "reserved1",
+      "domainName": "IFEvent",
+      "description": "Reserved Field",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "reserved2": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:reserved2",
+      "eventName": "reserved2",
+      "domainName": "IFEvent",
+      "description": "Reserved Field",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "reserved3": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:reserved3",
+      "eventName": "reserved3",
+      "domainName": "IFEvent",
+      "description": "Reserved Field",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    }
+  }
+}

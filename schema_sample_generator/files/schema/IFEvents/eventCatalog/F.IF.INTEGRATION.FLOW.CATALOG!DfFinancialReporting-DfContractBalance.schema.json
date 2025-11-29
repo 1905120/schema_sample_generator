@@ -1,0 +1,379 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:DfFinancialReporting-DfContractBalance",
+  "type": "object",
+  "eventName": "DfFinancialReporting-DfContractBalance",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        }
+      }
+    },
+    "icontractbalance": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:icontractbalance",
+      "eventName": "icontractbalance",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "Contbal_Key": {
+            "type": "string",
+            "description": ""
+          },
+          "Processing_Time": {
+            "type": "string",
+            "description": ""
+          },
+          "Currency": {
+            "type": "string",
+            "description": ""
+          },
+          "Balance_Date": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Balance_Date",
+            "eventName": "Balance_Date",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Balance_Type": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Balance_Type",
+            "eventName": "Balance_Type",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Position_Type": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Position_Type",
+            "eventName": "Position_Type",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Balance": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Balance",
+            "eventName": "Balance",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Balance_Lcl": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Balance_Lcl",
+            "eventName": "Balance_Lcl",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Credit_Mvmt": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Credit_Mvmt",
+            "eventName": "Credit_Mvmt",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Cr_Mvmt_Lcl": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Cr_Mvmt_Lcl",
+            "eventName": "Cr_Mvmt_Lcl",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Debit_Mvmt": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Debit_Mvmt",
+            "eventName": "Debit_Mvmt",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Db_Mvmt_Lcl": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Db_Mvmt_Lcl",
+            "eventName": "Db_Mvmt_Lcl",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Mat_Date": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Mat_Date",
+            "eventName": "Mat_Date",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Value_Date": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Value_Date",
+            "eventName": "Value_Date",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Reporting_Type": {
+            "type": "string",
+            "description": ""
+          },
+          "Trans_Reference": {
+            "type": "string",
+            "description": ""
+          },
+          "Co_Code": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "oerrordetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:oerrordetails",
+      "eventName": "oerrordetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "Contbal_Key": {
+            "type": "string",
+            "description": ""
+          },
+          "Processing_Time": {
+            "type": "string",
+            "description": ""
+          },
+          "Currency": {
+            "type": "string",
+            "description": ""
+          },
+          "Balance_Date": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Balance_Date",
+            "eventName": "Balance_Date",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Balance_Type": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Balance_Type",
+            "eventName": "Balance_Type",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Position_Type": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Position_Type",
+            "eventName": "Position_Type",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Balance": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Balance",
+            "eventName": "Balance",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Balance_Lcl": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Balance_Lcl",
+            "eventName": "Balance_Lcl",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Credit_Mvmt": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Credit_Mvmt",
+            "eventName": "Credit_Mvmt",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Cr_Mvmt_Lcl": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Cr_Mvmt_Lcl",
+            "eventName": "Cr_Mvmt_Lcl",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Debit_Mvmt": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Debit_Mvmt",
+            "eventName": "Debit_Mvmt",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Db_Mvmt_Lcl": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Db_Mvmt_Lcl",
+            "eventName": "Db_Mvmt_Lcl",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Mat_Date": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Mat_Date",
+            "eventName": "Mat_Date",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Value_Date": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Value_Date",
+            "eventName": "Value_Date",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Reporting_Type": {
+            "type": "string",
+            "description": ""
+          },
+          "Trans_Reference": {
+            "type": "string",
+            "description": ""
+          },
+          "Co_Code": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:DebinRegn-DebinRegn",
+  "type": "object",
+  "eventName": "DebinRegn-DebinRegn",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "idebinregistrationid": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:idebinregistrationid",
+      "eventName": "idebinregistrationid",
+      "domainName": "IFEvent",
+      "description": "Debin Registration ID",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "idebinregistrationrec": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:idebinregistrationrec",
+      "eventName": "idebinregistrationrec",
+      "domainName": "IFEvent",
+      "description": "Debin Registration Record Details",
+      "properties": [
+        {
+          "CustomerId": {
+            "type": "string",
+            "description": ""
+          },
+          "Role": {
+            "type": "string",
+            "description": ""
+          },
+          "LegalDocno": {
+            "type": "string",
+            "description": ""
+          },
+          "CbuAccountNo": {
+            "type": "string",
+            "description": ""
+          },
+          "CustBankCode": {
+            "type": "string",
+            "description": ""
+          },
+          "CustBranchCode": {
+            "type": "string",
+            "description": ""
+          },
+          "AccountName": {
+            "type": "string",
+            "description": ""
+          },
+          "AccountSurName": {
+            "type": "string",
+            "description": ""
+          },
+          "CustomerEmail": {
+            "type": "string",
+            "description": ""
+          },
+          "SellerLimitCcy": {
+            "type": "string",
+            "description": ""
+          },
+          "SellerLimitAmt": {
+            "type": "string",
+            "description": ""
+          },
+          "SellerNoOfTxns": {
+            "type": "string",
+            "description": ""
+          },
+          "AutoAcceptSellerRef": {
+            "type": "string",
+            "description": ""
+          },
+          "AutoAcceptCcy": {
+            "type": "string",
+            "description": ""
+          },
+          "AutoAcceptAmt": {
+            "type": "string",
+            "description": ""
+          },
+          "Reserved15": {
+            "type": "string",
+            "description": ""
+          },
+          "Reserved14": {
+            "type": "string",
+            "description": ""
+          },
+          "Reserved13": {
+            "type": "string",
+            "description": ""
+          },
+          "Reserved12": {
+            "type": "string",
+            "description": ""
+          },
+          "Reserved11": {
+            "type": "string",
+            "description": ""
+          },
+          "Action": {
+            "type": "string",
+            "description": ""
+          },
+          "Status": {
+            "type": "string",
+            "description": ""
+          },
+          "StatusDate": {
+            "type": "string",
+            "description": ""
+          },
+          "ResponseCode": {
+            "type": "string",
+            "description": ""
+          },
+          "ResponseDesc": {
+            "type": "string",
+            "description": ""
+          },
+          "Reserved10": {
+            "type": "string",
+            "description": ""
+          },
+          "Reserved9": {
+            "type": "string",
+            "description": ""
+          },
+          "Reserved8": {
+            "type": "string",
+            "description": ""
+          },
+          "Reserved7": {
+            "type": "string",
+            "description": ""
+          },
+          "Reserved6": {
+            "type": "string",
+            "description": ""
+          },
+          "Reserved5": {
+            "type": "string",
+            "description": ""
+          },
+          "Reserved4": {
+            "type": "string",
+            "description": ""
+          },
+          "Reserved3": {
+            "type": "string",
+            "description": ""
+          },
+          "Reserved2": {
+            "type": "string",
+            "description": ""
+          },
+          "Reserved1": {
+            "type": "string",
+            "description": ""
+          },
+          "LocalRef": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

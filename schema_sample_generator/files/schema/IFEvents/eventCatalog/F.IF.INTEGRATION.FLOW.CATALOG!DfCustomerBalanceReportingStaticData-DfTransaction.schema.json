@@ -1,0 +1,328 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:DfCustomerBalanceReportingStaticData-DfTransaction",
+  "type": "object",
+  "eventName": "DfCustomerBalanceReportingStaticData-DfTransaction",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "id": {
+      "type": "string",
+      "description": ""
+    },
+    "auditDateTime": {
+      "type": "string",
+      "description": ""
+    },
+    "auditorCode": {
+      "type": "string",
+      "description": ""
+    },
+    "authoriser": {
+      "type": "string",
+      "description": ""
+    },
+    "chargeKeyList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:chargeKeyList",
+      "eventName": "chargeKeyList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "chargeKey": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:chargeKey",
+          "eventName": "chargeKey",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "chargeKey": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "chequeInd": {
+      "type": "string",
+      "description": ""
+    },
+    "chqType": {
+      "type": "string",
+      "description": ""
+    },
+    "Company_Id": {
+      "type": "string",
+      "description": ""
+    },
+    "combineProdCat": {
+      "type": "string",
+      "description": ""
+    },
+    "combineSystemId": {
+      "type": "string",
+      "description": ""
+    },
+    "combineTxnList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:combineTxnList",
+      "eventName": "combineTxnList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "combineTxn": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:combineTxn",
+          "eventName": "combineTxn",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "combineTxn": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "currNo": {
+      "type": "string",
+      "description": ""
+    },
+    "dataCapture": {
+      "type": "string",
+      "description": ""
+    },
+    "dateTimeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:dateTimeList",
+      "eventName": "dateTimeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "dateTime": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:dateTime",
+          "eventName": "dateTime",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "dateTime": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "debitCreditInd": {
+      "type": "string",
+      "description": ""
+    },
+    "defaultValueDate": {
+      "type": "string",
+      "description": ""
+    },
+    "deptCode": {
+      "type": "string",
+      "description": ""
+    },
+    "dispoExempt": {
+      "type": "string",
+      "description": ""
+    },
+    "expKey": {
+      "type": "string",
+      "description": ""
+    },
+    "exposureDate": {
+      "type": "string",
+      "description": ""
+    },
+    "forceDefExpDate": {
+      "type": "string",
+      "description": ""
+    },
+    "immediateCharge": {
+      "type": "string",
+      "description": ""
+    },
+    "initiation": {
+      "type": "string",
+      "description": ""
+    },
+    "inputterList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:inputterList",
+      "eventName": "inputterList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "inputter": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:inputter",
+          "eventName": "inputter",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "inputter": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "mandatoryRefNo": {
+      "type": "string",
+      "description": ""
+    },
+    "narrType": {
+      "type": "string",
+      "description": ""
+    },
+    "narrativeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:narrativeList",
+      "eventName": "narrativeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "narrative": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:narrative",
+          "eventName": "narrative",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "narrative": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "recordStatus": {
+      "type": "string",
+      "description": ""
+    },
+    "shortDesc": {
+      "type": "string",
+      "description": ""
+    },
+    "stmtNarr": {
+      "type": "string",
+      "description": ""
+    },
+    "stmtNarrRef": {
+      "type": "string",
+      "description": ""
+    },
+    "swiftNarrative": {
+      "type": "string",
+      "description": ""
+    },
+    "transactionCode": {
+      "type": "string",
+      "description": ""
+    },
+    "turnoverCharge": {
+      "type": "string",
+      "description": ""
+    },
+    "unitCost": {
+      "type": "string",
+      "description": ""
+    },
+    "updateIntPools": {
+      "type": "string",
+      "description": ""
+    }
+  }
+}

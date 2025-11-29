@@ -1,0 +1,1858 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:FinancialReporting-ReStatRepLine",
+  "type": "object",
+  "eventName": "FinancialReporting-ReStatRepLine",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "id": {
+      "type": "string",
+      "description": ""
+    },
+    "assetApplicIdGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:assetApplicIdGroup",
+      "eventName": "assetApplicIdGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "assetApplicId": {
+            "type": "string",
+            "description": ""
+          },
+          "assetCcyMkt": {
+            "type": "string",
+            "description": ""
+          },
+          "assetPosType": {
+            "type": "string",
+            "description": ""
+          },
+          "assetCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "assetType": {
+            "type": "string",
+            "description": ""
+          },
+          "assetExtDup": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "assetOppLine": {
+      "type": "string",
+      "description": ""
+    },
+    "assetSign": {
+      "type": "string",
+      "description": ""
+    },
+    "asset1List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:asset1List",
+      "eventName": "asset1List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "asset1": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:asset1",
+          "eventName": "asset1",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "asset1": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "asset11List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:asset11List",
+      "eventName": "asset11List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "asset11": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:asset11",
+          "eventName": "asset11",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "asset11": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "asset10List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:asset10List",
+      "eventName": "asset10List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "asset10": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:asset10",
+          "eventName": "asset10",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "asset10": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "asset101List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:asset101List",
+      "eventName": "asset101List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "asset101": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:asset101",
+          "eventName": "asset101",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "asset101": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "asset12List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:asset12List",
+      "eventName": "asset12List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "asset12": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:asset12",
+          "eventName": "asset12",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "asset12": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "asset111List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:asset111List",
+      "eventName": "asset111List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "asset111": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:asset111",
+          "eventName": "asset111",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "asset111": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "asset13List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:asset13List",
+      "eventName": "asset13List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "asset13": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:asset13",
+          "eventName": "asset13",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "asset13": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "asset121List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:asset121List",
+      "eventName": "asset121List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "asset121": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:asset121",
+          "eventName": "asset121",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "asset121": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "asset2List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:asset2List",
+      "eventName": "asset2List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "asset2": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:asset2",
+          "eventName": "asset2",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "asset2": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "asset21List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:asset21List",
+      "eventName": "asset21List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "asset21": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:asset21",
+          "eventName": "asset21",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "asset21": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "asset3List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:asset3List",
+      "eventName": "asset3List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "asset3": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:asset3",
+          "eventName": "asset3",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "asset3": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "asset31List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:asset31List",
+      "eventName": "asset31List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "asset31": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:asset31",
+          "eventName": "asset31",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "asset31": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "asset4List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:asset4List",
+      "eventName": "asset4List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "asset4": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:asset4",
+          "eventName": "asset4",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "asset4": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "asset41List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:asset41List",
+      "eventName": "asset41List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "asset41": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:asset41",
+          "eventName": "asset41",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "asset41": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "asset5List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:asset5List",
+      "eventName": "asset5List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "asset5": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:asset5",
+          "eventName": "asset5",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "asset5": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "asset51List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:asset51List",
+      "eventName": "asset51List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "asset51": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:asset51",
+          "eventName": "asset51",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "asset51": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "asset6List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:asset6List",
+      "eventName": "asset6List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "asset6": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:asset6",
+          "eventName": "asset6",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "asset6": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "asset61List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:asset61List",
+      "eventName": "asset61List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "asset61": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:asset61",
+          "eventName": "asset61",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "asset61": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "asset7List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:asset7List",
+      "eventName": "asset7List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "asset7": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:asset7",
+          "eventName": "asset7",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "asset7": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "asset71List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:asset71List",
+      "eventName": "asset71List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "asset71": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:asset71",
+          "eventName": "asset71",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "asset71": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "asset8List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:asset8List",
+      "eventName": "asset8List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "asset8": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:asset8",
+          "eventName": "asset8",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "asset8": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "asset81List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:asset81List",
+      "eventName": "asset81List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "asset81": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:asset81",
+          "eventName": "asset81",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "asset81": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "asset9List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:asset9List",
+      "eventName": "asset9List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "asset9": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:asset9",
+          "eventName": "asset9",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "asset9": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "asset91List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:asset91List",
+      "eventName": "asset91List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "asset91": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:asset91",
+          "eventName": "asset91",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "asset91": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "auditDateTime": {
+      "type": "string",
+      "description": ""
+    },
+    "auditorCode": {
+      "type": "string",
+      "description": ""
+    },
+    "authoriser": {
+      "type": "string",
+      "description": ""
+    },
+    "Company_Id": {
+      "type": "string",
+      "description": ""
+    },
+    "consolNameGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:consolNameGroup",
+      "eventName": "consolNameGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "consolName": {
+            "type": "string",
+            "description": ""
+          },
+          "ldatApplicSubGroup": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:ldatApplicSubGroup",
+            "eventName": "ldatApplicSubGroup",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "ldatApplic": {
+                  "type": "string",
+                  "description": ""
+                },
+                "ldatCcyMkt": {
+                  "type": "string",
+                  "description": ""
+                },
+                "ldatPosTyp": {
+                  "type": "string",
+                  "description": ""
+                },
+                "ldatCcy": {
+                  "type": "string",
+                  "description": ""
+                },
+                "ldatType": {
+                  "type": "string",
+                  "description": ""
+                },
+                "ldatExtDup": {
+                  "type": "string",
+                  "description": ""
+                },
+                "index": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "ldptApplicSubGroup": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:ldptApplicSubGroup",
+            "eventName": "ldptApplicSubGroup",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "ldptApplic": {
+                  "type": "string",
+                  "description": ""
+                },
+                "ldptCcy": {
+                  "type": "string",
+                  "description": ""
+                },
+                "ldptExtDup": {
+                  "type": "string",
+                  "description": ""
+                },
+                "index": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "currNo": {
+      "type": "string",
+      "description": ""
+    },
+    "dateTimeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:dateTimeList",
+      "eventName": "dateTimeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "dateTime": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:dateTime",
+          "eventName": "dateTime",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "dateTime": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "deptCode": {
+      "type": "string",
+      "description": ""
+    },
+    "descList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:descList",
+      "eventName": "descList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "desc": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:desc",
+          "eventName": "desc",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "desc": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "fxRepRate": {
+      "type": "string",
+      "description": ""
+    },
+    "inputterList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:inputterList",
+      "eventName": "inputterList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "inputter": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:inputter",
+          "eventName": "inputter",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "inputter": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "kDescList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:kDescList",
+      "eventName": "kDescList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "kDesc": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:kDesc",
+          "eventName": "kDesc",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "kDesc": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "kType": {
+      "type": "string",
+      "description": ""
+    },
+    "lineBalance": {
+      "type": "string",
+      "description": ""
+    },
+    "matDateToGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:matDateToGroup",
+      "eventName": "matDateToGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "matDateTo": {
+            "type": "string",
+            "description": ""
+          },
+          "matLineNo": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "mnemonic": {
+      "type": "string",
+      "description": ""
+    },
+    "overrideList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:overrideList",
+      "eventName": "overrideList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "override": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:override",
+          "eventName": "override",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "override": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "ppOppLine": {
+      "type": "string",
+      "description": ""
+    },
+    "profitOppLine": {
+      "type": "string",
+      "description": ""
+    },
+    "profitPeriod": {
+      "type": "string",
+      "description": ""
+    },
+    "profitSign": {
+      "type": "string",
+      "description": ""
+    },
+    "profitType": {
+      "type": "string",
+      "description": ""
+    },
+    "profit1List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:profit1List",
+      "eventName": "profit1List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "profit1": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:profit1",
+          "eventName": "profit1",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "profit1": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "profit11List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:profit11List",
+      "eventName": "profit11List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "profit11": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:profit11",
+          "eventName": "profit11",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "profit11": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "profit10List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:profit10List",
+      "eventName": "profit10List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "profit10": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:profit10",
+          "eventName": "profit10",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "profit10": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "profit101List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:profit101List",
+      "eventName": "profit101List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "profit101": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:profit101",
+          "eventName": "profit101",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "profit101": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "profit12List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:profit12List",
+      "eventName": "profit12List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "profit12": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:profit12",
+          "eventName": "profit12",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "profit12": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "profit111List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:profit111List",
+      "eventName": "profit111List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "profit111": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:profit111",
+          "eventName": "profit111",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "profit111": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "profit13List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:profit13List",
+      "eventName": "profit13List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "profit13": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:profit13",
+          "eventName": "profit13",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "profit13": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "profit121List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:profit121List",
+      "eventName": "profit121List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "profit121": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:profit121",
+          "eventName": "profit121",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "profit121": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "profit2List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:profit2List",
+      "eventName": "profit2List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "profit2": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:profit2",
+          "eventName": "profit2",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "profit2": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "profit21List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:profit21List",
+      "eventName": "profit21List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "profit21": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:profit21",
+          "eventName": "profit21",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "profit21": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "profit3List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:profit3List",
+      "eventName": "profit3List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "profit3": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:profit3",
+          "eventName": "profit3",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "profit3": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "profit31List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:profit31List",
+      "eventName": "profit31List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "profit31": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:profit31",
+          "eventName": "profit31",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "profit31": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "profit4List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:profit4List",
+      "eventName": "profit4List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "profit4": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:profit4",
+          "eventName": "profit4",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "profit4": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "profit41List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:profit41List",
+      "eventName": "profit41List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "profit41": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:profit41",
+          "eventName": "profit41",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "profit41": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "profit5List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:profit5List",
+      "eventName": "profit5List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "profit5": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:profit5",
+          "eventName": "profit5",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "profit5": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "profit51List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:profit51List",
+      "eventName": "profit51List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "profit51": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:profit51",
+          "eventName": "profit51",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "profit51": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "profit6List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:profit6List",
+      "eventName": "profit6List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "profit6": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:profit6",
+          "eventName": "profit6",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "profit6": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "profit61List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:profit61List",
+      "eventName": "profit61List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "profit61": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:profit61",
+          "eventName": "profit61",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "profit61": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "profit7List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:profit7List",
+      "eventName": "profit7List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "profit7": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:profit7",
+          "eventName": "profit7",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "profit7": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "profit71List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:profit71List",
+      "eventName": "profit71List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "profit71": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:profit71",
+          "eventName": "profit71",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "profit71": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "profit8List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:profit8List",
+      "eventName": "profit8List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "profit8": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:profit8",
+          "eventName": "profit8",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "profit8": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "profit81List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:profit81List",
+      "eventName": "profit81List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "profit81": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:profit81",
+          "eventName": "profit81",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "profit81": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "profit9List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:profit9List",
+      "eventName": "profit9List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "profit9": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:profit9",
+          "eventName": "profit9",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "profit9": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "profit91List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:profit91List",
+      "eventName": "profit91List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "profit91": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:profit91",
+          "eventName": "profit91",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "profit91": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "proftApplicIdGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:proftApplicIdGroup",
+      "eventName": "proftApplicIdGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "proftApplicId": {
+            "type": "string",
+            "description": ""
+          },
+          "proftCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "proftExtDup": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "recordStatus": {
+      "type": "string",
+      "description": ""
+    },
+    "repNameLineNo": {
+      "type": "string",
+      "description": ""
+    },
+    "spaceAfter": {
+      "type": "string",
+      "description": ""
+    },
+    "spaceBefore": {
+      "type": "string",
+      "description": ""
+    },
+    "supression": {
+      "type": "string",
+      "description": ""
+    },
+    "totalAccumList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:totalAccumList",
+      "eventName": "totalAccumList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "totalAccum": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:totalAccum",
+          "eventName": "totalAccum",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "totalAccum": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "totalPrint": {
+      "type": "string",
+      "description": ""
+    },
+    "type": {
+      "type": "string",
+      "description": ""
+    }
+  }
+}

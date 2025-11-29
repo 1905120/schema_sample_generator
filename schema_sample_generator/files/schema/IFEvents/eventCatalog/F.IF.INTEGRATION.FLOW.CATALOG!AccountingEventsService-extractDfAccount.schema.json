@@ -1,0 +1,939 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:AccountingEventsService-extractDfAccount",
+  "type": "object",
+  "eventName": "AccountingEventsService-extractDfAccount",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "account": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:account",
+      "eventName": "account",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "Account_Number": {
+            "type": "string",
+            "description": ""
+          },
+          "Customer": {
+            "type": "string",
+            "description": ""
+          },
+          "Category": {
+            "type": "string",
+            "description": ""
+          },
+          "Account_Title_1": {
+            "type": "string",
+            "description": ""
+          },
+          "Account_Title_2": {
+            "type": "string",
+            "description": ""
+          },
+          "Short_Title": {
+            "type": "string",
+            "description": ""
+          },
+          "Position_Type": {
+            "type": "string",
+            "description": ""
+          },
+          "Currency": {
+            "type": "string",
+            "description": ""
+          },
+          "Limit_Ref": {
+            "type": "string",
+            "description": ""
+          },
+          "Account_Officer": {
+            "type": "string",
+            "description": ""
+          },
+          "Company_Id": {
+            "type": "string",
+            "description": ""
+          },
+          "Alt_Acct_Id_Type": {
+            "type": "string",
+            "description": ""
+          },
+          "Alt_Acct_Id": {
+            "type": "string",
+            "description": ""
+          },
+          "Posting_Restrict": {
+            "type": "string",
+            "description": ""
+          },
+          "Condition_Group": {
+            "type": "string",
+            "description": ""
+          },
+          "Joint_Holder": {
+            "type": "string",
+            "description": ""
+          },
+          "Relation_Code": {
+            "type": "string",
+            "description": ""
+          },
+          "Joint_Notes": {
+            "type": "string",
+            "description": ""
+          },
+          "Original_Acct": {
+            "type": "string",
+            "description": ""
+          },
+          "Lock_Effective_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Locked_Amount": {
+            "type": "string",
+            "description": ""
+          },
+          "Dispo_Officer": {
+            "type": "string",
+            "description": ""
+          },
+          "Charge_Account": {
+            "type": "string",
+            "description": ""
+          },
+          "Charge_Ccy": {
+            "type": "string",
+            "description": ""
+          },
+          "Interest_Liqu_Acct": {
+            "type": "string",
+            "description": ""
+          },
+          "Interest_Comp_Acct": {
+            "type": "string",
+            "description": ""
+          },
+          "Reconcile_Acct": {
+            "type": "string",
+            "description": ""
+          },
+          "Int_Liqu_Acct": {
+            "type": "string",
+            "description": ""
+          },
+          "Int_Liq_Ccy": {
+            "type": "string",
+            "description": ""
+          },
+          "Int_Liqu_Type": {
+            "type": "string",
+            "description": ""
+          },
+          "Passbook": {
+            "type": "string",
+            "description": ""
+          },
+          "Closure_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Last_Com_Chg_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Arrangement_Id": {
+            "type": "string",
+            "description": ""
+          },
+          "Record_Status": {
+            "type": "string",
+            "description": ""
+          },
+          "Opening_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Mnemonic": {
+            "type": "string",
+            "description": ""
+          },
+          "Date_Time": {
+            "type": "string",
+            "description": ""
+          },
+          "Accounting_Company": {
+            "type": "string",
+            "description": ""
+          },
+          "Inactive_Marker": {
+            "type": "string",
+            "description": ""
+          },
+          "Inputter": {
+            "type": "string",
+            "description": ""
+          },
+          "Authoriser": {
+            "type": "string",
+            "description": ""
+          },
+          "Processing_Time": {
+            "type": "string",
+            "description": ""
+          },
+          "Currency_Market": {
+            "type": "string",
+            "description": ""
+          },
+          "Other_Officer": {
+            "type": "string",
+            "description": ""
+          },
+          "Int_No_Booking": {
+            "type": "string",
+            "description": ""
+          },
+          "Referal_Code": {
+            "type": "string",
+            "description": ""
+          },
+          "Waive_Ledger_fee": {
+            "type": "string",
+            "description": ""
+          },
+          "Local_Ref": {
+            "type": "string",
+            "description": ""
+          },
+          "Open_Actual_Bal": {
+            "type": "string",
+            "description": ""
+          },
+          "Open_Cleared_Bal": {
+            "type": "string",
+            "description": ""
+          },
+          "Online_Actual_Bal": {
+            "type": "string",
+            "description": ""
+          },
+          "Online_Cleared_Bal": {
+            "type": "string",
+            "description": ""
+          },
+          "Working_Balance": {
+            "type": "string",
+            "description": ""
+          },
+          "Date_Last_Cr_Cust": {
+            "type": "string",
+            "description": ""
+          },
+          "Amnt_Last_Cr_Cust": {
+            "type": "string",
+            "description": ""
+          },
+          "Tran_Last_Cr_Cust": {
+            "type": "string",
+            "description": ""
+          },
+          "Date_Last_Cr_Auto": {
+            "type": "string",
+            "description": ""
+          },
+          "Amnt_Last_Cr_Auto": {
+            "type": "string",
+            "description": ""
+          },
+          "Tran_Last_Cr_Auto": {
+            "type": "string",
+            "description": ""
+          },
+          "Date_Last_Cr_Bank": {
+            "type": "string",
+            "description": ""
+          },
+          "Amnt_Last_Cr_Bank": {
+            "type": "string",
+            "description": ""
+          },
+          "Tran_Last_Cr_Bank": {
+            "type": "string",
+            "description": ""
+          },
+          "Date_Last_Dr_Cust": {
+            "type": "string",
+            "description": ""
+          },
+          "Amnt_Last_Dr_Cust": {
+            "type": "string",
+            "description": ""
+          },
+          "Tran_Last_Dr_Cust": {
+            "type": "string",
+            "description": ""
+          },
+          "Date_Last_Dr_Auto": {
+            "type": "string",
+            "description": ""
+          },
+          "Amnt_Last_Dr_Auto": {
+            "type": "string",
+            "description": ""
+          },
+          "Tran_Last_Dr_Auto": {
+            "type": "string",
+            "description": ""
+          },
+          "Date_Last_Dr_Bank": {
+            "type": "string",
+            "description": ""
+          },
+          "Amnt_Last_Dr_Bank": {
+            "type": "string",
+            "description": ""
+          },
+          "Tran_Last_Dr_Bank": {
+            "type": "string",
+            "description": ""
+          },
+          "Cap_Date_Charge": {
+            "type": "string",
+            "description": ""
+          },
+          "Cap_Date_Cr_Int": {
+            "type": "string",
+            "description": ""
+          },
+          "Cap_Date_C2_Int": {
+            "type": "string",
+            "description": ""
+          },
+          "Cap_Date_Dr_Int": {
+            "type": "string",
+            "description": ""
+          },
+          "Cap_Date_D2_Int": {
+            "type": "string",
+            "description": ""
+          },
+          "Cap_Back_Value": {
+            "type": "string",
+            "description": ""
+          },
+          "Accr_Chg_Categ": {
+            "type": "string",
+            "description": ""
+          },
+          "Accr_Chg_Trans": {
+            "type": "string",
+            "description": ""
+          },
+          "Accr_Chg_Amount": {
+            "type": "string",
+            "description": ""
+          },
+          "Accr_Chg_Susp": {
+            "type": "string",
+            "description": ""
+          },
+          "Accr_Cr_Categ": {
+            "type": "string",
+            "description": ""
+          },
+          "Accr_Cr_Trans": {
+            "type": "string",
+            "description": ""
+          },
+          "Accr_Cr_Amount": {
+            "type": "string",
+            "description": ""
+          },
+          "Accr_Cr_Susp": {
+            "type": "string",
+            "description": ""
+          },
+          "Accr_Cr2_Categ": {
+            "type": "string",
+            "description": ""
+          },
+          "Accr_Cr2_Trans": {
+            "type": "string",
+            "description": ""
+          },
+          "Accr_Cr2_Amount": {
+            "type": "string",
+            "description": ""
+          },
+          "Accr_Cr2_Susp": {
+            "type": "string",
+            "description": ""
+          },
+          "Accr_Dr_Categ": {
+            "type": "string",
+            "description": ""
+          },
+          "Accr_Dr_Trans": {
+            "type": "string",
+            "description": ""
+          },
+          "Accr_Dr_Amount": {
+            "type": "string",
+            "description": ""
+          },
+          "Accr_Dr_Susp": {
+            "type": "string",
+            "description": ""
+          },
+          "Accr_Dr2_Categ": {
+            "type": "string",
+            "description": ""
+          },
+          "Accr_Dr2_Trans": {
+            "type": "string",
+            "description": ""
+          },
+          "Accr_Dr2_Amount": {
+            "type": "string",
+            "description": ""
+          },
+          "Accr_Dr2_Susp": {
+            "type": "string",
+            "description": ""
+          },
+          "Consol_Key": {
+            "type": "string",
+            "description": ""
+          },
+          "Start_Year_Bal": {
+            "type": "string",
+            "description": ""
+          },
+          "Value_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Credit_Movement": {
+            "type": "string",
+            "description": ""
+          },
+          "Debit_Movement": {
+            "type": "string",
+            "description": ""
+          },
+          "Value_Dated_Bal": {
+            "type": "string",
+            "description": ""
+          },
+          "Contingent_Bal_Cr": {
+            "type": "string",
+            "description": ""
+          },
+          "Contingent_Bal_Dr": {
+            "type": "string",
+            "description": ""
+          },
+          "Open_Cateory": {
+            "type": "string",
+            "description": ""
+          },
+          "Open_Val_Dated_Bal": {
+            "type": "string",
+            "description": ""
+          },
+          "Acct_Credit_Int": {
+            "type": "string",
+            "description": ""
+          },
+          "Acct_Debit_Int": {
+            "type": "string",
+            "description": ""
+          },
+          "Link_To_Limit": {
+            "type": "string",
+            "description": ""
+          },
+          "Locked_With_Limit": {
+            "type": "string",
+            "description": ""
+          },
+          "Charge_Mkt": {
+            "type": "string",
+            "description": ""
+          },
+          "Interest_Ccy": {
+            "type": "string",
+            "description": ""
+          },
+          "Interest_Mkt": {
+            "type": "string",
+            "description": ""
+          },
+          "Con_Charge_Accr": {
+            "type": "string",
+            "description": ""
+          },
+          "Con_Interest_Accr": {
+            "type": "string",
+            "description": ""
+          },
+          "Alt_Acct_Type": {
+            "type": "string",
+            "description": ""
+          },
+          "Premium_Type": {
+            "type": "string",
+            "description": ""
+          },
+          "Cap_Date_Prm": {
+            "type": "string",
+            "description": ""
+          },
+          "Premium_Freq": {
+            "type": "string",
+            "description": ""
+          },
+          "Apr": {
+            "type": "string",
+            "description": ""
+          },
+          "Allow_Netting": {
+            "type": "string",
+            "description": ""
+          },
+          "Ledg_Reco_With": {
+            "type": "string",
+            "description": ""
+          },
+          "Stmt_Reco_With": {
+            "type": "string",
+            "description": ""
+          },
+          "Our_Ext_Acct_No": {
+            "type": "string",
+            "description": ""
+          },
+          "Reco_Tolerance": {
+            "type": "string",
+            "description": ""
+          },
+          "Pending_Id": {
+            "type": "string",
+            "description": ""
+          },
+          "Total_Pending": {
+            "type": "string",
+            "description": ""
+          },
+          "Stock_Control_Type": {
+            "type": "string",
+            "description": ""
+          },
+          "Serial_No_Format": {
+            "type": "string",
+            "description": ""
+          },
+          "Auto_Pay_Acct": {
+            "type": "string",
+            "description": ""
+          },
+          "Orig_Ccy_Payment": {
+            "type": "string",
+            "description": ""
+          },
+          "Auto_Rec_Ccy": {
+            "type": "string",
+            "description": ""
+          },
+          "From_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Dispo_Exempt": {
+            "type": "string",
+            "description": ""
+          },
+          "Tax_Suspended": {
+            "type": "string",
+            "description": ""
+          },
+          "Tax_At_Settle": {
+            "type": "string",
+            "description": ""
+          },
+          "Ica_Main_Account": {
+            "type": "string",
+            "description": ""
+          },
+          "Ica_Distrib_Ratio": {
+            "type": "string",
+            "description": ""
+          },
+          "Ica_Main_Acct_ind": {
+            "type": "string",
+            "description": ""
+          },
+          "Ica_Distrib_Type": {
+            "type": "string",
+            "description": ""
+          },
+          "Ica_Post_interest": {
+            "type": "string",
+            "description": ""
+          },
+          "Ica_Main_Ratio": {
+            "type": "string",
+            "description": ""
+          },
+          "Ica_New_Main_Acc": {
+            "type": "string",
+            "description": ""
+          },
+          "Ica_Start_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Ica_Add_Remove": {
+            "type": "string",
+            "description": ""
+          },
+          "Ica_Back_Value": {
+            "type": "string",
+            "description": ""
+          },
+          "Ica_Main_Acct": {
+            "type": "string",
+            "description": ""
+          },
+          "Ica_Main_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Liquidation_Mode": {
+            "type": "string",
+            "description": ""
+          },
+          "Overdue_Status": {
+            "type": "string",
+            "description": ""
+          },
+          "Hvt_Flag": {
+            "type": "string",
+            "description": ""
+          },
+          "Single_Multi": {
+            "type": "string",
+            "description": ""
+          },
+          "Contingent_Int": {
+            "type": "string",
+            "description": ""
+          },
+          "All_In_One_Product": {
+            "type": "string",
+            "description": ""
+          },
+          "Er_Value_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Er_Balance": {
+            "type": "string",
+            "description": ""
+          },
+          "Ep_Balance": {
+            "type": "string",
+            "description": ""
+          },
+          "Sb_Group_Id": {
+            "type": "string",
+            "description": ""
+          },
+          "Open_Available_Bal": {
+            "type": "string",
+            "description": ""
+          },
+          "Available_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Av_Auth_Db_Mvmt": {
+            "type": "string",
+            "description": ""
+          },
+          "Av_Nau_Db_Mvmt": {
+            "type": "string",
+            "description": ""
+          },
+          "Av_Auth_Cr_Mvmt": {
+            "type": "string",
+            "description": ""
+          },
+          "Av_Nau_Cr_Mvmt": {
+            "type": "string",
+            "description": ""
+          },
+          "Available_Bal": {
+            "type": "string",
+            "description": ""
+          },
+          "Forward_Mvmts": {
+            "type": "string",
+            "description": ""
+          },
+          "Max_Sub_Account": {
+            "type": "string",
+            "description": ""
+          },
+          "Master_Account": {
+            "type": "string",
+            "description": ""
+          },
+          "Lock_Inc_This_Mvmt": {
+            "type": "string",
+            "description": ""
+          },
+          "Closed_Online": {
+            "type": "string",
+            "description": ""
+          },
+          "Next_Af_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Next_Acct_Cap": {
+            "type": "string",
+            "description": ""
+          },
+          "Next_Exp_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Date_Last_Update": {
+            "type": "string",
+            "description": ""
+          },
+          "Next_Stmt_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Exposure_Dates": {
+            "type": "string",
+            "description": ""
+          },
+          "Portfolio_No": {
+            "type": "string",
+            "description": ""
+          },
+          "Shadow_Account": {
+            "type": "string",
+            "description": ""
+          },
+          "Fwd_Entry_Hold": {
+            "type": "string",
+            "description": ""
+          },
+          "First_Af_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Cash_Pool_Group": {
+            "type": "string",
+            "description": ""
+          },
+          "Open_Asset_Type": {
+            "type": "string",
+            "description": ""
+          },
+          "Ic_Charge_Id": {
+            "type": "string",
+            "description": ""
+          },
+          "Ic_Next_Cap_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Ic_Product": {
+            "type": "string",
+            "description": ""
+          },
+          "Ic_Lst_Prod_Cap": {
+            "type": "string",
+            "description": ""
+          },
+          "Acc_Deb_Limit": {
+            "type": "string",
+            "description": ""
+          },
+          "Mandate_Appl": {
+            "type": "string",
+            "description": ""
+          },
+          "Mandate_Reg": {
+            "type": "string",
+            "description": ""
+          },
+          "Mandate_Record": {
+            "type": "string",
+            "description": ""
+          },
+          "Dr_Adj_Amount": {
+            "type": "string",
+            "description": ""
+          },
+          "Dr2_Adj_Amount": {
+            "type": "string",
+            "description": ""
+          },
+          "Cr_Adj_Amount": {
+            "type": "string",
+            "description": ""
+          },
+          "Cr2_Adj_Amount": {
+            "type": "string",
+            "description": ""
+          },
+          "Ref_Data_Item": {
+            "type": "string",
+            "description": ""
+          },
+          "Ref_Data_Value": {
+            "type": "string",
+            "description": ""
+          },
+          "Closure_Reason": {
+            "type": "string",
+            "description": ""
+          },
+          "Closure_Notes": {
+            "type": "string",
+            "description": ""
+          },
+          "Sam_Id_Hist": {
+            "type": "string",
+            "description": ""
+          },
+          "Parent_Account": {
+            "type": "string",
+            "description": ""
+          },
+          "Multi_Currency": {
+            "type": "string",
+            "description": ""
+          },
+          "External_Posting": {
+            "type": "string",
+            "description": ""
+          },
+          "Pavent_Bv_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Allowed_Bv_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Secondary_Limit_Amt": {
+            "type": "string",
+            "description": ""
+          },
+          "Credit_Chk_Txn_Type": {
+            "type": "string",
+            "description": ""
+          },
+          "Credit_Chk_Condition": {
+            "type": "string",
+            "description": ""
+          },
+          "Balance_Conversion_Mkt": {
+            "type": "string",
+            "description": ""
+          },
+          "Limit_Key": {
+            "type": "string",
+            "description": ""
+          },
+          "Override": {
+            "type": "string",
+            "description": ""
+          },
+          "Curr_No": {
+            "type": "string",
+            "description": ""
+          },
+          "Dept_Code": {
+            "type": "string",
+            "description": ""
+          },
+          "Auditor_Code": {
+            "type": "string",
+            "description": ""
+          },
+          "Audit_Date_Time": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

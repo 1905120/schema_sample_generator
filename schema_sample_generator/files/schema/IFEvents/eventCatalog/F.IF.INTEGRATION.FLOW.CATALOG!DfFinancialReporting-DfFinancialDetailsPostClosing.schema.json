@@ -1,0 +1,198 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:DfFinancialReporting-DfFinancialDetailsPostClosing",
+  "type": "object",
+  "eventName": "DfFinancialReporting-DfFinancialDetailsPostClosing",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "ifinancialdetailsmovementpostclosing": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ifinancialdetailsmovementpostclosing",
+      "eventName": "ifinancialdetailsmovementpostclosing",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "dfEntryId": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:dfEntryId",
+            "eventName": "dfEntryId",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "dfEntryType": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:dfEntryType",
+            "eventName": "dfEntryType",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "dfProcessingTime": {
+            "type": "string",
+            "description": ""
+          },
+          "dfPcPeriod": {
+            "type": "string",
+            "description": ""
+          },
+          "dfPcApplied": {
+            "type": "string",
+            "description": ""
+          },
+          "companyId": {
+            "type": "string",
+            "description": ""
+          },
+          "dfPcGlLine": {
+            "type": "string",
+            "description": ""
+          },
+          "dfDateTime": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:dfDateTime",
+            "eventName": "dfDateTime",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "ofindetailpcerror": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ofindetailpcerror",
+      "eventName": "ofindetailpcerror",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "dfEntryId": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:dfEntryId",
+            "eventName": "dfEntryId",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "dfEntryType": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:dfEntryType",
+            "eventName": "dfEntryType",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "dfProcessingTime": {
+            "type": "string",
+            "description": ""
+          },
+          "dfPcPeriod": {
+            "type": "string",
+            "description": ""
+          },
+          "dfPcApplied": {
+            "type": "string",
+            "description": ""
+          },
+          "companyId": {
+            "type": "string",
+            "description": ""
+          },
+          "dfPcGlLine": {
+            "type": "string",
+            "description": ""
+          },
+          "dfDateTime": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:dfDateTime",
+            "eventName": "dfDateTime",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:CusTravelNotification-CusTravelNotificationTc",
+  "type": "object",
+  "eventName": "CusTravelNotification-CusTravelNotificationTc",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "cusTravelNotificationId": {
+      "type": "string",
+      "description": ""
+    },
+    "customerId": {
+      "type": "string",
+      "description": ""
+    },
+    "travelCountryGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:travelCountryGroup",
+      "eventName": "travelCountryGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "travelCountry": {
+            "type": "string",
+            "description": ""
+          },
+          "visitPeriodStart": {
+            "type": "string",
+            "description": ""
+          },
+          "visitTimeFrom": {
+            "type": "string",
+            "description": ""
+          },
+          "visitTimeTo": {
+            "type": "string",
+            "description": ""
+          },
+          "visitPeriodEnd": {
+            "type": "string",
+            "description": ""
+          },
+          "visitPurpose": {
+            "type": "string",
+            "description": ""
+          },
+          "travelStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

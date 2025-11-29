@@ -1,0 +1,76 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:AMLSec-AMLSecFlow",
+  "type": "object",
+  "eventName": "AMLSec-AMLSecFlow",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {}
+    },
+    "isctrorderingdetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:isctrorderingdetails",
+      "eventName": "isctrorderingdetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {}
+      ]
+    },
+    "isctrbeneficiarydetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:isctrbeneficiarydetails",
+      "eventName": "isctrbeneficiarydetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {}
+      ]
+    },
+    "isctrintermediarydetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:isctrintermediarydetails",
+      "eventName": "isctrintermediarydetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {}
+      ]
+    },
+    "isctrtxndetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:isctrtxndetails",
+      "eventName": "isctrtxndetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {}
+      ]
+    },
+    "isctrotherdetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:isctrotherdetails",
+      "eventName": "isctrotherdetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {}
+      ]
+    },
+    "isctrcustomeraccountdetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:isctrcustomeraccountdetails",
+      "eventName": "isctrcustomeraccountdetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {}
+      ]
+    }
+  }
+}

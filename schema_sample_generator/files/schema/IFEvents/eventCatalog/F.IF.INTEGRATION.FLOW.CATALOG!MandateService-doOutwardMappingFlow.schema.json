@@ -1,0 +1,781 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:MandateService-doOutwardMappingFlow",
+  "type": "object",
+  "eventName": "MandateService-doOutwardMappingFlow",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "iheaderdetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:iheaderdetails",
+      "eventName": "iheaderdetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "SndgInst": {
+            "type": "string",
+            "description": ""
+          },
+          "RcvgInst": {
+            "type": "string",
+            "description": ""
+          },
+          "FileRef": {
+            "type": "string",
+            "description": ""
+          },
+          "SrvcId": {
+            "type": "string",
+            "description": ""
+          },
+          "TstCode": {
+            "type": "string",
+            "description": ""
+          },
+          "Ftype": {
+            "type": "string",
+            "description": ""
+          },
+          "FDtTm": {
+            "type": "string",
+            "description": ""
+          },
+          "Num009Blk": {
+            "type": "string",
+            "description": ""
+          },
+          "Num010Blk": {
+            "type": "string",
+            "description": ""
+          },
+          "Num011Blk": {
+            "type": "string",
+            "description": ""
+          },
+          "Num012Blk": {
+            "type": "string",
+            "description": ""
+          },
+          "MsgType": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "ibulkdetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ibulkdetails",
+      "eventName": "ibulkdetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "MsgId": {
+            "type": "string",
+            "description": ""
+          },
+          "CreDtTm": {
+            "type": "string",
+            "description": ""
+          },
+          "InstgAgt": {
+            "type": "string",
+            "description": ""
+          },
+          "InstdAgt": {
+            "type": "string",
+            "description": ""
+          },
+          "NumTxn": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "itransactiondetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:itransactiondetails",
+      "eventName": "itransactiondetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "MsgId": {
+            "type": "string",
+            "description": ""
+          },
+          "MsgNmId": {
+            "type": "string",
+            "description": ""
+          },
+          "Accptd": {
+            "type": "string",
+            "description": ""
+          },
+          "RjctRsnCd": {
+            "type": "string",
+            "description": ""
+          },
+          "RjctRsnPrtry": {
+            "type": "string",
+            "description": ""
+          },
+          "AddtlRjctRsnInf": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtId": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtMndtId": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtMndtReqId": {
+            "type": "string",
+            "description": ""
+          },
+          "TpSvcLvlCd": {
+            "type": "string",
+            "description": ""
+          },
+          "TpSvcLvlPrty": {
+            "type": "string",
+            "description": ""
+          },
+          "TpLclInstrmCd": {
+            "type": "string",
+            "description": ""
+          },
+          "TpLclInstrmPrty": {
+            "type": "string",
+            "description": ""
+          },
+          "CdtrSchmeIdOrgIdOthrId": {
+            "type": "string",
+            "description": ""
+          },
+          "CdtrSchmeIdOrgIdSchmeNmCd": {
+            "type": "string",
+            "description": ""
+          },
+          "CdtrSchmeIdOrgIdSchmeNmPrtry": {
+            "type": "string",
+            "description": ""
+          },
+          "CdtrSchmeIdOrgIdIssr": {
+            "type": "string",
+            "description": ""
+          },
+          "CdtrSchmeIdPrvtIdOthrId": {
+            "type": "string",
+            "description": ""
+          },
+          "CdtrSchmeIdPrvtIdSchmeNmCd": {
+            "type": "string",
+            "description": ""
+          },
+          "CdtrSchmeIdPrvtIdSchmeNmPrtry": {
+            "type": "string",
+            "description": ""
+          },
+          "CdtrSchmeIdPrvtIdIssr": {
+            "type": "string",
+            "description": ""
+          },
+          "CdtrNm": {
+            "type": "string",
+            "description": ""
+          },
+          "CdtrPstlAdrCtry": {
+            "type": "string",
+            "description": ""
+          },
+          "CdtrPstlAdrAdrLine": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:CdtrPstlAdrAdrLine",
+            "eventName": "CdtrPstlAdrAdrLine",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "CdtrAgtFinInstnIdBICFI": {
+            "type": "string",
+            "description": ""
+          },
+          "DbtrNm": {
+            "type": "string",
+            "description": ""
+          },
+          "DbtrPstlAdrCtry": {
+            "type": "string",
+            "description": ""
+          },
+          "DbtrPstlAdrAdrLine": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:DbtrPstlAdrAdrLine",
+            "eventName": "DbtrPstlAdrAdrLine",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "DbtrOrgIdAnyBIC": {
+            "type": "string",
+            "description": ""
+          },
+          "DbtrOrgIdOthrId": {
+            "type": "string",
+            "description": ""
+          },
+          "DbtrOrgIdSchmeNmCd": {
+            "type": "string",
+            "description": ""
+          },
+          "DbtrOrgIdSchmeNmPrtry": {
+            "type": "string",
+            "description": ""
+          },
+          "DbtrOrgIdOthrIssr": {
+            "type": "string",
+            "description": ""
+          },
+          "DbtrPrvtIdOthrId": {
+            "type": "string",
+            "description": ""
+          },
+          "DbtrPrvtIdSchmeNmCd": {
+            "type": "string",
+            "description": ""
+          },
+          "DbtrPrvtIdSchmeNmPrtry": {
+            "type": "string",
+            "description": ""
+          },
+          "DbtrPrvtIdOthrIssr": {
+            "type": "string",
+            "description": ""
+          },
+          "DbtrAcctIdIBAN": {
+            "type": "string",
+            "description": ""
+          },
+          "DbtrAcctIdOthrId": {
+            "type": "string",
+            "description": ""
+          },
+          "DbtrAcctIdOthrSchmeNmCd": {
+            "type": "string",
+            "description": ""
+          },
+          "DbtrAcctIdOthrSchmeNmPrtry": {
+            "type": "string",
+            "description": ""
+          },
+          "DbtrAcctIdOthrIssr": {
+            "type": "string",
+            "description": ""
+          },
+          "DbtrAgtFinInstnIdBICFI": {
+            "type": "string",
+            "description": ""
+          },
+          "AmdmntRsnRsnCd": {
+            "type": "string",
+            "description": ""
+          },
+          "AmdmntRsnRsnPrtry": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtMndtId": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtMndtReqId": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtTpSvcLvlPrtry": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtTpSvcLvlCd": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtTpLclInstrmCd": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtTpLclInstrmPrtry": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtOcrncsSeqTp": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtOcrncsDrtnFrDt": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtCdtrSchmeIdIdOrgIdOthrId": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtCdtrSchmeIdIdOrgIdOthrSchmeNmCd": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtCdtrSchmeIdIdOrgIdOthrSchmeNmPrtry": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtCdtrSchmeIdIdOrgIdOthrIssr": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtCdtrSchmeIdIdPrvtIdOthrId": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtCdtrSchmeIdIdPrvtIdOthrSchmeNmCd": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtCdtrSchmeIdIdPrvtIdOthrSchmeNmPrtry": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtCdtrSchmeIdIdPrvtIdOthrIssr": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtCdtrNm": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtCdtrPstlAdrCtry": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtCdtrPstlAdrAdrLine": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtCdtrAgtFinInstnIdBICFI": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtCdtrNm": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtCdtrIdOrgIdAnyBIC": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtCdtrIdOrgIdOthrId": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtCdtrIdOrgIdOthrSchmeNmCd": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtCdtrIdOrgIdOthrSchmeNmPrtry": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtCdtrIdOrgIdOthrIssr": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtCdtrIdPrvtIdDtAndPlcOfBirthBirthDt": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtCdtrIdPrvtIdDtAndPlcOfBirthPrvcOfBirth": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtCdtrIdPrvtIdDtAndPlcOfBirthCityOfBirth": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtCdtrIdPrvtIdDtAndPlcOfBirthCtryOfBirth": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtCdtrIdPrvtIdOthrId": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtCdtrIdPrvtIdOthrSchmeNmCd": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtCdtrIdPrvtIdOthrSchmeNmPrtry": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtCdtrIdPrvtIdOthrIssr": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtDbtrNm": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtDbtrPstlAdrCtry": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtDbtrPstlAdrAdrLine": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtDbtrIdOrgIdAnyBIC": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtDbtrIdOrgIdOthrId": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtDbtrIdOrgIdOthrSchmeNmCd": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtDbtrIdOrgIdOthrSchmeNmPrtry": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtDbtrIdOrgIdOthrIssr": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtDbtrIdPrvtIdDtAndPlcOfBirthBirthDt": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtDbtrIdPrvtIdDtAndPlcOfBirthPrvcOfBirth": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtDbtrIdPrvtIdDtAndPlcOfBirthCityOfBirth": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtDbtrIdPrvtIdDtAndPlcOfBirthCtryOfBirth": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtDbtrIdPrvtIdOthrId": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtDbtrIdPrvtIdOthrSchmeNmCd": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtDbtrIdPrvtIdOthrSchmeNmPrtry": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtDbtrIdPrvtIdOthrIssr": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtDbtrAcctIdIBAN": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtDbtrAcctIdOthrId": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtDbtrAcctIdOthrSchmeNmCd": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtDbtrAcctIdOthrSchmeNmPrtry": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtDbtrAcctIdOthrIssr": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtDbtrAgtFinInstnIdBICFI": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtDbtrNm": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtDbtrIdOrgIdAnyBIC": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtDbtrIdOrgIdOthrId": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtDbtrIdOrgIdOthrSchmeNmCd": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtDbtrIdOrgIdOthrSchmeNmPrtry": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtDbtrIdOrgIdOthrIssr": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtDbtrIdPrvtIdDtAndPlcOfBirthBirthDt": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtDbtrIdPrvtIdDtAndPlcOfBirthPrvcOfBirth": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtDbtrIdPrvtIdDtAndPlcOfBirthCityOfBirth": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtDbtrIdPrvtIdDtAndPlcOfBirthCtryOfBirth": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtDbtrIdPrvtIdOthrId": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtDbtrIdPrvtIdOthrSchmeNmCd": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtDbtrIdPrvtIdOthrSchmeNmPrtry": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtUltmtDbtrIdPrvtIdOthrIssr": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtRfrdDocNb": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtId": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtMndtId": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtCdtrSchmeIdIdOrgIdOthrId": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtCdtrSchmeIdIdOrgIdOthrSchmeNmCd": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtCdtrSchmeIdIdOrgIdOthrSchmeNmProp": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtCdtrSchmeIdIdOrgIdOthrIssr": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtCdtrSchmeIdIdPrvtIdOthrId": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtCdtrSchmeIdIdPrvtIdOthrSchmeNmCd": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtCdtrSchmeIdIdPrvtIdOthrSchmeNmProp": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtCdtrSchmeIdIdPrvtIdOthrIssr": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtCdtrNm": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtDbtrAcctIdIBAN": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtDbtrAcctIdOthrId": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtDbtrAcctIdOthrSchmeNmCd": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtDbtrAcctIdOthrSchmeNmPrtry": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtDbtrAcctIdOthrIssr": {
+            "type": "string",
+            "description": ""
+          },
+          "CxlRsnRsnCd": {
+            "type": "string",
+            "description": ""
+          },
+          "CxlRsnRsnPrtry": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtMndtReqId": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtTpSvcLvlPrtry": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtTpSvcLvlCd": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtTpLclInstrmCd": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtTpLclInstrmPrtry": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtOcrncsSeqTp": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtOcrncsDrtnFrDt": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtCdtrSchmeIdIdOrgIdOthrSchmeNmPrtry": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtCdtrSchmeIdIdPrvtIdOthrSchmeNmPrtry": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtCdtrAgtFinInstnIdBICFI": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtDbtrNm": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtDbtrAgtFinInstnIdBICFI": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtTpMandateType": {
+            "type": "string",
+            "description": ""
+          },
+          "MndtOriginatedBy": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtTpMandateType": {
+            "type": "string",
+            "description": ""
+          },
+          "OrgnlMndtOrgnlMndtOriginatedBy": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

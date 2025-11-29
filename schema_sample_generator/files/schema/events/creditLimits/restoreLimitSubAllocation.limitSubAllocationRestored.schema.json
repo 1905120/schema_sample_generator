@@ -1,0 +1,259 @@
+{
+    "$id": "",
+    "$schema": "",
+    "description": "",
+    "type": "object",
+    "domainName": "holdings",
+    "eventName": "creditLimits.restoreLimitSubAllocation.limitSubAllocationRestored",
+    "required": [
+       "specversion",
+       "type",
+       "source",
+       "subject",
+       "id",
+       "data"
+    ],
+    "properties": {
+        "specversion": {
+            "type": "string",
+            "description": "Specifies the version of the CloudEvents specification"
+        },
+        "type": {
+            "type": "string",
+            "description": "Describe the type of event"
+        },
+        "subject": {
+            "type": "string"
+        },
+        "source": {
+            "type": "string",
+            "description": "Specifies the Event Source"
+        },
+        "id": {
+            "type": "string",
+            "description": "The unique event identifier"
+        },
+        "time": {
+            "type": "string",
+            "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+            "description": "The timestamp of when the occurrence happened"
+        },
+        "correlationid": {
+            "type": "string",
+            "description": "UUID Message id of the event which caused this event"
+        },
+        "serviceid": {
+            "type": "string",
+            "description": "Additional information about the client application"
+        },
+        "channelid": {
+            "type": "string",
+            "description": "Optional identifier applicable for channel requests"
+        },
+        "organizationid": {
+            "type": "string"
+        },
+        "tenantid": {
+            "type": "string"
+        },
+        "businesskey": {
+            "type": "string"
+        },
+        "sequenceno": {
+            "type": "integer"
+        },      
+        "authorization": {
+            "type": "string"
+        },
+        "customfilterid": {
+            "type": "string"
+        },
+        "operationinstanceid": {
+            "type": "string"
+        },
+        "sequenceinstanceid": {
+            "type": "string"
+        },
+        "priority": {
+            "type": "integer"
+        },
+        "data": {
+            "type": "object",
+            "id": "urn:jsonschema:creditLimitsRestoreLimitSubAllocationLimitSubAllocationRestored",
+            "properties": { 
+                "limitId": {
+                  "type": "string",
+                  "description": "The identifier of credit limit"
+                },
+                "companyCode": {
+                  "type": "string",
+                  "description": "The identifier of the underlying Entity/Company/Branch."
+                },
+                "limitCurrency": {
+                  "type": "string",
+                  "description": "Currency in which the credit limit is granted"
+                },
+                "expiryDate": {
+                  "type": "string",
+                  "description": "Indicates the date on which the arrangement, offer or privilege expires"
+                },
+                "productLevel": {
+                  "type": "string",
+                  "description": "Indicates the type of limit to be created in product hierarchy structure."
+                },
+                "customerIds": {
+                    "type": "array",
+                    "description": "Identifier of the customer",
+                    "items": { 
+                       "id": "urn:jsonschema:CustomerIds",
+                        "properties": {
+                            "customerId": {
+                              "type": "string",
+                              "description": "Identifier of the customer"
+                            }
+                        }
+                    }
+                },
+                "limitProduct": {
+                  "type": "string",
+                  "description": "Identifier of the credit limit product"
+                },
+                "serialNumber": {
+                  "type": "string",
+                  "description": "A sequence reference for the limit, which when used together with other fields such as Liability Number and/or Limit Reference, provides a unique identifier for a credit line"
+                },
+                "approvedAmount": {
+                  "type": "string",
+                  "description": "Indicates the amount approved or authorized by the Credit Committee."
+                },
+                "limitDetails": {
+                    "type": "array",
+                    "description": "Contains the limit details such as tenor, advised amount for the tenor and availability of tenor for utilisation.",
+                    "items": { 
+                       "id": "urn:jsonschema:LimitTenorDetails",
+                        "properties": {
+                            "tenor": {
+                              "type": "string",
+                              "description": "Indicates time sub-divisions of a limit, each of which is available for a different maturity period of contracts associated with the limit"
+                            },
+                            "tenorApprovedAmount": {
+                              "type": "string",
+                              "description": "Indicates the amount approved or authorized by the Credit Committee for the associated time band"
+                            },
+                            "tenorAdvisedAmount": {
+                              "type": "string",
+                              "description": "Indicates the amount made to be available for utilisation with the associated time band"
+                            },
+                            "tenorAvailableMarker": {
+                              "type": "string",
+                              "description": "Indicates whether the associated tenor and amount is available for utilisation."
+                            },
+                            "onlineLimit": {
+                              "type": "string",
+                              "description": "The Limit amount that is actually available for use.The system limit checks are performed against the online limit"
+                            },
+                            "commitmentBalance": {
+                              "type": "string",
+                              "description": "Indicates the total amount which will be lent or deposited for the term"
+                            },
+                            "outstandingAmount": {
+                              "type": "string",
+                              "description": "Contains the aggregate outstanding principal amount thereof after giving effect to any borrowings and prepayments or repayments of Committed Loans"
+                            },
+                            "availableAmount": {
+                              "type": "string",
+                              "description": "The credit limit available to the customer for use"
+                            },
+                            "subAllocationGiven": {
+                              "type": "string",
+                              "description": "Indicates the total sub allocation amount provided by the limit"
+                            },
+                            "subAllocationGivenDetails": {
+                                "type": "array",
+                                "description": "Contains sub allocation given details such as sub allocation given date, sub allocation given currency and sub allocation given amount",
+                                "items": { 
+                                   "id": "urn:jsonschema:SubAllocationGivenDetails",
+                                    "properties": {
+                                        "subAllocationGivenId": {
+                                          "type": "string",
+                                          "description": "Identifies the sub-allocation given to another Limit"
+                                        },
+                                        "subAllocationGivenDate": {
+                                          "type": "string",
+                                          "description": "Indicates the date when sub allocation has been provided by the limit"
+                                        },
+                                        "subAllocationGivenCurrency": {
+                                          "type": "string",
+                                          "description": "Indicates the currency in which the sub allocation amount is provided by the limit. This is the 3-letter ISO 4217 code of the currency."
+                                        },
+                                        "subAllocationGivenAmount": {
+                                          "type": "string",
+                                          "description": "Indicates the sub allocation amount provided under the specific currency by the limit"
+                                        },
+                                        "subAllocationGivenExpiry": {
+                                          "type": "string",
+                                          "description": "Specifies the expiry date of the sub-allocation given to another Limit"
+                                        }
+                                    }
+                                }
+                            },
+                            "subAllocationTaken": {
+                              "type": "string",
+                              "description": "Indicates the total sub allocation amount received by the limit"
+                            },
+                            "subAllocationTakenDetails": {
+                                "type": "array",
+                                "description": "Contains sub allocation taken details such as sub allocation taken date, sub allocation taken currency and sub allocation taken amount",
+                                "items": { 
+                                   "id": "urn:jsonschema:SubAllocationTakenDetails",
+                                    "properties": {
+                                        "subAllocationTakenId": {
+                                          "type": "string",
+                                          "description": "Identifies the sub-allocation received or taken from another Limit"
+                                        },
+                                        "subAllocationTakenDate": {
+                                          "type": "string",
+                                          "description": "Indicates the date when sub allocation has been received by the limit"
+                                        },
+                                        "subAllocationTakenCurrency": {
+                                          "type": "string",
+                                          "description": "Indicates the currency in which the sub allocation amount is received by the limit. This is the 3-letter ISO 4217 code of the currency."
+                                        },
+                                        "subAllocationTakenAmount": {
+                                          "type": "string",
+                                          "description": "Indicates the sub allocation amount received under the specific currency by the limit"
+                                        },
+                                        "subAllocationTakenExpiry": {
+                                          "type": "string",
+                                          "description": "Specifies the expiry date of the sub-allocation received or taken from another Limit"
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "numberOfSubAllocation": {
+                  "type": "string",
+                  "description": "Indicates the total number of sub allocations made with the limit."
+                },
+                "bufferLimit": {
+                  "type": "string",
+                  "description": "Indicates whether a credit limit is a buffer limit or not. Possible values are YES, NO, NULL"
+                },
+                "systemId": {
+                  "type": "string",
+                  "description": "System ID of the originating transaction"
+                },
+                "sourceSystemDate": {
+                  "type": "string",
+                  "description": "Indicates the date on which transaction is created in the current backend system."
+                },
+                "sourceSystem": {
+                  "type": "string",
+                  "description": "Specifies an alternative short name to refer the current backend system"
+                }
+            }
+        }
+    }
+}

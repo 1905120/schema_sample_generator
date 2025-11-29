@@ -1,0 +1,700 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:SCMX-SETR013",
+  "type": "object",
+  "eventName": "SCMX-SETR013",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "CreationDateTime": {
+      "type": "string",
+      "description": ""
+    },
+    "MasterReference": {
+      "type": "string",
+      "description": ""
+    },
+    "OrderDateTime": {
+      "type": "string",
+      "description": ""
+    },
+    "RedLegOrderIdList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:RedLegOrderIdList",
+      "eventName": "RedLegOrderIdList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "RedLegOrderId": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:RedLegOrderId",
+          "eventName": "RedLegOrderId",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "RedLegOrderId": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "RedFinInstrmIdList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:RedFinInstrmIdList",
+      "eventName": "RedFinInstrmIdList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "RedFinInstrmId": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:RedFinInstrmId",
+          "eventName": "RedFinInstrmId",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "RedFinInstrmId": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "RedFinInstrmValList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:RedFinInstrmValList",
+      "eventName": "RedFinInstrmValList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "RedFinInstrmVal": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:RedFinInstrmVal",
+          "eventName": "RedFinInstrmVal",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "RedFinInstrmVal": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "RedUnitsNbList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:RedUnitsNbList",
+      "eventName": "RedUnitsNbList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "RedUnitsNb": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:RedUnitsNb",
+          "eventName": "RedUnitsNb",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "RedUnitsNb": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "RedPctgOfTtlSbcptList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:RedPctgOfTtlSbcptList",
+      "eventName": "RedPctgOfTtlSbcptList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "RedPctgOfTtlSbcpt": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:RedPctgOfTtlSbcpt",
+          "eventName": "RedPctgOfTtlSbcpt",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "RedPctgOfTtlSbcpt": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "RedNetAmtList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:RedNetAmtList",
+      "eventName": "RedNetAmtList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "RedNetAmt": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:RedNetAmt",
+          "eventName": "RedNetAmt",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "RedNetAmt": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "RedGrssAmtList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:RedGrssAmtList",
+      "eventName": "RedGrssAmtList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "RedGrssAmt": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:RedGrssAmt",
+          "eventName": "RedGrssAmt",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "RedGrssAmt": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "RedHldgsRedRateList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:RedHldgsRedRateList",
+      "eventName": "RedHldgsRedRateList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "RedHldgsRedRate": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:RedHldgsRedRate",
+          "eventName": "RedHldgsRedRate",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "RedHldgsRedRate": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "RedPhysDlvryIndList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:RedPhysDlvryIndList",
+      "eventName": "RedPhysDlvryIndList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "RedPhysDlvryInd": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:RedPhysDlvryInd",
+          "eventName": "RedPhysDlvryInd",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "RedPhysDlvryInd": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "SbcpLegOrderIdList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:SbcpLegOrderIdList",
+      "eventName": "SbcpLegOrderIdList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "SbcpLegOrderId": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:SbcpLegOrderId",
+          "eventName": "SbcpLegOrderId",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "SbcpLegOrderId": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "SbcpFinInstmIdList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:SbcpFinInstmIdList",
+      "eventName": "SbcpFinInstmIdList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "SbcpFinInstmId": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:SbcpFinInstmId",
+          "eventName": "SbcpFinInstmId",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "SbcpFinInstmId": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "SbcpFinInstrmValList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:SbcpFinInstrmValList",
+      "eventName": "SbcpFinInstrmValList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "SbcpFinInstrmVal": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:SbcpFinInstrmVal",
+          "eventName": "SbcpFinInstrmVal",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "SbcpFinInstrmVal": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "SbcpUnitsNbList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:SbcpUnitsNbList",
+      "eventName": "SbcpUnitsNbList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "SbcpUnitsNb": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:SbcpUnitsNb",
+          "eventName": "SbcpUnitsNb",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "SbcpUnitsNb": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "SbcpPctgOfTtlRedList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:SbcpPctgOfTtlRedList",
+      "eventName": "SbcpPctgOfTtlRedList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "SbcpPctgOfTtlRed": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:SbcpPctgOfTtlRed",
+          "eventName": "SbcpPctgOfTtlRed",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "SbcpPctgOfTtlRed": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "SbcpNetAmtList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:SbcpNetAmtList",
+      "eventName": "SbcpNetAmtList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "SbcpNetAmt": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:SbcpNetAmt",
+          "eventName": "SbcpNetAmt",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "SbcpNetAmt": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "SbcpGrssAmtList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:SbcpGrssAmtList",
+      "eventName": "SbcpGrssAmtList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "SbcpGrssAmt": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:SbcpGrssAmt",
+          "eventName": "SbcpGrssAmt",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "SbcpGrssAmt": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "SbcpPhysDlvryIndList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:SbcpPhysDlvryIndList",
+      "eventName": "SbcpPhysDlvryIndList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "SbcpPhysDlvryInd": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:SbcpPhysDlvryInd",
+          "eventName": "SbcpPhysDlvryInd",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "SbcpPhysDlvryInd": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "SbcpIncmPrefList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:SbcpIncmPrefList",
+      "eventName": "SbcpIncmPrefList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "SbcpIncmPref": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:SbcpIncmPref",
+          "eventName": "SbcpIncmPref",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "SbcpIncmPref": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "RedIncmPrefList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:RedIncmPrefList",
+      "eventName": "RedIncmPrefList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "RedIncmPref": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:RedIncmPref",
+          "eventName": "RedIncmPref",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "RedIncmPref": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "carrierAddrNoList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:carrierAddrNoList",
+      "eventName": "carrierAddrNoList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "carrierAddrNo": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:carrierAddrNo",
+          "eventName": "carrierAddrNo",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "carrierAddrNo": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "toAddressList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:toAddressList",
+      "eventName": "toAddressList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "toAddress": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:toAddress",
+          "eventName": "toAddress",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "toAddress": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "fromAddressList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:fromAddressList",
+      "eventName": "fromAddressList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "fromAddress": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:fromAddress",
+          "eventName": "fromAddress",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "fromAddress": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "bankDateList": {
+      "type": "string",
+      "description": ""
+    },
+    "copyNumberList": {
+      "type": "string",
+      "description": ""
+    }
+  }
+}

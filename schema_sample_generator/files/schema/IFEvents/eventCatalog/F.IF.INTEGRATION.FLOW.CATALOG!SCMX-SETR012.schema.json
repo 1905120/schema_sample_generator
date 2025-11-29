@@ -1,0 +1,460 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:SCMX-SETR012",
+  "type": "object",
+  "eventName": "SCMX-SETR012",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "MessageId": {
+      "type": "string",
+      "description": ""
+    },
+    "CrtionDtTm": {
+      "type": "string",
+      "description": ""
+    },
+    "Reference": {
+      "type": "string",
+      "description": ""
+    },
+    "AccountId": {
+      "type": "string",
+      "description": ""
+    },
+    "BicNo": {
+      "type": "string",
+      "description": ""
+    },
+    "OrderReference": {
+      "type": "string",
+      "description": ""
+    },
+    "DealReference": {
+      "type": "string",
+      "description": ""
+    },
+    "SubcpInstrument": {
+      "type": "string",
+      "description": ""
+    },
+    "SubscpInstrName": {
+      "type": "string",
+      "description": ""
+    },
+    "TradeQty": {
+      "type": "string",
+      "description": ""
+    },
+    "SubscpNetAmt": {
+      "type": "string",
+      "description": ""
+    },
+    "SubscpGrssAmt": {
+      "type": "string",
+      "description": ""
+    },
+    "TradeDate": {
+      "type": "string",
+      "description": ""
+    },
+    "CumDividend": {
+      "type": "string",
+      "description": ""
+    },
+    "PriceAmt": {
+      "type": "string",
+      "description": ""
+    },
+    "SettAmount": {
+      "type": "string",
+      "description": ""
+    },
+    "CashSettDate": {
+      "type": "string",
+      "description": ""
+    },
+    "SettMethod": {
+      "type": "string",
+      "description": ""
+    },
+    "PrtlyExInd": {
+      "type": "string",
+      "description": ""
+    },
+    "CumDividendInd": {
+      "type": "string",
+      "description": ""
+    },
+    "TotTrdAmt": {
+      "type": "string",
+      "description": ""
+    },
+    "TotFrAmt": {
+      "type": "string",
+      "description": ""
+    },
+    "TrdUnitCcy": {
+      "type": "string",
+      "description": ""
+    },
+    "TrdQtdCcy": {
+      "type": "string",
+      "description": ""
+    },
+    "TrdExchRate": {
+      "type": "string",
+      "description": ""
+    },
+    "IncomePreference": {
+      "type": "string",
+      "description": ""
+    },
+    "SettDate": {
+      "type": "string",
+      "description": ""
+    },
+    "SettBicNo": {
+      "type": "string",
+      "description": ""
+    },
+    "DelivAgentBic": {
+      "type": "string",
+      "description": ""
+    },
+    "CustAcct": {
+      "type": "string",
+      "description": ""
+    },
+    "PhyDelivInd": {
+      "type": "string",
+      "description": ""
+    },
+    "ReqdSettCcy": {
+      "type": "string",
+      "description": ""
+    },
+    "ReqdnavCcy": {
+      "type": "string",
+      "description": ""
+    },
+    "IbanAcct": {
+      "type": "string",
+      "description": ""
+    },
+    "TtlFees": {
+      "type": "string",
+      "description": ""
+    },
+    "TaxIncmPerDvd": {
+      "type": "string",
+      "description": ""
+    },
+    "TaxCptlGn": {
+      "type": "string",
+      "description": ""
+    },
+    "TaxDvdSts": {
+      "type": "string",
+      "description": ""
+    },
+    "IndvTaxCode": {
+      "type": "string",
+      "description": ""
+    },
+    "ExmptnInd": {
+      "type": "string",
+      "description": ""
+    },
+    "FeeCodeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:FeeCodeList",
+      "eventName": "FeeCodeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "FeeCode": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:FeeCode",
+          "eventName": "FeeCode",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "FeeCode": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "FeeAppldAmtList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:FeeAppldAmtList",
+      "eventName": "FeeAppldAmtList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "FeeAppldAmt": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:FeeAppldAmt",
+          "eventName": "FeeAppldAmt",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "FeeAppldAmt": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "InfIndList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:InfIndList",
+      "eventName": "InfIndList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "InfInd": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:InfInd",
+          "eventName": "InfInd",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "InfInd": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "TaxCodeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:TaxCodeList",
+      "eventName": "TaxCodeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "TaxCode": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:TaxCode",
+          "eventName": "TaxCode",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "TaxCode": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "TaxAppldAmtList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:TaxAppldAmtList",
+      "eventName": "TaxAppldAmtList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "TaxAppldAmt": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:TaxAppldAmt",
+          "eventName": "TaxAppldAmt",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "TaxAppldAmt": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "adviceIndexList": {
+      "type": "string",
+      "description": ""
+    },
+    "carrierAddrNoList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:carrierAddrNoList",
+      "eventName": "carrierAddrNoList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "carrierAddrNo": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:carrierAddrNo",
+          "eventName": "carrierAddrNo",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "carrierAddrNo": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "toAddressList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:toAddressList",
+      "eventName": "toAddressList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "toAddress": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:toAddress",
+          "eventName": "toAddress",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "toAddress": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "fromAddressList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:fromAddressList",
+      "eventName": "fromAddressList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "fromAddress": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:fromAddress",
+          "eventName": "fromAddress",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "fromAddress": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "bankDateList": {
+      "type": "string",
+      "description": ""
+    },
+    "copyNumberList": {
+      "type": "string",
+      "description": ""
+    }
+  }
+}

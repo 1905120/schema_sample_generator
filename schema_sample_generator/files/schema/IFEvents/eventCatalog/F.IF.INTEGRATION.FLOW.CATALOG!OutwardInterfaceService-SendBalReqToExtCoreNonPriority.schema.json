@@ -1,0 +1,5424 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:OutwardInterfaceService-SendBalReqToExtCoreNonPriority",
+  "type": "object",
+  "eventName": "OutwardInterfaceService-SendBalReqToExtCoreNonPriority",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "iportransaction": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:iportransaction",
+      "eventName": "iportransaction",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "companyID": {
+            "type": "string",
+            "description": ""
+          },
+          "fTNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "statusCode": {
+            "type": "string",
+            "description": ""
+          },
+          "parentFTNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "paymentDirection": {
+            "type": "string",
+            "description": ""
+          },
+          "cTRBTRIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "ownAccountIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "intraCompanyPayment": {
+            "type": "string",
+            "description": ""
+          },
+          "statusDateTime": {
+            "type": "string",
+            "description": ""
+          },
+          "specificWeightCode": {
+            "type": "string",
+            "description": ""
+          },
+          "weightCode": {
+            "type": "string",
+            "description": ""
+          },
+          "lightWeightProductID": {
+            "type": "string",
+            "description": ""
+          },
+          "heavyWeightProductID": {
+            "type": "string",
+            "description": ""
+          },
+          "messagePriority": {
+            "type": "string",
+            "description": ""
+          },
+          "domesticInternational": {
+            "type": "string",
+            "description": ""
+          },
+          "messageFormat": {
+            "type": "string",
+            "description": ""
+          },
+          "priorityCode": {
+            "type": "string",
+            "description": ""
+          },
+          "transactionReferenceIncoming": {
+            "type": "string",
+            "description": ""
+          },
+          "companyRegion": {
+            "type": "string",
+            "description": ""
+          },
+          "senderAddress": {
+            "type": "string",
+            "description": ""
+          },
+          "receiverAddress": {
+            "type": "string",
+            "description": ""
+          },
+          "sendersReferenceIncoming": {
+            "type": "string",
+            "description": ""
+          },
+          "sendersReferenceOutgoing": {
+            "type": "string",
+            "description": ""
+          },
+          "fXDealReference": {
+            "type": "string",
+            "description": ""
+          },
+          "customerSpecifiedReference": {
+            "type": "string",
+            "description": ""
+          },
+          "bankOperationCode": {
+            "type": "string",
+            "description": ""
+          },
+          "transactionTypeCode": {
+            "type": "string",
+            "description": ""
+          },
+          "debitMainAccountCompanyID": {
+            "type": "string",
+            "description": ""
+          },
+          "debitMainAccount": {
+            "type": "string",
+            "description": ""
+          },
+          "debitMainAccountCurrencyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "debitPartyLine1": {
+            "type": "string",
+            "description": ""
+          },
+          "debitPartyLine2": {
+            "type": "string",
+            "description": ""
+          },
+          "debitPartyLine3": {
+            "type": "string",
+            "description": ""
+          },
+          "debitPartyLine4": {
+            "type": "string",
+            "description": ""
+          },
+          "debitMainAccountCompIDOrg": {
+            "type": "string",
+            "description": ""
+          },
+          "debitMainAccountOriginal": {
+            "type": "string",
+            "description": ""
+          },
+          "debitMainAccountCcyCodeOrg": {
+            "type": "string",
+            "description": ""
+          },
+          "debitMainAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "debitMainAmountHome": {
+            "type": "string",
+            "description": ""
+          },
+          "debitExchangeRate": {
+            "type": "string",
+            "description": ""
+          },
+          "debitCurrencyPair": {
+            "type": "string",
+            "description": ""
+          },
+          "debitChargeExchangeRate": {
+            "type": "string",
+            "description": ""
+          },
+          "creditTreasuryRate": {
+            "type": "string",
+            "description": ""
+          },
+          "debitChargeAccountCompanyID": {
+            "type": "string",
+            "description": ""
+          },
+          "debitChargeAccount": {
+            "type": "string",
+            "description": ""
+          },
+          "debitChargeAccountCurrencyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "debitChargeAccountImposedFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "debitChargeImposedFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "debitChargeCurrencyPair": {
+            "type": "string",
+            "description": ""
+          },
+          "percentageVATDebitChargeAmnt": {
+            "type": "string",
+            "description": ""
+          },
+          "debitVATOnMainIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "percentageVATDebitMainAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "debitVATOnChargeIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "debitSideRepairFee": {
+            "type": "string",
+            "description": ""
+          },
+          "debitClientID": {
+            "type": "string",
+            "description": ""
+          },
+          "debitBusinessLine": {
+            "type": "string",
+            "description": ""
+          },
+          "creditMainAccountCompanyID": {
+            "type": "string",
+            "description": ""
+          },
+          "creditMainAccount": {
+            "type": "string",
+            "description": ""
+          },
+          "creditMainAccountImposedFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "creditMainAccountCurrencyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "creditPartyLine1": {
+            "type": "string",
+            "description": ""
+          },
+          "creditPartyLine2": {
+            "type": "string",
+            "description": ""
+          },
+          "creditPartyLine3": {
+            "type": "string",
+            "description": ""
+          },
+          "creditPartyLine4": {
+            "type": "string",
+            "description": ""
+          },
+          "creditMainAccountCompIDOrg": {
+            "type": "string",
+            "description": ""
+          },
+          "creditMainAccountOriginal": {
+            "type": "string",
+            "description": ""
+          },
+          "creditMainAccountCcyCodeOrg": {
+            "type": "string",
+            "description": ""
+          },
+          "creditMainAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "creditMainAmountHome": {
+            "type": "string",
+            "description": ""
+          },
+          "creditExchangeRate": {
+            "type": "string",
+            "description": ""
+          },
+          "creditCurrencyPair": {
+            "type": "string",
+            "description": ""
+          },
+          "creditChargeExchangeRate": {
+            "type": "string",
+            "description": ""
+          },
+          "debitTreasuryRate": {
+            "type": "string",
+            "description": ""
+          },
+          "creditChargeAccountCompanyID": {
+            "type": "string",
+            "description": ""
+          },
+          "creditChargeAccount": {
+            "type": "string",
+            "description": ""
+          },
+          "creditChargeAccountCcyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "creditChargeAccountImposedFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "creditChargeImposedFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "creditChargeCurrencyPair": {
+            "type": "string",
+            "description": ""
+          },
+          "creditIBANIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "percentageVATCreditChargeAmnt": {
+            "type": "string",
+            "description": ""
+          },
+          "creditVATOnMainIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "percentageVATCreditMainAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "creditVATOnChargeIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "creditSideRepairFee": {
+            "type": "string",
+            "description": ""
+          },
+          "creditClientID": {
+            "type": "string",
+            "description": ""
+          },
+          "creditBusinessLine": {
+            "type": "string",
+            "description": ""
+          },
+          "finalCodeWord": {
+            "type": "string",
+            "description": ""
+          },
+          "authorisation": {
+            "type": "string",
+            "description": ""
+          },
+          "transactionAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "transactionCurrencyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "transactionAmountHome": {
+            "type": "string",
+            "description": ""
+          },
+          "homeCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "transactionAmountGLHome": {
+            "type": "string",
+            "description": ""
+          },
+          "gLHomeCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "instructedCurrencyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "instructedAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "exchangeRate": {
+            "type": "string",
+            "description": ""
+          },
+          "outTransactionAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "outTransactionCurrencyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "detailsOfCharges": {
+            "type": "string",
+            "description": ""
+          },
+          "senderChargeAmount1": {
+            "type": "string",
+            "description": ""
+          },
+          "senderChargeCurrencyCode1": {
+            "type": "string",
+            "description": ""
+          },
+          "senderChargeAmount2": {
+            "type": "string",
+            "description": ""
+          },
+          "senderChargeCurrencyCode2": {
+            "type": "string",
+            "description": ""
+          },
+          "senderChargeAmount3": {
+            "type": "string",
+            "description": ""
+          },
+          "senderChargeCurrencyCode3": {
+            "type": "string",
+            "description": ""
+          },
+          "senderChargeAmount4": {
+            "type": "string",
+            "description": ""
+          },
+          "senderChargeCurrencyCode4": {
+            "type": "string",
+            "description": ""
+          },
+          "senderChargeAmount5": {
+            "type": "string",
+            "description": ""
+          },
+          "senderChargeCurrencyCode5": {
+            "type": "string",
+            "description": ""
+          },
+          "receiverChargeAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "receiverChargeCurrencyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "receiversChargeAmountOut": {
+            "type": "string",
+            "description": ""
+          },
+          "receiverChargeOutCurrencyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "receiversChargeImposedFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "requestedExecutionDate": {
+            "type": "string",
+            "description": ""
+          },
+          "debitValueDate": {
+            "type": "string",
+            "description": ""
+          },
+          "debitValueDateImposedFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "creditValueDate": {
+            "type": "string",
+            "description": ""
+          },
+          "creditValueDateImposedFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "intermediaryInstitutionImposed": {
+            "type": "string",
+            "description": ""
+          },
+          "instructionCodeImposedFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "businessLine": {
+            "type": "string",
+            "description": ""
+          },
+          "paymentProductCode": {
+            "type": "string",
+            "description": ""
+          },
+          "releaseTime": {
+            "type": "string",
+            "description": ""
+          },
+          "originatingSource": {
+            "type": "string",
+            "description": ""
+          },
+          "receivedSource": {
+            "type": "string",
+            "description": ""
+          },
+          "originatingChannel": {
+            "type": "string",
+            "description": ""
+          },
+          "sourceProduct": {
+            "type": "string",
+            "description": ""
+          },
+          "incomingMessageType": {
+            "type": "string",
+            "description": ""
+          },
+          "outputChannel": {
+            "type": "string",
+            "description": ""
+          },
+          "outgoingMessageType": {
+            "type": "string",
+            "description": ""
+          },
+          "pmtMsgSent": {
+            "type": "string",
+            "description": ""
+          },
+          "covMsgSent": {
+            "type": "string",
+            "description": ""
+          },
+          "batchIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "singleMultipleIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "settlementTransactionIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "numberOfChildren": {
+            "type": "string",
+            "description": ""
+          },
+          "childPaymentNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "batchReference": {
+            "type": "string",
+            "description": ""
+          },
+          "parentAccountCompanyID": {
+            "type": "string",
+            "description": ""
+          },
+          "parentAccount": {
+            "type": "string",
+            "description": ""
+          },
+          "parentAccountCcy": {
+            "type": "string",
+            "description": ""
+          },
+          "parentBusinessLine": {
+            "type": "string",
+            "description": ""
+          },
+          "parentClientID": {
+            "type": "string",
+            "description": ""
+          },
+          "parentResidency": {
+            "type": "string",
+            "description": ""
+          },
+          "serviceIdentifier": {
+            "type": "string",
+            "description": ""
+          },
+          "bankingPriority": {
+            "type": "string",
+            "description": ""
+          },
+          "messageUserReference": {
+            "type": "string",
+            "description": ""
+          },
+          "validationFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "debitMovementIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "creditMovementIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "fileReferenceIncoming": {
+            "type": "string",
+            "description": ""
+          },
+          "fileReferenceOutgoing": {
+            "type": "string",
+            "description": ""
+          },
+          "fileSendersReference": {
+            "type": "string",
+            "description": ""
+          },
+          "debitAuthorityIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "clearingNatureCode": {
+            "type": "string",
+            "description": ""
+          },
+          "clearingReturnCode": {
+            "type": "string",
+            "description": ""
+          },
+          "clearingTransactionType": {
+            "type": "string",
+            "description": ""
+          },
+          "reasonDescription": {
+            "type": "string",
+            "description": ""
+          },
+          "outputChannelImposedFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "chequeNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "chequeType": {
+            "type": "string",
+            "description": ""
+          },
+          "paymentSendDate": {
+            "type": "string",
+            "description": ""
+          },
+          "coverSendDate": {
+            "type": "string",
+            "description": ""
+          },
+          "coverFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "interestBaringDate": {
+            "type": "string",
+            "description": ""
+          },
+          "exposureDate": {
+            "type": "string",
+            "description": ""
+          },
+          "requestedCreditValueDate": {
+            "type": "string",
+            "description": ""
+          },
+          "debitFloatDays": {
+            "type": "string",
+            "description": ""
+          },
+          "creditFloatDays": {
+            "type": "string",
+            "description": ""
+          },
+          "cutOffTime": {
+            "type": "string",
+            "description": ""
+          },
+          "settlementShiftDays": {
+            "type": "string",
+            "description": ""
+          },
+          "fXShiftDays": {
+            "type": "string",
+            "description": ""
+          },
+          "cutOffShiftDays": {
+            "type": "string",
+            "description": ""
+          },
+          "creditFloatApplied": {
+            "type": "string",
+            "description": ""
+          },
+          "skipFeeFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "skipBalanceCheck": {
+            "type": "string",
+            "description": ""
+          },
+          "debitExchangeRateReference": {
+            "type": "string",
+            "description": ""
+          },
+          "creditExchangeRateReference": {
+            "type": "string",
+            "description": ""
+          },
+          "claimMethod": {
+            "type": "string",
+            "description": ""
+          },
+          "bundledClaim": {
+            "type": "string",
+            "description": ""
+          },
+          "associatedClaim": {
+            "type": "string",
+            "description": ""
+          },
+          "claimMsgSent": {
+            "type": "string",
+            "description": ""
+          },
+          "bankClaimsControlID": {
+            "type": "string",
+            "description": ""
+          },
+          "clientConditionProduct": {
+            "type": "string",
+            "description": ""
+          },
+          "routingProduct": {
+            "type": "string",
+            "description": ""
+          },
+          "imposeRoutingFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "feeProduct": {
+            "type": "string",
+            "description": ""
+          },
+          "postingProduct": {
+            "type": "string",
+            "description": ""
+          },
+          "ledgerProductCode": {
+            "type": "string",
+            "description": ""
+          },
+          "debitBookCode": {
+            "type": "string",
+            "description": ""
+          },
+          "creditBookCode": {
+            "type": "string",
+            "description": ""
+          },
+          "debitChargeBookCode": {
+            "type": "string",
+            "description": ""
+          },
+          "creditChargeBookCode": {
+            "type": "string",
+            "description": ""
+          },
+          "debitVATBookCode": {
+            "type": "string",
+            "description": ""
+          },
+          "creditVATBookCode": {
+            "type": "string",
+            "description": ""
+          },
+          "bookDate": {
+            "type": "string",
+            "description": ""
+          },
+          "pSDCompliantIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "eCCompliantIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "regulatoryReportingIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "mandateReference": {
+            "type": "string",
+            "description": ""
+          },
+          "sLAID": {
+            "type": "string",
+            "description": ""
+          },
+          "companyBIC": {
+            "type": "string",
+            "description": ""
+          },
+          "defaultClientID": {
+            "type": "string",
+            "description": ""
+          },
+          "companyCountryCode": {
+            "type": "string",
+            "description": ""
+          },
+          "defaultLanguageID": {
+            "type": "string",
+            "description": ""
+          },
+          "thresholdNonSTPAmt": {
+            "type": "string",
+            "description": ""
+          },
+          "thresholdAutoFXAmt": {
+            "type": "string",
+            "description": ""
+          },
+          "thresholdNonSTPIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "beneficiaryBICRepaired": {
+            "type": "string",
+            "description": ""
+          },
+          "include71GIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "processingDate": {
+            "type": "string",
+            "description": ""
+          },
+          "drStatementFormat": {
+            "type": "string",
+            "description": ""
+          },
+          "cRStatementFormat": {
+            "type": "string",
+            "description": ""
+          },
+          "debitFloat": {
+            "type": "string",
+            "description": ""
+          },
+          "creditFloat": {
+            "type": "string",
+            "description": ""
+          },
+          "fXTolerancePercentage": {
+            "type": "string",
+            "description": ""
+          },
+          "offsetTime": {
+            "type": "string",
+            "description": ""
+          },
+          "timeZone": {
+            "type": "string",
+            "description": ""
+          },
+          "feeCodewordFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "finalCodeWordText": {
+            "type": "string",
+            "description": ""
+          },
+          "dealerDeskEnabled": {
+            "type": "string",
+            "description": ""
+          },
+          "orderingPartyTagOption": {
+            "type": "string",
+            "description": ""
+          },
+          "debitMainAccountImposedFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "debitExchangeRateImposedFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "orderingPartyResidency": {
+            "type": "string",
+            "description": ""
+          },
+          "orderingPartyResidencyFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "orderingPartyResidImpFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "orderingPartyIBANCountry": {
+            "type": "string",
+            "description": ""
+          },
+          "creditExchangeRateImposedFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "beneficiaryPartyResidency": {
+            "type": "string",
+            "description": ""
+          },
+          "beneficiaryPartyResidencyFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "beneficiaryPartyResidImpFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "beneficiaryPartyIBANCountry": {
+            "type": "string",
+            "description": ""
+          },
+          "sTPEntryPoint": {
+            "type": "string",
+            "description": ""
+          },
+          "dBTBankConditionsFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "cDTBankConditionsFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "repairFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "aSAPALAP": {
+            "type": "string",
+            "description": ""
+          },
+          "riskFilterAuthorized": {
+            "type": "string",
+            "description": ""
+          },
+          "alternativeForCutoff": {
+            "type": "string",
+            "description": ""
+          },
+          "additionalInformation": {
+            "type": "string",
+            "description": ""
+          },
+          "mapIBANIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "bICIBANCheck": {
+            "type": "string",
+            "description": ""
+          },
+          "settlementId": {
+            "type": "string",
+            "description": ""
+          },
+          "reverseMappingIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "processingDateImposedFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "reservationAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "reservationDebitAccCompanyID": {
+            "type": "string",
+            "description": ""
+          },
+          "reservationDebitAccount": {
+            "type": "string",
+            "description": ""
+          },
+          "reservationDebitAccCurrCode": {
+            "type": "string",
+            "description": ""
+          },
+          "reservationReqDate": {
+            "type": "string",
+            "description": ""
+          },
+          "reservationKey": {
+            "type": "string",
+            "description": ""
+          },
+          "preAuthorizationKey": {
+            "type": "string",
+            "description": ""
+          },
+          "transactionAmountImposedFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "balanceCheckStatFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "skipBoundaryCheck": {
+            "type": "string",
+            "description": ""
+          },
+          "cancelFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "cancelDescription": {
+            "type": "string",
+            "description": ""
+          },
+          "rejectFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "rejectDescription": {
+            "type": "string",
+            "description": ""
+          },
+          "returnTrigger": {
+            "type": "string",
+            "description": ""
+          },
+          "rACPaymentOrder": {
+            "type": "string",
+            "description": ""
+          },
+          "rSCPaymentOrder": {
+            "type": "string",
+            "description": ""
+          },
+          "entryUserID": {
+            "type": "string",
+            "description": ""
+          },
+          "entryDateTime": {
+            "type": "string",
+            "description": ""
+          },
+          "nationalId": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "iportransactionadditional": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:iportransactionadditional",
+      "eventName": "iportransactionadditional",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "approvedDateTime": {
+            "type": "string",
+            "description": ""
+          },
+          "authPrincipleIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "approverUserID1": {
+            "type": "string",
+            "description": ""
+          },
+          "approverUserID2": {
+            "type": "string",
+            "description": ""
+          },
+          "statusDate": {
+            "type": "string",
+            "description": ""
+          },
+          "mediumWeightProductID": {
+            "type": "string",
+            "description": ""
+          },
+          "filterProduct": {
+            "type": "string",
+            "description": ""
+          },
+          "debitCustomerSpread": {
+            "type": "string",
+            "description": ""
+          },
+          "debitCustSpreadImposedFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "debitTreasuryRateImposedFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "creditCustomerSpread": {
+            "type": "string",
+            "description": ""
+          },
+          "creditCustSpreadImposedFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "creditTreasuryRateImposedFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "treasuryRateSTP": {
+            "type": "string",
+            "description": ""
+          },
+          "endToEndReference": {
+            "type": "string",
+            "description": ""
+          },
+          "bulkSendersReference": {
+            "type": "string",
+            "description": ""
+          },
+          "forwardEntryFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "authFlagForSTPPayment": {
+            "type": "string",
+            "description": ""
+          },
+          "postingMainAmountDebit": {
+            "type": "string",
+            "description": ""
+          },
+          "postingMainAmountDebitLCY": {
+            "type": "string",
+            "description": ""
+          },
+          "postingMainAmountCredit": {
+            "type": "string",
+            "description": ""
+          },
+          "postingMainAmountCreditLCY": {
+            "type": "string",
+            "description": ""
+          },
+          "postingChargeAmountDebit": {
+            "type": "string",
+            "description": ""
+          },
+          "postingChargeAmountDebitLCY": {
+            "type": "string",
+            "description": ""
+          },
+          "postingChargeAmountCredit": {
+            "type": "string",
+            "description": ""
+          },
+          "postingChargeAmountCreditLCY": {
+            "type": "string",
+            "description": ""
+          },
+          "requestedCollectionDate": {
+            "type": "string",
+            "description": ""
+          },
+          "postingVATAmountDebit": {
+            "type": "string",
+            "description": ""
+          },
+          "postingVATAmountDebitLCY": {
+            "type": "string",
+            "description": ""
+          },
+          "postingVATAmountCredit": {
+            "type": "string",
+            "description": ""
+          },
+          "postingVATAmountCreditLCY": {
+            "type": "string",
+            "description": ""
+          },
+          "bulkReferenceOutgoing": {
+            "type": "string",
+            "description": ""
+          },
+          "currencyMarket": {
+            "type": "string",
+            "description": ""
+          },
+          "batchACKIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "extendedFields": {
+            "type": "string",
+            "description": ""
+          },
+          "bulkReferenceIncoming": {
+            "type": "string",
+            "description": ""
+          },
+          "bulkNatureCode": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "iporsupplementaryinfo": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:iporsupplementaryinfo",
+      "eventName": "iporsupplementaryinfo",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "porIdMainOrChargeAccountType": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdAccountCompanyId": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdAccountNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdAccountCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdAccountType": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdAccountStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdDbtPostRestrictionCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdDbtPostRestrictionDesc": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdCdtPostRestrictionCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdCdtPostRestrictionDesc": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdCustomerId": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdCustomerName": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdCustomerAddress": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdCustomerPostalCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdCustomerCountryCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdCustomerResidency": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdCustomerLanguageId": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdBusinessLine": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdSectorCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdAccountOfficer": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdRelatedIban": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdBookCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdErrorCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdCustomerPhoneNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdCustomerEmailId": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdIdentifierCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdOtherRestrictionTypeDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:porIdOtherRestrictionTypeDetails",
+            "eventName": "porIdOtherRestrictionTypeDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "porIdOtherRestrictionType": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "porIdOtherRestrictionDescDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:porIdOtherRestrictionDescDetails",
+            "eventName": "porIdOtherRestrictionDescDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "porIdOtherRestrictionDesc": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "porIdCategoryCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdAccountValidationDate": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdAccountDdaSystem": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReserved1": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReserved2": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReserved3": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReserved4": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReserved5": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdAdditionalInformationCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdAddInfTypeLineSeqDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:porIdAddInfTypeLineSeqDetails",
+            "eventName": "porIdAddInfTypeLineSeqDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "porIdAddInfTypeLineSeq": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "porIdAdditionalInfTagDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:porIdAdditionalInfTagDetails",
+            "eventName": "porIdAdditionalInfTagDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "porIdAdditionalInfTag": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "porIdAdditionalInfLineDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:porIdAdditionalInfLineDetails",
+            "eventName": "porIdAdditionalInfLineDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "porIdAdditionalInfLine": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "porIdReserved6": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReserved7": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReserved8": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReserved9": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReserved10": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdCoverInformationCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdCoverInfTag": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdCoverInfFreeLineDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:porIdCoverInfFreeLineDetails",
+            "eventName": "porIdCoverInfFreeLineDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "porIdCoverInfFreeLine": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "porIdReserved11": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReserved12": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReserved13": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReserved14": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReserved15": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdPiInformationcode": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdPiInfTypeLineSeqDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:porIdPiInfTypeLineSeqDetails",
+            "eventName": "porIdPiInfTypeLineSeqDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "porIdPiInfTypeLineSeq": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "porIdPiInformationTagDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:porIdPiInformationTagDetails",
+            "eventName": "porIdPiInformationTagDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "porIdPiInformationTag": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "porIdPiInstructionCodeDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:porIdPiInstructionCodeDetails",
+            "eventName": "porIdPiInstructionCodeDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "porIdPiInstructionCode": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "porIdPiCountryCodeDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:porIdPiCountryCodeDetails",
+            "eventName": "porIdPiCountryCodeDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "porIdPiCountryCode": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "porIdPiInformationLineDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:porIdPiInformationLineDetails",
+            "eventName": "porIdPiInformationLineDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "porIdPiInformationLine": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "porIdOutboundCwAppFlagDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:porIdOutboundCwAppFlagDetails",
+            "eventName": "porIdOutboundCwAppFlagDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "porIdOutboundCwAppFlag": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "porIdReserved16": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReserved17": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReserved18": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReserved19": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReserved20": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdPoInstructionCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdPoInfTypeLineSequence": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdPoCountryCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdPoInformationLine": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdPoInformationCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReserved21": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReserved22": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReserved23": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReserved24": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReserved25": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdPartyType": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdPartyRole": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdRoleIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdInformationTag": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdNationalId": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdPartyIdentifierCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdPartyAccountLine": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdPartyFreeLine": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdDirectPaymentFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdName": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdCountry": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdAddressLine": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdOrgIdOtherId": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdOrgIdOtherSchCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdOrgIdOtherSchProp": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdOrgIdOtherIssuer": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdBirthDate": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdProvinceOfBirth": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdCityOfBirth": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdCountryOfBirth": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdPrvIdOtherId": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdPrvIdOtherSchCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdPrvIdOtherSchProp": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdPrvIdOtherIssuer": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdClearingSystemIdCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdClearingMemberId": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdContactNamePrefix": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdContactName": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdContactPhone": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReversedFrom": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdEntryIds": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReversalEntryids": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdBatchFeeHoldIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdSettlementType": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdClearingHoliday": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdRetRejOriginatedBy": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdAuthorisedMandate": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdMandateAutoRegistered": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdChgReservationAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdResDbtChgAccCmpId": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdResDbtChgAccount": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdResDbtChgAccCurrCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdChgReservationReqDate": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdChgReservationKey": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdRiskFilterConditionId": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdDebitInstructAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdManualRetRejFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReverseReturnTxnId": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReserveWithCharges": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdApprovalCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdRecallIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdDebitRetrieveAccDet": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdCreditRetrieveAccDet": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdAmountToBeReserved": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdDebitIbanAccNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdCrditIbanAccNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdBillingIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdServiceTypeIdentifier": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdOrderEntryId": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdReturnPaymentReference": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdSimulatedPaymentFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdIndicativeRate": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdEbDuplicateTypeId": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdPaymentMethod": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdInstAcceptDateTime": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdRepairReasonCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdClearingStatusMsgType": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdClearingInvestMsgType": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdInvestRetryTimeCount": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdBeneficiaryId": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdCompanyNcc": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdChequeStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdManuallyVerified": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdPreviewReferenceCov": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdPreviewReference210": {
+            "type": "string",
+            "description": ""
+          },
+          "porIdBeneficiaryPartyTagOption": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdLocalRef": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdLocFieldName": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdLocFieldValue": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdClearingSystemIdCd": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRateFixing": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRateFixingDate": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAcerRecordId": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAcerMatchedId": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdMatchStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdCancelMsgRef": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdPmtStatusMsgRef": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdReserved41": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdContactMobilePhone": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdContactFax": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdContactEmailAddr": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdContactOthr": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdOrgnlOrReturnId": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdMT210ReceivedAfterCutoff": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdSourceType": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdSenderLimitForCoverPymt": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdWaitForCoverPayment": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdCoverPaymentReceived": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdTxnStopResponse": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRequestType": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRecordKey": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdConsolidateRejects": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdInstrdAgtOthrId": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdBTRIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRegDebtorCreditorRpt": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRegAuthorityName": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRegAuthorityCtryCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRegRepType": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRegRepDate": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRegRepCountryCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRegRepCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRegRepCcy": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRegRepAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRegRepInformation": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdStandIn": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdCountryCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdCaseType": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdCaseId": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAliasType": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdReleaseOnSystemDate": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRecallStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRequestedExecutionTime": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdEMandateService": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRecallInitiationPossibility": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdReserved30": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdReserved31": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdReserved32": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdReserved33": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdReserved34": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdPartyAccSchCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdPartyAccSchIssuer": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdPartyAccTypeCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdPartyAccTypeProp": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdPartyAccCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdPartyAccName": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdPartyAccProxyTypeCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdPartyAccProxyTypeProp": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdPartyAccProxyId": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdClearingSystemIdProp": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdLei": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAddrDept": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAddrSubdept": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAddrStreetName": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAddrBldgNo": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAddrBldgName": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAddrBldgFloor": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAddrPostBox": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAddrRoom": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAddrPostCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAddrTownName": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAddrTownLocation": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAddrDistrict": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAddrCountrySubDiv": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdCountryOfResidence": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAccInfPostCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAccInfDistrictName": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRelRemInfRmtId": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRelRemInfRemLocMthd": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRelRemInfRemLocElctrcAddr": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRelRemInfRemLocAddrName": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRelRemInfRemLocAddrDep": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRelRemInfRemLocAddrSubDep": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRelRemInfRemLocAddrStreetName": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRelRemInfRemLocAddrBldgNo": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRelRemInfRemLocAddrBldgName": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRelRemInfRemLocAddrFloor": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRelRemInfRemLocAddrPostBox": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRelRemInfRemLocAddrRoom": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRelRemInfRemLocAddrPostCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRelRemInfRemLocAddrTownName": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRelRemInfRemLocAddrTownLocation": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRelRemInfRemLocAddrDistict": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRelRemInfRemLocAddrCountrySubDiv": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRelRemInfRemLocAddrCountry": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRelRemInfRemLocAddrAddLine": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdPartyCustomerId": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdClearingSystemReference": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdTimeOutActionRetryTimeCount": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdReversalIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAccInfDepartment": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAccInfSubDepartment": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAccInfStreetName": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAccInfBuildingFloor": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAccInfBuildingRoom": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAccInfTownName": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAccInfTownLocationName": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAccInfAddressLine": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdSystemGenerated": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdPartyAccountNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAddrTypeCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdRClearingSystemReference": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAccInfCountry": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdResponseDetails": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdMessageInterface": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdMessageContentName": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdMessageContent": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAddrTypeProp": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAddrTypePropIssuer": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdAddrTypePropSchname": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdContactEmailPurp": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdContactJobTitle": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdContactResponsibility": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdContactDepartment": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdContactChannelType": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdContactPrefMethod": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdFatfWtr2SkipFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdReservationType": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdReturnType": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdInSwitchDets": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdCustomerName1": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdCustomerAddress1": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdPrefCorrespondentID": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdCustomerGroupId": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdCancelCovrMsgRef": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdDeliveryReference": {
+            "type": "string",
+            "description": ""
+          },
+          "PorIdDateProduct": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "iporagreementadvice": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:iporagreementadvice",
+      "eventName": "iporagreementadvice",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "porpaSequenceNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaDebitCreditAdvice": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaAdviceNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaBcIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCtrBtrIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaDeliveryMethod": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaDeliveryInfLine": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaAttention": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaAdviceType": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCustomerStatusMsg": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaReserved1": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaReserved2": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaReserved3": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaReserved4": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaReserved5": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaDebitCreditIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaClientConditionsId": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaFxDiscount": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaPcLanguageId": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaPcStatementFormatName": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaBillingIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaChargePostingSeparately": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaChargePostingDetail": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaVatPrincipal": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaVatOnCharge": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaNonStpIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaFxNonStpIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaFxNonStpAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaPcChargeAccountCompId": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaPcChargeAccountNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaPcChargeAccountCurr": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaSpecialInstructions": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaLeadTime": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaAccountSubstitution": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaReleaseTime": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaFloatDays": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaThresholdAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaBatchAckNackIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaTranNackIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaBalanceCheckOnChgAct": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaInterimStatusIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaPcCustStatusMsgType": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaTaxId": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaTaxTypeId": {
+            "type": "string",
+            "description": ""
+          },
+          "PorpaCustStatusRptRjcts": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaReserved7": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaReserved8": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaReserved9": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaReserved10": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaSendingBank": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaDebitAccountLine": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaDebitPartyLine": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCreditorId": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaMandateReference": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaSignatureDate": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaElectronicSignature": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaAmendmentIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaOriginalMandateReference": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaOriginalCreditorName": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaOriginalCreditorId": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaOriginalCreditorSchProp": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaOriginalDebtorAccount": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaOriginalDebtorAgtBic": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaSequenceType": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaServiceLevelCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaOrgDebtorAcctOtherId": {
+            "type": "string",
+            "description": ""
+          },
+          "PorpaForwardedAcct": {
+            "type": "string",
+            "description": ""
+          },
+          "PorpaExtMandateId": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaReserved13": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaReserved14": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaReserved15": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaDbtCdtBankCondInd": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaBankConditionsId": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCtrNonStpIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaBtrNonStpIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaDebitInstruction": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCreditInstruction": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaWarehouseFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaWarehouseReleaseTime": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaChargeAccountCompanyId": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaChargeAccountNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaChargeAccountCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaLanguageId": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaStatementFormatName": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaFxSpread": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCustomerStatusMessageType": {
+            "type": "string",
+            "description": ""
+          },
+          "PorpaBcMt210MatchRequired": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaReserved17": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaReserved18": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaReserved19": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaReserved20": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaPostAdviceType": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCompanyId": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaReportIdentifierCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaAccountOfficer": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaOutputIdentifierCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaSystemDate": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaProcessingDate": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaTxnReference": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCustomerId": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCustomerName": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCustomerAddress": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCustomerPostalCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCustomerCountryCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaPaymentDirection": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaOutputChannel": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaOriginatingChannel": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCreditValueDate": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCreditPartyFreeLine": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCreditPartyAccountLine": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaDebitPartyFreeLine": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaDebitPartyAccountLine": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCreditPartyFreeLineBnk": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCdtPtyIdentifierCdBank": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCdtPtyAccountLineBank": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaAdditionalInfLine": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaDebitReference": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaTxnReferenceIncoming": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaDdCreditorName": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaDdCreditorAccountNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaDdCreditorSortCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaClearingNatureCodeDesc": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaDdMandateReference": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaTransactionCurrencyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaTransactionAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaDebitExchangeRate": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCreditExchangeRate": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaDebitMainAcCcyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaDebitMainAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaDebitValueDate": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCdtMainAcCurrencyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCreditMainAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaChargeAmountCurrencyDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:porpaChargeAmountCurrencyDetails",
+            "eventName": "porpaChargeAmountCurrencyDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "porpaChargeAmountCurrency": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "porpaChargeAmountDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:porpaChargeAmountDetails",
+            "eventName": "porpaChargeAmountDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "porpaChargeAmountCurrency": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "porpaFeeDescription": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaDbtChargeAccCcyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaDebitChargeAccount": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCdtChargeAccCcyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCreditChargeAccount": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaPaLanguageId": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaFinantialInstitutionName": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaDebitMainAccount": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCreditMainAccount": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaDebitCurrencyPair": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCreditCurrencyPair": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCalculateDebitAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaCalculateCreditAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaShortProductDescription": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaReversalIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaReserved21": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaReserved22": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaReserved23": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaReserved24": {
+            "type": "string",
+            "description": ""
+          },
+          "porpaReserved25": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "iporpostingandconfirmation": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:iporpostingandconfirmation",
+      "eventName": "iporpostingandconfirmation",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "PorPdChargePartyIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdFeeType": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdChargeSign": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdTypeOfCharge": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdFeeDescription": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdChargeAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdChargeAmountCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdChargeAmountLocalCcy": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdLocalCcyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdChargeAmountFeeCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdFeeCurrencyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdPlAccountCompany": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdPlAccountNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdPlAccountCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdParentChildIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdOutgoingOurChargeInd": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdClientChargesId": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdBankChargesId": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdTaxIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdTaxPercentageDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:PorPdTaxPercentageDetails",
+            "eventName": "PorPdTaxPercentageDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "PorPdTaxPercentage": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "PorPdAmountForTaxLocalCcyDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:PorPdAmountForTaxLocalCcyDetails",
+            "eventName": "PorPdAmountForTaxLocalCcyDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "PorPdAmountForTaxLocalCcy": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "PorPdAmountForTaxFeeCcyDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:PorPdAmountForTaxFeeCcyDetails",
+            "eventName": "PorPdAmountForTaxFeeCcyDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "PorPdAmountForTaxFeeCcy": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "PorPdTaxAmountDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:PorPdTaxAmountDetails",
+            "eventName": "PorPdTaxAmountDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "PorPdTaxAmount": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "PorPdTaxAmountLocalCcyDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:PorPdTaxAmountLocalCcyDetails",
+            "eventName": "PorPdTaxAmountLocalCcyDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "PorPdTaxAmountLocalCcy": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "PorPdTaxIDDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:PorPdTaxIDDetails",
+            "eventName": "PorPdTaxIDDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "PorPdTaxID": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "PorPdReserved2": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdReserved3": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdReserved4": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdReserved5": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdBookingDate": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdOurReference": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdLocalCurrencyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdPostingLineNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdStatementLineNumberDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:PorPdStatementLineNumberDetails",
+            "eventName": "PorPdStatementLineNumberDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "PorPdStatementLineNumber": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "PorPdStatementLineDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:PorPdStatementLineDetails",
+            "eventName": "PorPdStatementLineDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "PorPdStatementLine": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "PorPdLineContinuityFlagDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:PorPdLineContinuityFlagDetails",
+            "eventName": "PorPdLineContinuityFlagDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "PorPdLineContinuityFlag": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "PorPdReservationKey": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdAccountNumberCompanyId": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdAccountNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdAccountCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdPostingLineDbtCdtInd": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdPostingAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdPostingAmountCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdPostingAmountLocalCcy": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdValueDate": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdExposureDate": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdBookingCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdPostingTypeFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdAccountOwnerReference": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdSupplementaryDetails": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdDepartmentCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdCurrencyMarket": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdDealerDesk": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdClientId": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdBookCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdSwiftTxnTypeCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdReversalIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdReserved6": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdReserved7": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdReserved8": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdReserved9": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdReserved10": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdConfirmationType": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdAdviceNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdSequenceNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdEmailId": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdPhoneNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdAdviceType": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdDebitCreditAdvice": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdProductName": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdProcessingDate": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdOtherDeliveryDetails": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdOtherInfo": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdTransactionAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdTransactionCurrencyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdDebitClientId": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdDebitMainAccCompanyId": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdDebitMainAccount": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdDebitMainAccCcyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdDebitValueDate": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdOrderingPartyAccNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdOrderingPartyName": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdCreditClientId": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdCreditMainAccCompanyId": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdCreditMainAccount": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdCreditMainAccCcyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdCreditValueDate": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdBeneficiaryAccountNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdBeneficiaryName": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdSendersReferenceNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdAlertSent": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdConfReversalIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdErrorReasonCodeDesc": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdConfirmationSent": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdDeliveryInformationLineDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:PorPdDeliveryInformationLineDetails",
+            "eventName": "PorPdDeliveryInformationLineDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "PorPdDeliveryInformationLine": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "PorPdMtType": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdBicCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdReserved11": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdReserved12": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdReserved13": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdReserved14": {
+            "type": "string",
+            "description": ""
+          },
+          "PorPdReserved15": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "icancelrequest": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:icancelrequest",
+      "eventName": "icancelrequest",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "ebQaId": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorName": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorOrganisationId": {
+            "type": "string",
+            "description": ""
+          },
+          "cancelReasonCodeISO": {
+            "type": "string",
+            "description": ""
+          },
+          "cancelReasonCodeProprietary": {
+            "type": "string",
+            "description": ""
+          },
+          "cancelReasonCodeAddInfo": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:cancelReasonCodeAddInfo",
+            "eventName": "cancelReasonCodeAddInfo",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "paymentMethod": {
+            "type": "string",
+            "description": ""
+          },
+          "clearingId": {
+            "type": "string",
+            "description": ""
+          },
+          "originalMessageType": {
+            "type": "string",
+            "description": ""
+          },
+          "transactionType": {
+            "type": "string",
+            "description": ""
+          },
+          "processIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "settlementDate": {
+            "type": "string",
+            "description": ""
+          },
+          "origIntbkSetAmt": {
+            "type": "string",
+            "description": ""
+          },
+          "origIntbkSetAmtCcy": {
+            "type": "string",
+            "description": ""
+          },
+          "iSOMessageType": {
+            "type": "string",
+            "description": ""
+          },
+          "orgDbtrAgntBIC": {
+            "type": "string",
+            "description": ""
+          },
+          "origMsgRef": {
+            "type": "string",
+            "description": ""
+          },
+          "senderInstBIC": {
+            "type": "string",
+            "description": ""
+          },
+          "senderInstOthrId": {
+            "type": "string",
+            "description": ""
+          },
+          "orgDbtrAcc": {
+            "type": "string",
+            "description": ""
+          },
+          "orgCrdAcc": {
+            "type": "string",
+            "description": ""
+          },
+          "canReqiSORejectReasonCode": {
+            "type": "string",
+            "description": ""
+          },
+          "canReqrejectReasonCode": {
+            "type": "string",
+            "description": ""
+          },
+          "canReqrejectAddlInfo": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:canReqrejectAddlInfo",
+            "eventName": "canReqrejectAddlInfo",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "canReqCancelReqId": {
+            "type": "string",
+            "description": ""
+          },
+          "canReqRoiId": {
+            "type": "string",
+            "description": ""
+          },
+          "canReqInvestigationId": {
+            "type": "string",
+            "description": ""
+          },
+          "canReqEndToEndId": {
+            "type": "string",
+            "description": ""
+          },
+          "canReqRelRef": {
+            "type": "string",
+            "description": ""
+          },
+          "canLocalRefName": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:canLocalRefName",
+            "eventName": "canLocalRefName",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "canLocalRefValue": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:canLocalRefValue",
+            "eventName": "canLocalRefValue",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "canReqrejectAddlInfo2": {
+            "type": "string",
+            "description": ""
+          },
+          "canReqrejectAddlInfo3": {
+            "type": "string",
+            "description": ""
+          },
+          "canReqrejectAddlInfo4": {
+            "type": "string",
+            "description": ""
+          },
+          "canReqrejectAddlInfo5": {
+            "type": "string",
+            "description": ""
+          },
+          "canReqrejectAddlInfo6": {
+            "type": "string",
+            "description": ""
+          },
+          "canReqrejectAddlInfo7": {
+            "type": "string",
+            "description": ""
+          },
+          "canReqrejectAddlInfo8": {
+            "type": "string",
+            "description": ""
+          },
+          "canReqrejectAddlInfo9": {
+            "type": "string",
+            "description": ""
+          },
+          "canReqrejectAddlInfo10": {
+            "type": "string",
+            "description": ""
+          },
+          "canReqrejectAddlInfo11": {
+            "type": "string",
+            "description": ""
+          },
+          "caseId": {
+            "type": "string",
+            "description": ""
+          },
+          "modIntBkSmtDate": {
+            "type": "string",
+            "description": ""
+          },
+          "instrcdForCreditorAgent": {
+            "type": "string",
+            "description": ""
+          },
+          "instrinfForCreditorAgent": {
+            "type": "string",
+            "description": ""
+          },
+          "caseStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "modificationStatusId": {
+            "type": "string",
+            "description": ""
+          },
+          "claimProcDate": {
+            "type": "string",
+            "description": ""
+          },
+          "compAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "compReasonCode": {
+            "type": "string",
+            "description": ""
+          },
+          "chargesAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "chargesBIC": {
+            "type": "string",
+            "description": ""
+          },
+          "orgCdtrAgntBIC": {
+            "type": "string",
+            "description": ""
+          },
+          "orgMsgField": {
+            "type": "string",
+            "description": ""
+          },
+          "orgCdtrAgntOthrId": {
+            "type": "string",
+            "description": ""
+          },
+          "canReqpaymentMethod": {
+            "type": "string",
+            "description": ""
+          },
+          "instAcceptDateTime": {
+            "type": "string",
+            "description": ""
+          },
+          "companyID": {
+            "type": "string",
+            "description": ""
+          },
+          "chargesIBAN": {
+            "type": "string",
+            "description": ""
+          },
+          "compIBAN": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorDept": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorSubdept": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorStreetName": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorBldgNo": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorBldgName": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorBldgFloor": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorPostBox": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorRoom": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorPostCode": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorTownName": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorTownLocation": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorDistrict": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorCountrySubDiv": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorCountry": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorAddressLine": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:originatorAddressLine",
+            "eventName": "originatorAddressLine",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "originatorLei": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorOrgOther": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:originatorOrgOther",
+            "eventName": "originatorOrgOther",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "originatorOrgOtherid": {
+                  "type": "string",
+                  "description": ""
+                },
+                "originatorOrgOthschcode": {
+                  "type": "string",
+                  "description": ""
+                },
+                "originatorOrgOthschprop": {
+                  "type": "string",
+                  "description": ""
+                },
+                "originatorOrgOthissuer": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "originatorBirthDate": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorProvinceofbirth": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorCityofbirth": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorCountryofbirth": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorPvtOther": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:originatorPvtOther",
+            "eventName": "originatorPvtOther",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "originatorPvtOtherid": {
+                  "type": "string",
+                  "description": ""
+                },
+                "originatorPvtOthschcode": {
+                  "type": "string",
+                  "description": ""
+                },
+                "originatorPvtOthschprop": {
+                  "type": "string",
+                  "description": ""
+                },
+                "originatorPvtOthissuer": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "originatorCntryofresidence": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorBIC": {
+            "type": "string",
+            "description": ""
+          },
+          "origIntbkSetDate": {
+            "type": "string",
+            "description": ""
+          },
+          "origClearingSysRef": {
+            "type": "string",
+            "description": ""
+          },
+          "cnclInitiatedBy": {
+            "type": "string",
+            "description": ""
+          },
+          "uetrRef": {
+            "type": "string",
+            "description": ""
+          },
+          "recvAddr": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorType": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorName": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorDept": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorSubdept": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorStreetName": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorBldgNo": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorBldgName": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorBldgFloor": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorPostBox": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorRoom": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorPostCode": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorTownName": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorTownLocation": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorDistrict": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorCountrySubDiv": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorCountry": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorAddressLine": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:creatorAddressLine",
+            "eventName": "creatorAddressLine",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "creatorBic": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorClrgsysid": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorClrgmemid": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorLei": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorOrgOther": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:creatorOrgOther",
+            "eventName": "creatorOrgOther",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "creatorOrgOtherId": {
+                  "type": "string",
+                  "description": ""
+                },
+                "creatorOrgOtherSchcode": {
+                  "type": "string",
+                  "description": ""
+                },
+                "creatorOrgOtherSchprop": {
+                  "type": "string",
+                  "description": ""
+                },
+                "creatorOrgOtherIssuer": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "creatorBirthDate": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorProvinceofbirth": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorCityofbirth": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorCountryofbirth": {
+            "type": "string",
+            "description": ""
+          },
+          "creatorPvtOther": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:creatorPvtOther",
+            "eventName": "creatorPvtOther",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "creatorPvtOtherid": {
+                  "type": "string",
+                  "description": ""
+                },
+                "creatorPvtOthschcode": {
+                  "type": "string",
+                  "description": ""
+                },
+                "creatorPvtOthschprop": {
+                  "type": "string",
+                  "description": ""
+                },
+                "creatorPvtOthissuer": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "creatorCntryResidence": {
+            "type": "string",
+            "description": ""
+          },
+          "invstCaseId": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:invstCaseId",
+            "eventName": "invstCaseId",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "acceptReject": {
+            "type": "string",
+            "description": ""
+          },
+          "acceptReasonInfo": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:acceptReasonInfo",
+            "eventName": "acceptReasonInfo",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "pendingAddlInfo": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:pendingAddlInfo",
+            "eventName": "pendingAddlInfo",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "canReqrejectAddlInfo12": {
+            "type": "string",
+            "description": ""
+          },
+          "canReqrejectAddlInfo13": {
+            "type": "string",
+            "description": ""
+          },
+          "requestCodeInfo": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:requestCodeInfo",
+            "eventName": "requestCodeInfo",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "requestCode": {
+                  "type": "string",
+                  "description": ""
+                },
+                "additionalRequestInformation": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "returnAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "contextValuePair": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:contextValuePair",
+            "eventName": "contextValuePair",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "ContextName": {
+                  "type": "string",
+                  "description": ""
+                },
+                "ContextValue": {
+                  "type": "string",
+                  "description": ""
+                },
+                "SubContextPair": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "answer": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:answer",
+            "eventName": "answer",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "caseType": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:caseType",
+            "eventName": "caseType",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "respOriginatedBy": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "ioriginalmessage": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ioriginalmessage",
+      "eventName": "ioriginalmessage",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "iconfirmationmessage": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:iconfirmationmessage",
+      "eventName": "iconfirmationmessage",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "reserved4": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:reserved4",
+      "eventName": "reserved4",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "reserved5": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:reserved5",
+      "eventName": "reserved5",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "iporaudittrail": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:iporaudittrail",
+      "eventName": "iporaudittrail",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "PorehErrorTimeStamp": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehErrorCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehErrorType": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehAdditionalInformation": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehActiveFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehOriginatedBy": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehReserved1": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehReserved2": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehReserved3": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehReserved4": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehReserved5": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehHistoryTimeStamp": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehEventType": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehEventDescription": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehHlErrorCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehHlAdditionalInformation": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehReserved6": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehReserved7": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehReserved8": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehReserved9": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehReserved10": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehTimeStamp": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehStatusCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehProcessedIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehTtIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehWeightCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehSpecificWeightCode": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehProcessId": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehReserved11": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehReserved12": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehReserved13": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehReserved14": {
+            "type": "string",
+            "description": ""
+          },
+          "PorehReserved15": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "ippcompanyproperties": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ippcompanyproperties",
+      "eventName": "ippcompanyproperties",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "startDate": {
+            "type": "string",
+            "description": ""
+          },
+          "homeCountryCode": {
+            "type": "string",
+            "description": ""
+          },
+          "homeCurrencyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "applicationUserID": {
+            "type": "string",
+            "description": ""
+          },
+          "companyRegion": {
+            "type": "string",
+            "description": ""
+          },
+          "dealerDeskEnabled": {
+            "type": "string",
+            "description": ""
+          },
+          "sODRunTime": {
+            "type": "string",
+            "description": ""
+          },
+          "cOBRunTime": {
+            "type": "string",
+            "description": ""
+          },
+          "companyBIC": {
+            "type": "string",
+            "description": ""
+          },
+          "daysActivePayment": {
+            "type": "string",
+            "description": ""
+          },
+          "daysDuplicateCheck": {
+            "type": "string",
+            "description": ""
+          },
+          "claimBeneficiaryBIC": {
+            "type": "string",
+            "description": ""
+          },
+          "maximumClaimDays": {
+            "type": "string",
+            "description": ""
+          },
+          "autoRepairWaitIntervalSeconds": {
+            "type": "string",
+            "description": ""
+          },
+          "screenWaitIntervalSeconds": {
+            "type": "string",
+            "description": ""
+          },
+          "defaultClientID": {
+            "type": "string",
+            "description": ""
+          },
+          "defaultLanguageID": {
+            "type": "string",
+            "description": ""
+          },
+          "nonSTPIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "thresholdNonSTPAmt": {
+            "type": "string",
+            "description": ""
+          },
+          "thresholdAutoFXAmt": {
+            "type": "string",
+            "description": ""
+          },
+          "fXTolerancePercentage": {
+            "type": "string",
+            "description": ""
+          },
+          "timeZone": {
+            "type": "string",
+            "description": ""
+          },
+          "debitStatementFormatName": {
+            "type": "string",
+            "description": ""
+          },
+          "creditStatementFormatName": {
+            "type": "string",
+            "description": ""
+          },
+          "oCPStatementFormatName": {
+            "type": "string",
+            "description": ""
+          },
+          "tradeCurrency1": {
+            "type": "string",
+            "description": ""
+          },
+          "tradeCurrency2": {
+            "type": "string",
+            "description": ""
+          },
+          "tradeCurrency3": {
+            "type": "string",
+            "description": ""
+          },
+          "claimsWaitIntervalSeconds": {
+            "type": "string",
+            "description": ""
+          },
+          "defaultCompanyIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "endDate": {
+            "type": "string",
+            "description": ""
+          },
+          "linkID": {
+            "type": "string",
+            "description": ""
+          },
+          "mapIBANIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "reversedPostingProduct": {
+            "type": "string",
+            "description": ""
+          },
+          "reversedSourceProduct": {
+            "type": "string",
+            "description": ""
+          },
+          "reversedFeeProduct": {
+            "type": "string",
+            "description": ""
+          },
+          "defaultRepairFee": {
+            "type": "string",
+            "description": ""
+          },
+          "billingDeltaFull": {
+            "type": "string",
+            "description": ""
+          },
+          "billingPreviousProcessingDate": {
+            "type": "string",
+            "description": ""
+          },
+          "bICIBANCheck": {
+            "type": "string",
+            "description": ""
+          },
+          "bICuploadDeltaFull": {
+            "type": "string",
+            "description": ""
+          },
+          "bICuploadCutOverDate": {
+            "type": "string",
+            "description": ""
+          },
+          "bICuploadJobOffsetDays": {
+            "type": "string",
+            "description": ""
+          },
+          "bICuploadReport": {
+            "type": "string",
+            "description": ""
+          },
+          "bICuploadSchedule": {
+            "type": "string",
+            "description": ""
+          },
+          "triggerFileLocation": {
+            "type": "string",
+            "description": ""
+          },
+          "insightDeliveryLocation": {
+            "type": "string",
+            "description": ""
+          },
+          "unsightArchiveLocation": {
+            "type": "string",
+            "description": ""
+          },
+          "aMLDeliveryLocation": {
+            "type": "string",
+            "description": ""
+          },
+          "aMLArchiveLocation": {
+            "type": "string",
+            "description": ""
+          },
+          "billingDeliveryLocation": {
+            "type": "string",
+            "description": ""
+          },
+          "billingArchiveLocation": {
+            "type": "string",
+            "description": ""
+          },
+          "reportsDeliveryLocation": {
+            "type": "string",
+            "description": ""
+          },
+          "reportsArchiveLocation": {
+            "type": "string",
+            "description": ""
+          },
+          "bICUploadLocation": {
+            "type": "string",
+            "description": ""
+          },
+          "bICUploadArchiveLocation": {
+            "type": "string",
+            "description": ""
+          },
+          "bICUploadReportLocation": {
+            "type": "string",
+            "description": ""
+          },
+          "bankDirFullFileNameFormat": {
+            "type": "string",
+            "description": ""
+          },
+          "bankDirDeltaFileNameFormat": {
+            "type": "string",
+            "description": ""
+          },
+          "ibanPlusFullFileNameFormat": {
+            "type": "string",
+            "description": ""
+          },
+          "ibanPlusDeltaFileNameFormat": {
+            "type": "string",
+            "description": ""
+          },
+          "gLHomeCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "mktExchMethod": {
+            "type": "string",
+            "description": ""
+          },
+          "enableFATFReg": {
+            "type": "string",
+            "description": ""
+          },
+          "updateCashPosition": {
+            "type": "string",
+            "description": ""
+          },
+          "rateRequest": {
+            "type": "string",
+            "description": ""
+          },
+          "fXRateReqCutoff": {
+            "type": "string",
+            "description": ""
+          },
+          "currencyMarket": {
+            "type": "string",
+            "description": ""
+          },
+          "fXMargin": {
+            "type": "string",
+            "description": ""
+          },
+          "fXMarginPercentage": {
+            "type": "string",
+            "description": ""
+          },
+          "externalCoreSystem": {
+            "type": "string",
+            "description": ""
+          },
+          "dDA_GLSameApplication": {
+            "type": "string",
+            "description": ""
+          },
+          "externalDirectDebitSystem": {
+            "type": "string",
+            "description": ""
+          },
+          "accountValidationHookAPI": {
+            "type": "string",
+            "description": ""
+          },
+          "startPLCatgeoryRange": {
+            "type": "string",
+            "description": ""
+          },
+          "endPLCategoryCodeRange": {
+            "type": "string",
+            "description": ""
+          },
+          "genericTimeOutSendDuplicate": {
+            "type": "string",
+            "description": ""
+          },
+          "duplicateRequestFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "genericExpiryTimeOut": {
+            "type": "string",
+            "description": ""
+          },
+          "interfaceName": {
+            "type": "string",
+            "description": ""
+          },
+          "expiryTimeOutAction": {
+            "type": "string",
+            "description": ""
+          },
+          "authorisationPrincipleOption": {
+            "type": "string",
+            "description": ""
+          },
+          "enterpriseDescription": {
+            "type": "string",
+            "description": ""
+          },
+          "enterpriseID": {
+            "type": "string",
+            "description": ""
+          },
+          "rateFixing": {
+            "type": "string",
+            "description": ""
+          },
+          "noBicBkCdValidation": {
+            "type": "string",
+            "description": ""
+          },
+          "seizeFundsAccountCategory": {
+            "type": "string",
+            "description": ""
+          },
+          "fATFCheckAPI": {
+            "type": "string",
+            "description": ""
+          },
+          "holdForCoverMethod": {
+            "type": "string",
+            "description": ""
+          },
+          "coverSuspenseAccountCategory": {
+            "type": "string",
+            "description": ""
+          },
+          "paymentMethod": {
+            "type": "string",
+            "description": ""
+          },
+          "localref": {
+            "type": "string",
+            "description": ""
+          },
+          "override": {
+            "type": "string",
+            "description": ""
+          },
+          "recordStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "currNo": {
+            "type": "string",
+            "description": ""
+          },
+          "inputter": {
+            "type": "string",
+            "description": ""
+          },
+          "dateTime": {
+            "type": "string",
+            "description": ""
+          },
+          "authoriser": {
+            "type": "string",
+            "description": ""
+          },
+          "coCode": {
+            "type": "string",
+            "description": ""
+          },
+          "deptCode": {
+            "type": "string",
+            "description": ""
+          },
+          "auditorCode": {
+            "type": "string",
+            "description": ""
+          },
+          "auditDateTime": {
+            "type": "string",
+            "description": ""
+          },
+          "expiryTimeOut": {
+            "type": "string",
+            "description": ""
+          },
+          "duplicateTimeLimit": {
+            "type": "string",
+            "description": ""
+          },
+          "dDAStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "domesticHomeCountries": {
+            "type": "string",
+            "description": ""
+          },
+          "nationalClearingSystemCode": {
+            "type": "string",
+            "description": ""
+          },
+          "allowSpecialCharacterSet": {
+            "type": "string",
+            "description": ""
+          },
+          "codePageSet": {
+            "type": "string",
+            "description": ""
+          },
+          "gPIEnabledBank": {
+            "type": "string",
+            "description": ""
+          },
+          "fATFAmountCcyLimit": {
+            "type": "string",
+            "description": ""
+          },
+          "nationalId": {
+            "type": "string",
+            "description": ""
+          },
+          "postingOption": {
+            "type": "string",
+            "description": ""
+          },
+          "returnSuspenseAccountCategory": {
+            "type": "string",
+            "description": ""
+          },
+          "sWFMXEffectiveDate": {
+            "type": "string",
+            "description": ""
+          },
+          "allowFxExchLoss": {
+            "type": "string",
+            "description": ""
+          },
+          "chargesDefinedIn": {
+            "type": "string",
+            "description": ""
+          },
+          "accountRestrictionDefinedIn": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "icommondata": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:icommondata",
+      "eventName": "icommondata",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "requestType": {
+            "type": "string",
+            "description": ""
+          },
+          "uniqueReference": {
+            "type": "string",
+            "description": ""
+          },
+          "debitCreditIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "sentDateTime": {
+            "type": "string",
+            "description": ""
+          },
+          "bankSpecificFields": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:bankSpecificFields",
+            "eventName": "bankSpecificFields",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "actionFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "postingLineCount": {
+            "type": "string",
+            "description": ""
+          },
+          "cancelMandateFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "amendFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "updateColDateFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "mandateLimitUpdateFlag": {
+            "type": "string",
+            "description": ""
+          },
+          "mandateReference": {
+            "type": "string",
+            "description": ""
+          },
+          "creditorIdentifier": {
+            "type": "string",
+            "description": ""
+          },
+          "clearingId": {
+            "type": "string",
+            "description": ""
+          },
+          "pmtTypeServiceLevelCode": {
+            "type": "string",
+            "description": ""
+          },
+          "directDebitScheme": {
+            "type": "string",
+            "description": ""
+          },
+          "newMandateReference": {
+            "type": "string",
+            "description": ""
+          },
+          "newCreditorId": {
+            "type": "string",
+            "description": ""
+          },
+          "newCreditorName": {
+            "type": "string",
+            "description": ""
+          },
+          "newDebtorAccountNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "settlementDate": {
+            "type": "string",
+            "description": ""
+          },
+          "cutoffTime": {
+            "type": "string",
+            "description": ""
+          },
+          "currentBusinessDate": {
+            "type": "string",
+            "description": ""
+          },
+          "manualAuthRequired": {
+            "type": "string",
+            "description": ""
+          },
+          "cutOffDate": {
+            "type": "string",
+            "description": ""
+          },
+          "requestSubType": {
+            "type": "string",
+            "description": ""
+          },
+          "paymentMessage": {
+            "type": "string",
+            "description": ""
+          },
+          "confirmationMessage": {
+            "type": "string",
+            "description": ""
+          },
+          "sendersReferenceIncoming": {
+            "type": "string",
+            "description": ""
+          },
+          "balanceCheckRequired": {
+            "type": "string",
+            "description": ""
+          },
+          "reserveWithCharges": {
+            "type": "string",
+            "description": ""
+          },
+          "feeRequired": {
+            "type": "string",
+            "description": ""
+          },
+          "reservationRequired": {
+            "type": "string",
+            "description": ""
+          },
+          "restrictionRequired": {
+            "type": "string",
+            "description": ""
+          },
+          "additionalFieldName": {
+            "type": "string",
+            "description": ""
+          },
+          "additionalFieldValue": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "oresponsedata": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:oresponsedata",
+      "eventName": "oresponsedata",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "result": {
+            "type": "string",
+            "description": ""
+          },
+          "rejectedReason": {
+            "type": "string",
+            "description": ""
+          },
+          "informationMessages": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:informationMessages",
+            "eventName": "informationMessages",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "errorCode": {
+            "type": "string",
+            "description": ""
+          },
+          "sentDateTime": {
+            "type": "string",
+            "description": ""
+          },
+          "bankSpecificFields": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:bankSpecificFields",
+            "eventName": "bankSpecificFields",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

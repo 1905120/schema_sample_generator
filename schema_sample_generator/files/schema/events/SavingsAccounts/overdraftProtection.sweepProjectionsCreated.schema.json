@@ -1,0 +1,170 @@
+{
+    "$id": "",
+    "$schema": "",
+    "description": "Indicates emission of event when sweep projection is created or increased on the funding account.",
+    "type": "object",
+    "domainName": "holdings",
+    "eventName": "accounts.overdraftProtection.sweepProjectionsCreated",
+    "required": [
+       "specversion",
+       "type",
+       "source",
+       "subject",
+       "id",
+       "data"
+    ],
+    "properties": {
+        "specversion": {
+            "type": "string",
+            "description": "Specifies the version of the CloudEvents specification"
+        },
+        "type": {
+            "type": "string",
+            "description": "Describe the type of event"
+        },
+        "subject": {
+            "type": "string"
+        },
+        "source": {
+            "type": "string",
+            "description": "Specifies the Event Source"
+        },
+        "id": {
+            "type": "string",
+            "description": "The unique event identifier"
+        },
+        "time": {
+            "type": "string",
+            "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+            "description": "The timestamp of when the occurrence happened"
+        },
+        "correlationid": {
+            "type": "string",
+            "description": "UUID Message id of the event which caused this event"
+        },
+        "serviceid": {
+            "type": "string",
+            "description": "Additional information about the client application"
+        },
+        "channelid": {
+            "type": "string",
+            "description": "Optional identifier applicable for channel requests"
+        },
+        "organizationid": {
+            "type": "string"
+        },
+        "tenantid": {
+            "type": "string"
+        },
+        "businesskey": {
+            "type": "string"
+        },
+        "sequenceno": {
+            "type": "integer"
+        },      
+        "authorization": {
+            "type": "string"
+        },
+        "customfilterid": {
+            "type": "string"
+        },
+        "operationinstanceid": {
+            "type": "string"
+        },
+        "sequenceinstanceid": {
+            "type": "string"
+        },
+        "priority": {
+            "type": "integer"
+        },
+        "data": {
+            "type": "object",
+            "id": "urn:jsonschema:accountsOverdraftProtectionSweepProjectionsCreated",
+            "properties": { 
+                "sweepingAccountId": {
+                  "type": "string",
+                  "description": "Identifies the sweeping account number"
+                },
+                "alternateReferences": {
+                    "type": "array",
+                    "description": "If the new Account to be created is a shadow of another Account already exisitng in another system, then the Account reference of that system can be specified here. The value given in this field will be mapped to ALTERNATE.ID field in arrangement activity and ensure that this Account doesn't already exist in T24 with another reference (because ALTERNATE.ID would be configured to be unique across T24).",
+                    "items": { 
+                       "id": "urn:jsonschema:alternateReferences",
+                        "properties": {
+                            "alternateAccountType": {
+                              "type": "string",
+                              "description": "Specifies the Account type of the alternate account given."
+                            },
+                            "alternateAccountId": {
+                              "type": "string",
+                              "description": "Contains the Uniform Banking Code of the arrangement"
+                            }
+                        }
+                    }
+                },
+                "transactionTypeName": {
+                  "type": "string",
+                  "description": "The description of the transaction type pertaining to the transaction"
+                },
+                "bookingDate": {
+                  "type": "string",
+                  "description": "Indicates the date on which this business activity is booked in the underlying system. The effective date and booking date could be different if systems allow forward/back dated business transactions. Dates are expected in YYYYMMDD format. If booking date is not passed, effective date would be assumed as booking date."
+                },
+                "sweepingAccountCurrency": {
+                  "type": "string",
+                  "description": "Identifies the currency of sweeping account"
+                },
+                "txnAmount": {
+                  "type": "string",
+                  "description": "Indicates the transaction amount"
+                },
+                "transactionReference": {
+                  "type": "string",
+                  "description": "Contains the identifier for the transaction in the core system"
+                },
+                "fundingDetails": {
+                    "type": "array",
+                    "description": "Contains details of all the funding account that has funded the transaction account to cover the overdraft",
+                    "items": { 
+                       "id": "urn:jsonschema:fundingDetails",
+                        "properties": {
+                            "accountId": {
+                              "type": "string",
+                              "description": "Identifier of the account. Often referred to as the account number, yet for consistency this is always referred to as accountId. Accepts both IBAN & BBAN"
+                            },
+                            "currencyId": {
+                              "type": "string",
+                              "description": "Identifier of the currency. This is the 3-letter ISO 4217 code of the currency."
+                            },
+                            "alternateReferences": {
+                                "type": "array",
+                                "description": "If the new Account to be created is a shadow of another Account already exisitng in another system, then the Account reference of that system can be specified here. The value given in this field will be mapped to ALTERNATE.ID field in arrangement activity and ensure that this Account doesn't already exist in T24 with another reference (because ALTERNATE.ID would be configured to be unique across T24).",
+                                "items": { 
+                                   "id": "urn:jsonschema:alternateReferences",
+                                    "properties": {
+                                        "alternateAccountType": {
+                                          "type": "string",
+                                          "description": "Specifies the Account type of the alternate account given."
+                                        },
+                                        "alternateAccountId": {
+                                          "type": "string",
+                                          "description": "Contains the Uniform Banking Code of the arrangement"
+                                        }
+                                    }
+                                }
+                            },
+                            "projectedCreditAmount": {
+                              "type": "string",
+                              "description": "Indicates the projected sweep credit on the associated funding account to cover the overdraft of current transaction."
+                            },
+                            "projectedTotalCreditAmount": {
+                              "type": "string",
+                              "description": "Indicates the total projected sweep credit on the associated funding account to cover the overdraft on the sweep account."
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

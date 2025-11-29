@@ -1,0 +1,143 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:IlnmbFileMessageProcessingIFExitPoints-EdpmsCancelIrmAdjustment",
+  "type": "object",
+  "eventName": "IlnmbFileMessageProcessingIFExitPoints-EdpmsCancelIrmAdjustment",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "IRMNumber": {
+      "type": "string",
+      "description": ""
+    },
+    "currency": {
+      "type": "string",
+      "description": ""
+    },
+    "adjustedAmount": {
+      "type": "string",
+      "description": ""
+    },
+    "approvalBy": {
+      "type": "string",
+      "description": ""
+    },
+    "letterNo": {
+      "type": "string",
+      "description": ""
+    },
+    "adjustmentDate": {
+      "type": "string",
+      "description": ""
+    },
+    "reasonForAdjustment": {
+      "type": "string",
+      "description": ""
+    },
+    "docNumber": {
+      "type": "string",
+      "description": ""
+    },
+    "docDate": {
+      "type": "string",
+      "description": ""
+    },
+    "docPort": {
+      "type": "string",
+      "description": ""
+    },
+    "recordIndicator": {
+      "type": "string",
+      "description": ""
+    },
+    "closureSequenceNo": {
+      "type": "string",
+      "description": ""
+    },
+    "adCode": {
+      "type": "string",
+      "description": ""
+    },
+    "legalIDGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:legalIDGroup",
+      "eventName": "legalIDGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "legalID": {
+            "type": "string",
+            "description": ""
+          },
+          "legalDocName": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "PROCESSCOMPANY": {
+      "type": "string",
+      "description": ""
+    }
+  }
+}

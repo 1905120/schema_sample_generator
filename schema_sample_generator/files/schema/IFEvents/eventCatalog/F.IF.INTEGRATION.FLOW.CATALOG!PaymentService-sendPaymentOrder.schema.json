@@ -1,0 +1,160 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:PaymentService-sendPaymentOrder",
+  "type": "object",
+  "eventName": "PaymentService-sendPaymentOrder",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "ipaymentorderproductdets": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ipaymentorderproductdets",
+      "eventName": "ipaymentorderproductdets",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "paymentOrderProduct": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "ipaymentorderparameterdets": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ipaymentorderparameterdets",
+      "eventName": "ipaymentorderparameterdets",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "paymentOrderParameter": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "ipaymentorderdets": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ipaymentorderdets",
+      "eventName": "ipaymentorderdets",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "paymentOrder": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "iotherpaymentorderdets": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:iotherpaymentorderdets",
+      "eventName": "iotherpaymentorderdets",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "paymentOrderId": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "reserved1": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:reserved1",
+      "eventName": "reserved1",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "reserved2": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:reserved2",
+      "eventName": "reserved2",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "reserved3": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:reserved3",
+      "eventName": "reserved3",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    }
+  }
+}

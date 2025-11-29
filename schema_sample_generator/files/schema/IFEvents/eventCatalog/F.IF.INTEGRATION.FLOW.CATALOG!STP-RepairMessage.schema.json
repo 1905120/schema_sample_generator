@@ -1,0 +1,189 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:STP-RepairMessage",
+  "type": "object",
+  "eventName": "STP-RepairMessage",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        }
+      }
+    },
+    "carrier": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:carrier",
+      "eventName": "carrier",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "msgtype": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:msgtype",
+      "eventName": "msgtype",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "messagetext": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:messagetext",
+      "eventName": "messagetext",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "messageid": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:messageid",
+      "eventName": "messageid",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "carrier1": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:carrier1",
+      "eventName": "carrier1",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "msgtype1": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:msgtype1",
+      "eventName": "msgtype1",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "messagetext1": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:messagetext1",
+      "eventName": "messagetext1",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "messageid1": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:messageid1",
+      "eventName": "messageid1",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "carrier2": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:carrier2",
+      "eventName": "carrier2",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "msgtype2": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:msgtype2",
+      "eventName": "msgtype2",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "messagetext2": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:messagetext2",
+      "eventName": "messagetext2",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "messageid2": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:messageid2",
+      "eventName": "messageid2",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    }
+  }
+}

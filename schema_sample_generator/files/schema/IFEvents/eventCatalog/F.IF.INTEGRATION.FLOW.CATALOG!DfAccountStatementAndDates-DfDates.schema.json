@@ -1,0 +1,84 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:DfAccountStatementAndDates-DfDates",
+  "type": "object",
+  "eventName": "DfAccountStatementAndDates-DfDates",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        }
+      }
+    },
+    "dates": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:dates",
+      "eventName": "dates",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "Company_Code": {
+            "type": "string",
+            "description": ""
+          },
+          "Banking_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Accounting_Stage": {
+            "type": "string",
+            "description": ""
+          },
+          "Online_Date_Time": {
+            "type": "string",
+            "description": ""
+          },
+          "COB_Date_Time": {
+            "type": "string",
+            "description": ""
+          },
+          "Period_End_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Date_Id": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

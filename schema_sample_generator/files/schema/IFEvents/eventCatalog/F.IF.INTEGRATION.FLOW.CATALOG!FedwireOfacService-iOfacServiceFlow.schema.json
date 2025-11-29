@@ -1,0 +1,514 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:FedwireOfacService-iOfacServiceFlow",
+  "type": "object",
+  "eventName": "FedwireOfacService-iOfacServiceFlow",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "invmessageid": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:invmessageid",
+      "eventName": "invmessageid",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "ibasicinfo": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ibasicinfo",
+      "eventName": "ibasicinfo",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "messageType": {
+            "type": "string",
+            "description": ""
+          },
+          "subtypeCode": {
+            "type": "string",
+            "description": ""
+          },
+          "imadNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "amount": {
+            "type": "string",
+            "description": ""
+          },
+          "senderDi": {
+            "type": "string",
+            "description": ""
+          },
+          "senderShortName": {
+            "type": "string",
+            "description": ""
+          },
+          "receiverDi": {
+            "type": "string",
+            "description": ""
+          },
+          "receiverShortName": {
+            "type": "string",
+            "description": ""
+          },
+          "businessFunction": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "imessagedetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:imessagedetails",
+      "eventName": "imessagedetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "messageDupCode": {
+            "type": "string",
+            "description": ""
+          },
+          "senderReference": {
+            "type": "string",
+            "description": ""
+          },
+          "previousMessageIdentifier": {
+            "type": "string",
+            "description": ""
+          },
+          "intermediaryFiIdentifierCode": {
+            "type": "string",
+            "description": ""
+          },
+          "intermediaryFiIdentifier": {
+            "type": "string",
+            "description": ""
+          },
+          "intermediaryFiName": {
+            "type": "string",
+            "description": ""
+          },
+          "intermediaryFiAddress": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:intermediaryFiAddress",
+            "eventName": "intermediaryFiAddress",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "intermediaryFiInfoLine": {
+            "type": "string",
+            "description": ""
+          },
+          "intermediaryFiAdditionalInfo": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:intermediaryFiAdditionalInfo",
+            "eventName": "intermediaryFiAdditionalInfo",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "intermediaryFiAdviceCode": {
+            "type": "string",
+            "description": ""
+          },
+          "intermediaryFiAdviceLine": {
+            "type": "string",
+            "description": ""
+          },
+          "intermediaryFiAdviceAdditionalInfo": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:intermediaryFiAdviceAdditionalInfo",
+            "eventName": "intermediaryFiAdviceAdditionalInfo",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "beneficiaryFiIdentifierCode": {
+            "type": "string",
+            "description": ""
+          },
+          "beneficiaryFiIdentifier": {
+            "type": "string",
+            "description": ""
+          },
+          "beneficiaryFiName": {
+            "type": "string",
+            "description": ""
+          },
+          "beneficiaryFiAddress": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:beneficiaryFiAddress",
+            "eventName": "beneficiaryFiAddress",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "beneficiaryFiInfoLine": {
+            "type": "string",
+            "description": ""
+          },
+          "beneficiaryFiAdditionalInfo": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:beneficiaryFiAdditionalInfo",
+            "eventName": "beneficiaryFiAdditionalInfo",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "beneficiaryFiAdviceCode": {
+            "type": "string",
+            "description": ""
+          },
+          "beneficiaryFiAdviceLine": {
+            "type": "string",
+            "description": ""
+          },
+          "beneficiaryFiAdviceAdditionalInfo": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:beneficiaryFiAdviceAdditionalInfo",
+            "eventName": "beneficiaryFiAdviceAdditionalInfo",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "beneficiaryIdentifierCode": {
+            "type": "string",
+            "description": ""
+          },
+          "beneficiaryIdentifier": {
+            "type": "string",
+            "description": ""
+          },
+          "beneficiaryName": {
+            "type": "string",
+            "description": ""
+          },
+          "beneficiaryAddress": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:beneficiaryAddress",
+            "eventName": "beneficiaryAddress",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "beneficiaryInfoLine": {
+            "type": "string",
+            "description": ""
+          },
+          "beneficiaryAdditionalInfo": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:beneficiaryAdditionalInfo",
+            "eventName": "beneficiaryAdditionalInfo",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "beneficiaryAdviceCode": {
+            "type": "string",
+            "description": ""
+          },
+          "beneficiaryAdviceLine": {
+            "type": "string",
+            "description": ""
+          },
+          "beneficiaryAdviceAdditionalInfo": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:beneficiaryAdviceAdditionalInfo",
+            "eventName": "beneficiaryAdviceAdditionalInfo",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "beneficiaryReference": {
+            "type": "string",
+            "description": ""
+          },
+          "drawdownCreditAccount": {
+            "type": "string",
+            "description": ""
+          },
+          "drawdownDebitAccountIdentifierCode": {
+            "type": "string",
+            "description": ""
+          },
+          "drawdownDebitAccountIdentifier": {
+            "type": "string",
+            "description": ""
+          },
+          "drawdownDebitAccountName": {
+            "type": "string",
+            "description": ""
+          },
+          "drawdownDebitAccountAddress": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:drawdownDebitAccountAddress",
+            "eventName": "drawdownDebitAccountAddress",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "drawdownDebitAccountAdviceCode": {
+            "type": "string",
+            "description": ""
+          },
+          "drawdownDebitAccountAdviceLine": {
+            "type": "string",
+            "description": ""
+          },
+          "drawdownDebitAccountAdviceAdditionalInfo": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:drawdownDebitAccountAdviceAdditionalInfo",
+            "eventName": "drawdownDebitAccountAdviceAdditionalInfo",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "originatorIdentifierCode": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorIdentifier": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorName": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorAddress": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:originatorAddress",
+            "eventName": "originatorAddress",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "originatorFiIdentifierCode": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorFiIdentifier": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorFiName": {
+            "type": "string",
+            "description": ""
+          },
+          "originatorFiAddress": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:originatorFiAddress",
+            "eventName": "originatorFiAddress",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "instructingFiIdentifierCode": {
+            "type": "string",
+            "description": ""
+          },
+          "instructingFiIdentifier": {
+            "type": "string",
+            "description": ""
+          },
+          "instructingFiName": {
+            "type": "string",
+            "description": ""
+          },
+          "instructingFiAddress": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:instructingFiAddress",
+            "eventName": "instructingFiAddress",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "receiverFiInfoLine": {
+            "type": "string",
+            "description": ""
+          },
+          "receiverFiAdditionalInfo": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:receiverFiAdditionalInfo",
+            "eventName": "receiverFiAdditionalInfo",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "orginatorToBeneficiaryInfoLine": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:orginatorToBeneficiaryInfoLine",
+            "eventName": "orginatorToBeneficiaryInfoLine",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "paymentMethod": {
+            "type": "string",
+            "description": ""
+          },
+          "paymentAdditionalInfo": {
+            "type": "string",
+            "description": ""
+          },
+          "fiToFiInfoLine": {
+            "type": "string",
+            "description": ""
+          },
+          "fiToFiAdditionalInfo": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:fiToFiAdditionalInfo",
+            "eventName": "fiToFiAdditionalInfo",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "freeFormattedText": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:freeFormattedText",
+            "eventName": "freeFormattedText",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+    "$id": "",
+    "$schema": "",
+    "description": "Event indicating closed customer has been moved to history.",
+    "type": "object",
+    "domainName": "party",
+    "eventName": "party.purgeCustomer.customerPurged",
+    "version": "1.0.0",
+    "required": [
+       "specversion",
+       "type",
+       "source",
+       "subject",
+       "id",
+       "data"
+    ],
+    "properties": {
+        "specversion": {
+            "type": "string",
+            "description": "Specifies the version of the CloudEvents specification"
+        },
+        "type": {
+            "type": "string",
+            "description": "Describe the type of event"
+        },
+        "subject": {
+            "type": "string"
+        },
+        "source": {
+            "type": "string",
+            "description": "Specifies the Event Source"
+        },
+        "id": {
+            "type": "string",
+            "description": "The unique event identifier"
+        },
+        "time": {
+            "type": "string",
+            "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+            "description": "The timestamp of when the occurrence happened"
+        },
+        "correlationid": {
+            "type": "string",
+            "description": "UUID Message id of the event which caused this event"
+        },
+        "serviceid": {
+            "type": "string",
+            "description": "Additional information about the client application"
+        },
+        "channelid": {
+            "type": "string",
+            "description": "Optional identifier applicable for channel requests"
+        },
+        "organizationid": {
+            "type": "string"
+        },
+        "tenantid": {
+            "type": "string"
+        },
+        "businesskey": {
+            "type": "string"
+        },
+        "sequenceno": {
+            "type": "integer"
+        },      
+        "authorization": {
+            "type": "string"
+        },
+        "customfilterid": {
+            "type": "string"
+        },
+        "operationinstanceid": {
+            "type": "string"
+        },
+        "sequenceinstanceid": {
+            "type": "string"
+        },
+        "priority": {
+            "type": "integer"
+        },
+        "data": {
+            "type": "object",
+            "id": "urn:jsonschema:partypurgeCustomercustomerPurged",
+            "properties": { 
+                "customerId": {
+                  "type": "string",
+                  "description": "Identifier of the customer"
+                },
+                "customerNames": {
+                    "type": "array",
+                    "description": "Indicates the name of the customer. Originator is the party who requests the payment cancellation.",
+                    "items": { 
+                       "id": "urn:jsonschema:CustomerNames",
+                        "properties": {
+                            "customerName": {
+                              "type": "string",
+                              "description": "Indicates the name of the customer. Originator is the party who requests the payment cancellation."
+                            },
+                            "customerNameAdditional": {
+                              "type": "string",
+                              "description": "Continuation/Extension to the Customer Name."
+                            }
+                        }
+                    }
+                },
+                "customerType": {
+                  "type": "string",
+                  "description": "Contains the type of customer, for example ACTIVE, PROSPECT."
+                },
+                "nationalityId": {
+                  "type": "string",
+                  "description": "The identifier of the nationality of a customer"
+                },
+                "residenceId": {
+                  "type": "string",
+                  "description": "The identifier of the country of residence of a customer"
+                },
+                "language": {
+                  "type": "string",
+                  "description": "The language that the contents of the field are displayed in."
+                },
+                "sectorId": {
+                  "type": "string",
+                  "description": "An institution-defined identifier of the type of customer"
+                },
+                "exitReason": {
+                  "type": "string",
+                  "description": "The field reflects the customer exit reason of the customer or prospect"
+                },
+                "exitStatus": {
+                  "type": "string",
+                  "description": "The field reflects the customer exit status of a customer or prospect"
+                },
+                "exitDate": {
+                  "type": "string",
+                  "description": "The field reflects the customer exit date of the customer or prospect"
+                },
+                "externalCustomerId": {
+                  "type": "string",
+                  "description": "Contains the external customer identifier"
+                },
+                "externalSystemId": {
+                  "type": "string",
+                  "description": "Indicates that a customer record was created by an external system."
+                },
+                "sourceSystem": {
+                  "type": "string",
+                  "description": "Specifies an alternative short name to refer the current backend system"
+                },
+                "accountingCompany": {
+                  "type": "string",
+                  "description": "Indicates the accounting company of the account record"
+                },
+                "extension": {
+                    "type": "array",
+                    "description": "",
+                    "items": { 
+                       "id": "urn:jsonschema:Extension",
+                        "properties": {
+                            "key": {
+                              "type": "string",
+                              "description": "Key to a specific extension"
+                            },
+                            "values": {
+                                "type": "array",
+                                "description": "Values associated to the key for extension",
+                                "items": { 
+                                  "type": "string"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

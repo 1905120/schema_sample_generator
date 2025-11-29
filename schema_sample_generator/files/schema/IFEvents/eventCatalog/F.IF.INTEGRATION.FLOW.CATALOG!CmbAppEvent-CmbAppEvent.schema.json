@@ -1,0 +1,385 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:CmbAppEvent-CmbAppEvent",
+  "type": "object",
+  "eventName": "CmbAppEvent-CmbAppEvent",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        }
+      }
+    },
+    "id": {
+      "type": "string",
+      "description": ""
+    },
+    "exUnCustomerIdGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:exUnCustomerIdGroup",
+      "eventName": "exUnCustomerIdGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "exUnCustomerId": {
+            "type": "string",
+            "description": ""
+          },
+          "excludeCustomer": {
+            "type": "string",
+            "description": ""
+          },
+          "cuExpiryDate": {
+            "type": "string",
+            "description": ""
+          },
+          "cuUnblockingCode": {
+            "type": "string",
+            "description": ""
+          },
+          "cuUnblockingReason": {
+            "type": "string",
+            "description": ""
+          },
+          "exUnAccountIdSubGroup": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:exUnAccountIdSubGroup",
+            "eventName": "exUnAccountIdSubGroup",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "exUnAccountId": {
+                  "type": "string",
+                  "description": ""
+                },
+                "excludeAccount": {
+                  "type": "string",
+                  "description": ""
+                },
+                "acExpiryDate": {
+                  "type": "string",
+                  "description": ""
+                },
+                "acUnblockingCode": {
+                  "type": "string",
+                  "description": ""
+                },
+                "acUnblockingReason": {
+                  "type": "string",
+                  "description": ""
+                },
+                "index": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "auditDateTime": {
+      "type": "string",
+      "description": ""
+    },
+    "auditorCode": {
+      "type": "string",
+      "description": ""
+    },
+    "authoriser": {
+      "type": "string",
+      "description": ""
+    },
+    "blockStatus": {
+      "type": "string",
+      "description": ""
+    },
+    "blockingCode": {
+      "type": "string",
+      "description": ""
+    },
+    "blockingReasonList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:blockingReasonList",
+      "eventName": "blockingReasonList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "blockingReason": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:blockingReason",
+          "eventName": "blockingReason",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "blockingReason": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "blockingType": {
+      "type": "string",
+      "description": ""
+    },
+    "coCode": {
+      "type": "string",
+      "description": ""
+    },
+    "currNo": {
+      "type": "string",
+      "description": ""
+    },
+    "customerIdGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:customerIdGroup",
+      "eventName": "customerIdGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "customerId": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "dateTimeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:dateTimeList",
+      "eventName": "dateTimeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "dateTime": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:dateTime",
+          "eventName": "dateTime",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "dateTime": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "defineExclusion": {
+      "type": "string",
+      "description": ""
+    },
+    "deptCode": {
+      "type": "string",
+      "description": ""
+    },
+    "expiryDate": {
+      "type": "string",
+      "description": ""
+    },
+    "expiryNotifyDays": {
+      "type": "string",
+      "description": ""
+    },
+    "includeAcAccounts": {
+      "type": "string",
+      "description": ""
+    },
+    "inputterList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:inputterList",
+      "eventName": "inputterList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "inputter": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:inputter",
+          "eventName": "inputter",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "inputter": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "massBlockId": {
+      "type": "string",
+      "description": ""
+    },
+    "nextEventDate": {
+      "type": "string",
+      "description": ""
+    },
+    "overrideList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:overrideList",
+      "eventName": "overrideList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "override": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:override",
+          "eventName": "override",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "override": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "postingRestrict": {
+      "type": "string",
+      "description": ""
+    },
+    "recordStatus": {
+      "type": "string",
+      "description": ""
+    },
+    "selApplication": {
+      "type": "string",
+      "description": ""
+    },
+    "selFieldGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:selFieldGroup",
+      "eventName": "selFieldGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "selField": {
+            "type": "string",
+            "description": ""
+          },
+          "selValueList": {
+            "type": "object",
+            "$id": "urn:jsonschema:com:temenos:If:event:selValueList",
+            "eventName": "selValueList",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": {
+              "selValue": {
+                "type": "array",
+                "$id": "urn:jsonschema:com:temenos:If:event:selValue",
+                "eventName": "selValue",
+                "domainName": "IFEvent",
+                "description": "",
+                "properties": [
+                  {
+                    "selValue": {
+                      "type": "string",
+                      "description": ""
+                    },
+                    "index": {
+                      "type": "string",
+                      "description": ""
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "startDate": {
+      "type": "string",
+      "description": ""
+    },
+    "startNotifyDays": {
+      "type": "string",
+      "description": ""
+    },
+    "unblockingCode": {
+      "type": "string",
+      "description": ""
+    },
+    "unblockingReason": {
+      "type": "string",
+      "description": ""
+    }
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:IlnmbFileMessageProcessingIFExitPoints-InwardRemittance",
+  "type": "object",
+  "eventName": "IlnmbFileMessageProcessingIFExitPoints-InwardRemittance",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "IRMNumber": {
+      "type": "string",
+      "description": ""
+    },
+    "remittanceAmount": {
+      "type": "string",
+      "description": ""
+    },
+    "remittanceDate": {
+      "type": "string",
+      "description": ""
+    },
+    "fircFlag": {
+      "type": "string",
+      "description": ""
+    },
+    "fircNumber": {
+      "type": "string",
+      "description": ""
+    },
+    "fircIssueDate": {
+      "type": "string",
+      "description": ""
+    },
+    "fircAmount": {
+      "type": "string",
+      "description": ""
+    },
+    "currency": {
+      "type": "string",
+      "description": ""
+    },
+    "purposeOfRemittanceGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:purposeOfRemittanceGroup",
+      "eventName": "purposeOfRemittanceGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "purposeOfRemittance": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "recordIndicator": {
+      "type": "string",
+      "description": ""
+    },
+    "remarksList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:remarksList",
+      "eventName": "remarksList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "remarks": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:remarks",
+          "eventName": "remarks",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "remarks": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "adCode": {
+      "type": "string",
+      "description": ""
+    },
+    "ieCodeGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ieCodeGroup",
+      "eventName": "ieCodeGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "ieCode": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "ieNameList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:ieNameList",
+      "eventName": "ieNameList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "ieName": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:ieName",
+          "eventName": "ieName",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "ieName": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "remitterNameList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:remitterNameList",
+      "eventName": "remitterNameList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "remitterName": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:remitterName",
+          "eventName": "remitterName",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "remitterName": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "remitterAddressList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:remitterAddressList",
+      "eventName": "remitterAddressList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "remitterAddress": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:remitterAddress",
+          "eventName": "remitterAddress",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "remitterAddress": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "remitterCountryList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:remitterCountryList",
+      "eventName": "remitterCountryList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "remitterCountry": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:remitterCountry",
+          "eventName": "remitterCountry",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "remitterCountry": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "remitterBankNameList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:remitterBankNameList",
+      "eventName": "remitterBankNameList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "remitterBankName": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:remitterBankName",
+          "eventName": "remitterBankName",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "remitterBankName": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "remitterBankCountryList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:remitterBankCountryList",
+      "eventName": "remitterBankCountryList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "remitterBankCountry": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:remitterBankCountry",
+          "eventName": "remitterBankCountry",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "remitterBankCountry": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "swiftOtherBankRefNumberList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:swiftOtherBankRefNumberList",
+      "eventName": "swiftOtherBankRefNumberList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "swiftOtherBankRefNumber": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:swiftOtherBankRefNumber",
+          "eventName": "swiftOtherBankRefNumber",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "swiftOtherBankRefNumber": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

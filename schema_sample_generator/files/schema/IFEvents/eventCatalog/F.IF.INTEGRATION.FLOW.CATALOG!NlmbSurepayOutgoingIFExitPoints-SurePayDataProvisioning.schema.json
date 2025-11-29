@@ -1,0 +1,179 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:NlmbSurepayOutgoingIFExitPoints-SurePayDataProvisioning",
+  "type": "object",
+  "eventName": "NlmbSurepayOutgoingIFExitPoints-SurePayDataProvisioning",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "altAcctTypeGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:altAcctTypeGroup",
+      "eventName": "altAcctTypeGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "altAcctType": {
+            "type": "string",
+            "description": ""
+          },
+          "altAcctId": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "openingDate": {
+      "type": "string",
+      "description": ""
+    },
+    "customerName1List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:customerName1List",
+      "eventName": "customerName1List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "customerName1": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customerName1",
+          "eventName": "customerName1",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customerName1": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "customerName2List": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:customerName2List",
+      "eventName": "customerName2List",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "customerName2": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customerName2",
+          "eventName": "customerName2",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customerName2": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "customerSector": {
+      "type": "string",
+      "description": ""
+    },
+    "customerPostCodeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:customerPostCodeList",
+      "eventName": "customerPostCodeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "customerPostCode": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customerPostCode",
+          "eventName": "customerPostCode",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customerPostCode": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

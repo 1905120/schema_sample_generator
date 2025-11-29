@@ -1,0 +1,459 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:DfCustomerBalanceReportingStaticData-DfCurrency",
+  "type": "object",
+  "eventName": "DfCustomerBalanceReportingStaticData-DfCurrency",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "Country_DescriptionList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:Country_DescriptionList",
+      "eventName": "Country_DescriptionList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "Country_Description": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:Country_Description",
+          "eventName": "Country_Description",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "Country_Description": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "id": {
+      "type": "string",
+      "description": ""
+    },
+    "auditDateTime": {
+      "type": "string",
+      "description": ""
+    },
+    "auditorCode": {
+      "type": "string",
+      "description": ""
+    },
+    "authoriser": {
+      "type": "string",
+      "description": ""
+    },
+    "availableDate": {
+      "type": "string",
+      "description": ""
+    },
+    "baseCcyRank": {
+      "type": "string",
+      "description": ""
+    },
+    "blockedDate": {
+      "type": "string",
+      "description": ""
+    },
+    "currencyMarketGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:currencyMarketGroup",
+      "eventName": "currencyMarketGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "currencyMarket": {
+            "type": "string",
+            "description": ""
+          },
+          "quotationSusp": {
+            "type": "string",
+            "description": ""
+          },
+          "midRevalRate": {
+            "type": "string",
+            "description": ""
+          },
+          "defaultSpread": {
+            "type": "string",
+            "description": ""
+          },
+          "buyRate": {
+            "type": "string",
+            "description": ""
+          },
+          "sellRate": {
+            "type": "string",
+            "description": ""
+          },
+          "uptoSmallAmt": {
+            "type": "string",
+            "description": ""
+          },
+          "trsySmallSprd": {
+            "type": "string",
+            "description": ""
+          },
+          "custSmallSprd": {
+            "type": "string",
+            "description": ""
+          },
+          "negotiableAmt": {
+            "type": "string",
+            "description": ""
+          },
+          "trsyMedSpread": {
+            "type": "string",
+            "description": ""
+          },
+          "custMedSpread": {
+            "type": "string",
+            "description": ""
+          },
+          "revalRate": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "cashOnlyRounding": {
+      "type": "string",
+      "description": ""
+    },
+    "cashRoundType": {
+      "type": "string",
+      "description": ""
+    },
+    "ccyNameList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:ccyNameList",
+      "eventName": "ccyNameList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "ccyName": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:ccyName",
+          "eventName": "ccyName",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "ccyName": {
+                "type": "string",
+                "description": ""
+              },
+              "language": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "clsCcy": {
+      "type": "string",
+      "description": ""
+    },
+    "Company_Id": {
+      "type": "string",
+      "description": ""
+    },
+    "countryCode": {
+      "type": "string",
+      "description": ""
+    },
+    "currNo": {
+      "type": "string",
+      "description": ""
+    },
+    "currencyCode": {
+      "type": "string",
+      "description": ""
+    },
+    "cutOffTime": {
+      "type": "string",
+      "description": ""
+    },
+    "dateTimeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:dateTimeList",
+      "eventName": "dateTimeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "dateTime": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:dateTime",
+          "eventName": "dateTime",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "dateTime": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "daysDelivery": {
+      "type": "string",
+      "description": ""
+    },
+    "daysForward": {
+      "type": "string",
+      "description": ""
+    },
+    "deptCode": {
+      "type": "string",
+      "description": ""
+    },
+    "equivalentCcysList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:equivalentCcysList",
+      "eventName": "equivalentCcysList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "equivalentCcys": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:equivalentCcys",
+          "eventName": "equivalentCcys",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "equivalentCcys": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "fixedCcy": {
+      "type": "string",
+      "description": ""
+    },
+    "fixedRate": {
+      "type": "string",
+      "description": ""
+    },
+    "fixedStartDate": {
+      "type": "string",
+      "description": ""
+    },
+    "fixingDate": {
+      "type": "string",
+      "description": ""
+    },
+    "inputterList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:inputterList",
+      "eventName": "inputterList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "inputter": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:inputter",
+          "eventName": "inputter",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "inputter": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interestDayBasis": {
+      "type": "string",
+      "description": ""
+    },
+    "minRoundAmount": {
+      "type": "string",
+      "description": ""
+    },
+    "minRoundType": {
+      "type": "string",
+      "description": ""
+    },
+    "noOfDecimals": {
+      "type": "string",
+      "description": ""
+    },
+    "numericCcyCode": {
+      "type": "string",
+      "description": ""
+    },
+    "overrideList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:overrideList",
+      "eventName": "overrideList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "override": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:override",
+          "eventName": "override",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "override": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "preciousMetal": {
+      "type": "string",
+      "description": ""
+    },
+    "quotationCode": {
+      "type": "string",
+      "description": ""
+    },
+    "quotationPips": {
+      "type": "string",
+      "description": ""
+    },
+    "rank": {
+      "type": "string",
+      "description": ""
+    },
+    "rateAllowance": {
+      "type": "string",
+      "description": ""
+    },
+    "recordStatus": {
+      "type": "string",
+      "description": ""
+    },
+    "trsyLimitAmtList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:trsyLimitAmtList",
+      "eventName": "trsyLimitAmtList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "trsyLimitAmt": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:trsyLimitAmt",
+          "eventName": "trsyLimitAmt",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "trsyLimitAmt": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

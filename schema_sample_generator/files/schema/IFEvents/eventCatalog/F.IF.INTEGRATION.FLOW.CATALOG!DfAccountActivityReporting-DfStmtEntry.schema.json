@@ -1,0 +1,248 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:DfAccountActivityReporting-DfStmtEntry",
+  "type": "object",
+  "eventName": "DfAccountActivityReporting-DfStmtEntry",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        }
+      }
+    },
+    "accountbalances": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:accountbalances",
+      "eventName": "accountbalances",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "Stmt_Entry_Id": {
+            "type": "string",
+            "description": ""
+          },
+          "Processing_Time": {
+            "type": "string",
+            "description": ""
+          },
+          "Accounting_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "account_id": {
+            "type": "string",
+            "description": ""
+          },
+          "company_id": {
+            "type": "string",
+            "description": ""
+          },
+          "Party_id": {
+            "type": "string",
+            "description": ""
+          },
+          "officer_id": {
+            "type": "string",
+            "description": ""
+          },
+          "transaction_id": {
+            "type": "string",
+            "description": ""
+          },
+          "Amount_Lcy": {
+            "type": "string",
+            "description": ""
+          },
+          "Account_number": {
+            "type": "string",
+            "description": ""
+          },
+          "Their_Reference": {
+            "type": "string",
+            "description": ""
+          },
+          "Narrative": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Narrative",
+            "eventName": "Narrative",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Pl_Category": {
+            "type": "string",
+            "description": ""
+          },
+          "Product_Category": {
+            "type": "string",
+            "description": ""
+          },
+          "Value_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Currency": {
+            "type": "string",
+            "description": ""
+          },
+          "Amount_Fcy": {
+            "type": "string",
+            "description": ""
+          },
+          "Exchange_Rate": {
+            "type": "string",
+            "description": ""
+          },
+          "Our_Reference": {
+            "type": "string",
+            "description": ""
+          },
+          "Reversal_Marker": {
+            "type": "string",
+            "description": ""
+          },
+          "Exposure_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Department_Code": {
+            "type": "string",
+            "description": ""
+          },
+          "Trans_Reference": {
+            "type": "string",
+            "description": ""
+          },
+          "System_Id": {
+            "type": "string",
+            "description": ""
+          },
+          "Booking_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Original_local_equiv": {
+            "type": "string",
+            "description": ""
+          },
+          "Original_amount": {
+            "type": "string",
+            "description": ""
+          },
+          "Original_ccy": {
+            "type": "string",
+            "description": ""
+          },
+          "Original_acct": {
+            "type": "string",
+            "description": ""
+          },
+          "Original_exch_rate": {
+            "type": "string",
+            "description": ""
+          },
+          "Orig_amount_lcy": {
+            "type": "string",
+            "description": ""
+          },
+          "Trade_date": {
+            "type": "string",
+            "description": ""
+          },
+          "Processing_date": {
+            "type": "string",
+            "description": ""
+          },
+          "Record_status": {
+            "type": "string",
+            "description": ""
+          },
+          "Position_Type": {
+            "type": "string",
+            "description": ""
+          },
+          "Currency_market": {
+            "type": "string",
+            "description": ""
+          },
+          "CloseOut_Flag": {
+            "type": "string",
+            "description": ""
+          },
+          "Crf_Type": {
+            "type": "string",
+            "description": ""
+          },
+          "Consol_Key": {
+            "type": "string",
+            "description": ""
+          },
+          "Reporting_Type": {
+            "type": "string",
+            "description": ""
+          },
+          "Reporting_date": {
+            "type": "string",
+            "description": ""
+          },
+          "CurrNo": {
+            "type": "string",
+            "description": ""
+          },
+          "Inputter": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:Inputter",
+            "eventName": "Inputter",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "Authoriser": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

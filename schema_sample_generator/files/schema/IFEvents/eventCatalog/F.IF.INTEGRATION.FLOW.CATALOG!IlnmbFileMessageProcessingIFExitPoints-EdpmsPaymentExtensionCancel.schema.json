@@ -1,0 +1,135 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:IlnmbFileMessageProcessingIFExitPoints-EdpmsPaymentExtensionCancel",
+  "type": "object",
+  "eventName": "IlnmbFileMessageProcessingIFExitPoints-EdpmsPaymentExtensionCancel",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "portCode": {
+      "type": "string",
+      "description": ""
+    },
+    "exportType": {
+      "type": "string",
+      "description": ""
+    },
+    "recordIndicator": {
+      "type": "string",
+      "description": ""
+    },
+    "shippingBillNo": {
+      "type": "string",
+      "description": ""
+    },
+    "shippingBillDate": {
+      "type": "string",
+      "description": ""
+    },
+    "formNo": {
+      "type": "string",
+      "description": ""
+    },
+    "leoDate": {
+      "type": "string",
+      "description": ""
+    },
+    "adCode": {
+      "type": "string",
+      "description": ""
+    },
+    "realizationExtensionInd": {
+      "type": "string",
+      "description": ""
+    },
+    "letterNo": {
+      "type": "string",
+      "description": ""
+    },
+    "letterDate": {
+      "type": "string",
+      "description": ""
+    },
+    "extendedRealizationDate": {
+      "type": "string",
+      "description": ""
+    },
+    "legalIdGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:legalIdGroup",
+      "eventName": "legalIdGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "legalId": {
+            "type": "string",
+            "description": ""
+          },
+          "legalDocName": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

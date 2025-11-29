@@ -1,0 +1,118 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:SearchableService-SrchCustAccount",
+  "type": "object",
+  "eventName": "SearchableService-SrchCustAccount",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "accountnumbers": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:accountnumbers",
+      "eventName": "accountnumbers",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "processingDate": {
+            "type": "string",
+            "description": ""
+          },
+          "custId": {
+            "type": "string",
+            "description": ""
+          },
+          "companyCode": {
+            "type": "string",
+            "description": ""
+          },
+          "accountNumber": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:accountNumber",
+            "eventName": "accountNumber",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "acctDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:acctDetails",
+            "eventName": "acctDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "altAcctType": {
+                  "type": "string",
+                  "description": ""
+                },
+                "altAcctId": {
+                  "type": "string",
+                  "description": ""
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:IlnmbFileMessageProcessingIFExitPoints-TransferMgmt",
+  "type": "object",
+  "eventName": "IlnmbFileMessageProcessingIFExitPoints-TransferMgmt",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "portCode": {
+      "type": "string",
+      "description": ""
+    },
+    "exportAgency": {
+      "type": "string",
+      "description": ""
+    },
+    "exportType": {
+      "type": "string",
+      "description": ""
+    },
+    "shippingBillNo": {
+      "type": "string",
+      "description": ""
+    },
+    "shippingBillDate": {
+      "type": "string",
+      "description": ""
+    },
+    "formNo": {
+      "type": "string",
+      "description": ""
+    },
+    "IECode": {
+      "type": "string",
+      "description": ""
+    },
+    "existingAdCodeGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:existingAdCodeGroup",
+      "eventName": "existingAdCodeGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "existingAdCode": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "newAdCode": {
+      "type": "string",
+      "description": ""
+    },
+    "status": {
+      "type": "string",
+      "description": ""
+    },
+    "remarksList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:remarksList",
+      "eventName": "remarksList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "remarks": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:remarks",
+          "eventName": "remarks",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "remarks": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

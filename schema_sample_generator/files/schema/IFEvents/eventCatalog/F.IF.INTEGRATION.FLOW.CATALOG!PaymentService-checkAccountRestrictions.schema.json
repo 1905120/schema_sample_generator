@@ -1,0 +1,570 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:PaymentService-checkAccountRestrictions",
+  "type": "object",
+  "eventName": "PaymentService-checkAccountRestrictions",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "idebit": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:idebit",
+      "eventName": "idebit",
+      "domainName": "IFEvent",
+      "description": "Debit Details",
+      "properties": [
+        {
+          "OrderingPortfolio": {
+            "type": "string",
+            "description": ""
+          },
+          "DebitAccount": {
+            "type": "string",
+            "description": ""
+          },
+          "DebitAccountIBAN": {
+            "type": "string",
+            "description": ""
+          },
+          "DebitPL": {
+            "type": "string",
+            "description": ""
+          },
+          "DebitCcy": {
+            "type": "string",
+            "description": ""
+          },
+          "DebitValueDate": {
+            "type": "string",
+            "description": ""
+          },
+          "DebtorAgentBIC": {
+            "type": "string",
+            "description": ""
+          },
+          "DebtorAgentName": {
+            "type": "string",
+            "description": ""
+          },
+          "DebtorAgentIdentifier": {
+            "type": "string",
+            "description": ""
+          },
+          "DebtorAgentClearingCode": {
+            "type": "string",
+            "description": ""
+          },
+          "DebtorAgentAddrType": {
+            "type": "string",
+            "description": ""
+          },
+          "DebtorAgentAddrLine": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:DebtorAgentAddrLine",
+            "eventName": "DebtorAgentAddrLine",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "UltimateDebtorName": {
+            "type": "string",
+            "description": ""
+          },
+          "UltimateDebtorBIC": {
+            "type": "string",
+            "description": ""
+          },
+          "UltimateDebtorAddrType": {
+            "type": "string",
+            "description": ""
+          },
+          "UltimateDebtorAddrLine": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:UltimateDebtorAddrLine",
+            "eventName": "UltimateDebtorAddrLine",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "UltimateDebtorCountry": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "icredit": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:icredit",
+      "eventName": "icredit",
+      "domainName": "IFEvent",
+      "description": "Credit Details",
+      "properties": [
+        {
+          "CreditAccount": {
+            "type": "string",
+            "description": ""
+          },
+          "CreditPortfolio": {
+            "type": "string",
+            "description": ""
+          },
+          "CreditAccountIBAN": {
+            "type": "string",
+            "description": ""
+          },
+          "CreditPL": {
+            "type": "string",
+            "description": ""
+          },
+          "PaymentCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "RequiredCreditValueDate": {
+            "type": "string",
+            "description": ""
+          },
+          "UltimateCreditorName": {
+            "type": "string",
+            "description": ""
+          },
+          "UltimateCreditorBIC": {
+            "type": "string",
+            "description": ""
+          },
+          "UltimateCreditorCountry": {
+            "type": "string",
+            "description": ""
+          },
+          "UltimateCreditorAddrType": {
+            "type": "string",
+            "description": ""
+          },
+          "UltimateCreditorAddrLine": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:UltimateCreditorAddrLine",
+            "eventName": "UltimateCreditorAddrLine",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "CreditValueDate": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "ibeneficiary": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ibeneficiary",
+      "eventName": "ibeneficiary",
+      "domainName": "IFEvent",
+      "description": "Beneficiary Details",
+      "properties": [
+        {
+          "BeneficiaryId": {
+            "type": "string",
+            "description": ""
+          },
+          "BeneficiaryAcctNo": {
+            "type": "string",
+            "description": ""
+          },
+          "BeneficiaryIBAN": {
+            "type": "string",
+            "description": ""
+          },
+          "BeneficiaryBIC": {
+            "type": "string",
+            "description": ""
+          },
+          "BeneficiaryCustomer": {
+            "type": "string",
+            "description": ""
+          },
+          "BeneficiaryName": {
+            "type": "string",
+            "description": ""
+          },
+          "BenPostalAddrType": {
+            "type": "string",
+            "description": ""
+          },
+          "BenPostalSwiftAddr": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:BenPostalSwiftAddr",
+            "eventName": "BenPostalSwiftAddr",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "BenPostalAddrLine": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:BenPostalAddrLine",
+            "eventName": "BenPostalAddrLine",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "BenBankClearingCode": {
+            "type": "string",
+            "description": ""
+          },
+          "BenCountryCode": {
+            "type": "string",
+            "description": ""
+          },
+          "BenIdentifier": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "iacctwithbank": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:iacctwithbank",
+      "eventName": "iacctwithbank",
+      "domainName": "IFEvent",
+      "description": "Account with Bank Details",
+      "properties": [
+        {
+          "AcctWithBankIBAN": {
+            "type": "string",
+            "description": ""
+          },
+          "AcctWithBankBIC": {
+            "type": "string",
+            "description": ""
+          },
+          "AcctWithBankCustomer": {
+            "type": "string",
+            "description": ""
+          },
+          "AcctWithBankPostalAddrType": {
+            "type": "string",
+            "description": ""
+          },
+          "AcctWithBankSwiftAddr": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:AcctWithBankSwiftAddr",
+            "eventName": "AcctWithBankSwiftAddr",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "AcctWithBankPostalAddrLine": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:AcctWithBankPostalAddrLine",
+            "eventName": "AcctWithBankPostalAddrLine",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "AcctWithBankClearingCode": {
+            "type": "string",
+            "description": ""
+          },
+          "AcctWithBankIdentifier": {
+            "type": "string",
+            "description": ""
+          },
+          "AcctWithBankCountry": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "ipayment": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ipayment",
+      "eventName": "ipayment",
+      "domainName": "IFEvent",
+      "description": "Input Payment Details",
+      "properties": [
+        {
+          "PaymentOrderProduct": {
+            "type": "string",
+            "description": ""
+          },
+          "PaymentAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "RequestedCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "RequestedAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "PaymentExecutionDate": {
+            "type": "string",
+            "description": ""
+          },
+          "PaymentCategory": {
+            "type": "string",
+            "description": ""
+          },
+          "PaymentMethod": {
+            "type": "string",
+            "description": ""
+          },
+          "PaymentPurpose": {
+            "type": "string",
+            "description": ""
+          },
+          "PaymentInfoServiceLevelCode": {
+            "type": "string",
+            "description": ""
+          },
+          "ChargeBearer": {
+            "type": "string",
+            "description": ""
+          },
+          "WaiveAllCharges": {
+            "type": "string",
+            "description": ""
+          },
+          "PaymentCurrency": {
+            "type": "string",
+            "description": ""
+          },
+          "LocalCcyAmount": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "iothers": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:iothers",
+      "eventName": "iothers",
+      "domainName": "IFEvent",
+      "description": "Other Details",
+      "properties": [
+        {
+          "OrderInitiationType": {
+            "type": "string",
+            "description": ""
+          },
+          "PaymentOrderType": {
+            "type": "string",
+            "description": ""
+          },
+          "InternalOrderDetails": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:InternalOrderDetails",
+            "eventName": "InternalOrderDetails",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "InternalStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "OrderExecutionDateTime": {
+            "type": "string",
+            "description": ""
+          },
+          "PaymentSystemId": {
+            "type": "string",
+            "description": ""
+          },
+          "PaymentSystemStatus": {
+            "type": "string",
+            "description": ""
+          },
+          "PaymentStatusUpdateDate": {
+            "type": "string",
+            "description": ""
+          },
+          "CurrentState": {
+            "type": "string",
+            "description": ""
+          },
+          "StateHist": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:StateHist",
+            "eventName": "StateHist",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "PaymentOrderId": {
+            "type": "string",
+            "description": ""
+          },
+          "AccountRestrictionsType": {
+            "type": "string",
+            "description": ""
+          },
+          "ContextName": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:ContextName",
+            "eventName": "ContextName",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "ContextValue": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:ContextValue",
+            "eventName": "ContextValue",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "CancelReason": {
+            "type": "string",
+            "description": ""
+          },
+          "CancelRemark": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "ireserved1": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ireserved1",
+      "eventName": "ireserved1",
+      "domainName": "IFEvent",
+      "description": "Reserved Field",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "ireserved2": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ireserved2",
+      "eventName": "ireserved2",
+      "domainName": "IFEvent",
+      "description": "Reserved Field",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "ireserved3": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ireserved3",
+      "eventName": "ireserved3",
+      "domainName": "IFEvent",
+      "description": "Reserved Field",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    }
+  }
+}

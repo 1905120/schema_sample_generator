@@ -1,0 +1,124 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:CustomerReportingService-extractDfAcLockedEvents",
+  "type": "object",
+  "eventName": "CustomerReportingService-extractDfAcLockedEvents",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        }
+      }
+    },
+    "aclockedevents": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:aclockedevents",
+      "eventName": "aclockedevents",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "Entry_Id": {
+            "type": "string",
+            "description": ""
+          },
+          "Processing_Time": {
+            "type": "string",
+            "description": ""
+          },
+          "Account_Number": {
+            "type": "string",
+            "description": ""
+          },
+          "Company_Id": {
+            "type": "string",
+            "description": ""
+          },
+          "Description": {
+            "type": "string",
+            "description": ""
+          },
+          "From_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "To_Date": {
+            "type": "string",
+            "description": ""
+          },
+          "Locked_Amount": {
+            "type": "string",
+            "description": ""
+          },
+          "RC_Retry": {
+            "type": "string",
+            "description": ""
+          },
+          "RC_Details": {
+            "type": "string",
+            "description": ""
+          },
+          "Block_Priority": {
+            "type": "string",
+            "description": ""
+          },
+          "Trans_Reference": {
+            "type": "string",
+            "description": ""
+          },
+          "Payment_Amount": {
+            "type": "string",
+            "description": ""
+          },
+          "Payment_Ccy": {
+            "type": "string",
+            "description": ""
+          },
+          "Record_Status": {
+            "type": "string",
+            "description": ""
+          },
+          "Inputter1": {
+            "type": "string",
+            "description": ""
+          },
+          "Authoriser1": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

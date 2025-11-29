@@ -1,0 +1,162 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:IlnmbFileMessageProcessingIFExitPoints-OrmClosure",
+  "type": "object",
+  "eventName": "IlnmbFileMessageProcessingIFExitPoints-OrmClosure",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "outwardReferenceNumber": {
+      "type": "string",
+      "description": ""
+    },
+    "remittanceCurrency": {
+      "type": "string",
+      "description": ""
+    },
+    "adjustedAmountGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:adjustedAmountGroup",
+      "eventName": "adjustedAmountGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "adjustedAmount": {
+            "type": "string",
+            "description": ""
+          },
+          "adjustedDate": {
+            "type": "string",
+            "description": ""
+          },
+          "adjustmentIndicator": {
+            "type": "string",
+            "description": ""
+          },
+          "adjustmentSeqNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "letterNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "letterDate": {
+            "type": "string",
+            "description": ""
+          },
+          "documentNumber": {
+            "type": "string",
+            "description": ""
+          },
+          "documentDate": {
+            "type": "string",
+            "description": ""
+          },
+          "Remark": {
+            "type": "string",
+            "description": ""
+          },
+          "approvedBy": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "recordIndicator": {
+      "type": "string",
+      "description": ""
+    },
+    "ADCode": {
+      "type": "string",
+      "description": ""
+    },
+    "legalIDGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:legalIDGroup",
+      "eventName": "legalIDGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "legalID": {
+            "type": "string",
+            "description": ""
+          },
+          "legalDocName": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "SWIFT": {
+      "type": "string",
+      "description": ""
+    }
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:FinancialReportingService-extractDfFinancialDetails",
+  "type": "object",
+  "eventName": "FinancialReportingService-extractDfFinancialDetails",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "ifinancialdetails": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ifinancialdetails",
+      "eventName": "ifinancialdetails",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "entryId": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:entryId",
+            "eventName": "entryId",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "entryType": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:entryType",
+            "eventName": "entryType",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "processingTime": {
+            "type": "string",
+            "description": ""
+          },
+          "companyId": {
+            "type": "string",
+            "description": ""
+          },
+          "glReportLineId": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:glReportLineId",
+            "eventName": "glReportLineId",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "contractId": {
+            "type": "string",
+            "description": ""
+          },
+          "balanceType": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:balanceType",
+            "eventName": "balanceType",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "balanceDate": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:balanceDate",
+            "eventName": "balanceDate",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "transReference": {
+            "type": "string",
+            "description": ""
+          },
+          "positionType": {
+            "type": "string",
+            "description": ""
+          },
+          "cashflowActivity": {
+            "type": "string",
+            "description": ""
+          },
+          "cashflowReporting": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "ofinancialdetailserror": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ofinancialdetailserror",
+      "eventName": "ofinancialdetailserror",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "entryId": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:entryId",
+            "eventName": "entryId",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "entryType": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:entryType",
+            "eventName": "entryType",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "processingTime": {
+            "type": "string",
+            "description": ""
+          },
+          "companyId": {
+            "type": "string",
+            "description": ""
+          },
+          "glReportLineId": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:glReportLineId",
+            "eventName": "glReportLineId",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "contractId": {
+            "type": "string",
+            "description": ""
+          },
+          "balanceType": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:balanceType",
+            "eventName": "balanceType",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "balanceDate": {
+            "type": "array",
+            "$id": "urn:jsonschema:com:temenos:If:event:balanceDate",
+            "eventName": "balanceDate",
+            "domainName": "IFEvent",
+            "description": "",
+            "properties": [
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "transReference": {
+            "type": "string",
+            "description": ""
+          },
+          "positionType": {
+            "type": "string",
+            "description": ""
+          },
+          "cashflowActivity": {
+            "type": "string",
+            "description": ""
+          },
+          "cashflowReporting": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    }
+  }
+}

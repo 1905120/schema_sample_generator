@@ -1,0 +1,124 @@
+{
+    "$id": "",
+    "$schema": "",
+    "description": "Indicates that the Distribution and grace days age limit Exceeded",
+    "type": "object",
+    "domainName": "party",
+    "eventName": "accounts.ageEvaluation.esaDistributionGraceDaysExceeded",
+    "required": [
+       "specversion",
+       "type",
+       "source",
+       "subject",
+       "id",
+       "data"
+    ],
+    "properties": {
+        "specversion": {
+            "type": "string",
+            "description": "Specifies the version of the CloudEvents specification"
+        },
+        "type": {
+            "type": "string",
+            "description": "Describe the type of event"
+        },
+        "subject": {
+            "type": "string"
+        },
+        "source": {
+            "type": "string",
+            "description": "Specifies the Event Source"
+        },
+        "id": {
+            "type": "string",
+            "description": "The unique event identifier"
+        },
+        "time": {
+            "type": "string",
+            "format": "yyyy-MM-dd'T'HH:mm:ss.SSSZ",
+            "description": "The timestamp of when the occurrence happened"
+        },
+        "correlationid": {
+            "type": "string",
+            "description": "UUID Message id of the event which caused this event"
+        },
+        "serviceid": {
+            "type": "string",
+            "description": "Additional information about the client application"
+        },
+        "channelid": {
+            "type": "string",
+            "description": "Optional identifier applicable for channel requests"
+        },
+        "organizationid": {
+            "type": "string"
+        },
+        "tenantid": {
+            "type": "string"
+        },
+        "businesskey": {
+            "type": "string"
+        },
+        "sequenceno": {
+            "type": "integer"
+        },      
+        "authorization": {
+            "type": "string"
+        },
+        "customfilterid": {
+            "type": "string"
+        },
+        "operationinstanceid": {
+            "type": "string"
+        },
+        "sequenceinstanceid": {
+            "type": "string"
+        },
+        "priority": {
+            "type": "integer"
+        },
+        "data": {
+            "type": "object",
+            "id": "urn:jsonschema:accountsageEvaluationesaDistributionGraceDaysExceeded",
+            "properties": { 
+                "accountId": {
+                  "type": "string",
+                  "description": "Identifier of the account. Often referred to as the account number, yet for consistency this is always referred to as accountId. Accepts both IBAN & BBAN"
+                },
+                "productId": {
+                  "type": "string",
+                  "description": "Contains the unique identifier of the product, e.g. the product id of the arrangement account."
+                },
+                "productName": {
+                  "type": "string",
+                  "description": "Product name of the bank for this account, proprietary definition."
+                },
+                "balance": {
+                  "type": "string",
+                  "description": "The monetary value of each balance type for an account is itemised."
+                },
+                "partyDetails": {
+                    "type": "array",
+                    "description": "Indicates the identifier for party details in which party id and party owner are defined",
+                    "items": { 
+                       "id": "urn:jsonschema:partyDetails",
+                        "properties": {
+                            "partyId": {
+                              "type": "string",
+                              "description": "Allows capturing of customers or person entities to be part of the relationship. If partyType is selected as Customer, then the system will allow only customer Ids to be captured into this field. If partyType is selected as Person or Entity, then system will allow only personEntity Ids to be captured into this field."
+                            },
+                            "partyName": {
+                              "type": "string",
+                              "description": "Specifies the short name of the customer in CUSTOMER.GROUP"
+                            },
+                            "partyRole": {
+                              "type": "string",
+                              "description": "Contains the identifier used for the role played by the party or customer in the contract or account"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

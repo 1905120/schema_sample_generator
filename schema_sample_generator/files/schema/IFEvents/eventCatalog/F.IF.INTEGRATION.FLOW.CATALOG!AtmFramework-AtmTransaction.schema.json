@@ -1,0 +1,527 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:AtmFramework-AtmTransaction",
+  "type": "object",
+  "eventName": "AtmFramework-AtmTransaction",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "id": {
+      "type": "string",
+      "description": ""
+    },
+    "atmTxnId": {
+      "type": "string",
+      "description": ""
+    },
+    "transRefList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:transRefList",
+      "eventName": "transRefList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "transRef": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:transRef",
+          "eventName": "transRef",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "transRef": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "companyCode": {
+      "type": "string",
+      "description": ""
+    },
+    "valueDate": {
+      "type": "string",
+      "description": ""
+    },
+    "bookingDate": {
+      "type": "string",
+      "description": ""
+    },
+    "debitAcctNo": {
+      "type": "string",
+      "description": ""
+    },
+    "drCustomerId": {
+      "type": "string",
+      "description": ""
+    },
+    "creditAcctNo": {
+      "type": "string",
+      "description": ""
+    },
+    "txnAmountList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:txnAmountList",
+      "eventName": "txnAmountList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "txnAmount": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:txnAmount",
+          "eventName": "txnAmount",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "txnAmount": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "drTxnCode": {
+      "type": "string",
+      "description": ""
+    },
+    "crTxnCode": {
+      "type": "string",
+      "description": ""
+    },
+    "chargeCodeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:chargeCodeList",
+      "eventName": "chargeCodeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "chargeCode": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:chargeCode",
+          "eventName": "chargeCode",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "chargeCode": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "chrgAmount": {
+      "type": "string",
+      "description": ""
+    },
+    "chrgAccount": {
+      "type": "string",
+      "description": ""
+    },
+    "chrgCustId": {
+      "type": "string",
+      "description": ""
+    },
+    "chrgCrAcctList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:chrgCrAcctList",
+      "eventName": "chrgCrAcctList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "chrgCrAcct": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:chrgCrAcct",
+          "eventName": "chrgCrAcct",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "chrgCrAcct": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "chrgDrTxnCode": {
+      "type": "string",
+      "description": ""
+    },
+    "chrgCrTxnCodeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:chrgCrTxnCodeList",
+      "eventName": "chrgCrTxnCodeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "chrgCrTxnCode": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:chrgCrTxnCode",
+          "eventName": "chrgCrTxnCode",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "chrgCrTxnCode": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "narrative": {
+      "type": "string",
+      "description": ""
+    },
+    "currencyMarket": {
+      "type": "string",
+      "description": ""
+    },
+    "transStatus": {
+      "type": "string",
+      "description": ""
+    },
+    "reversalFlag": {
+      "type": "string",
+      "description": ""
+    },
+    "origStmtNos": {
+      "type": "string",
+      "description": ""
+    },
+    "stmtNos": {
+      "type": "string",
+      "description": ""
+    },
+    "networkType": {
+      "type": "string",
+      "description": ""
+    },
+    "binReference": {
+      "type": "string",
+      "description": ""
+    },
+    "panNumber": {
+      "type": "string",
+      "description": ""
+    },
+    "lockedAmount": {
+      "type": "string",
+      "description": ""
+    },
+    "linkedTrans": {
+      "type": "string",
+      "description": ""
+    },
+    "authCode": {
+      "type": "string",
+      "description": ""
+    },
+    "retrievalRefNo": {
+      "type": "string",
+      "description": ""
+    },
+    "acqOrIss": {
+      "type": "string",
+      "description": ""
+    },
+    "atmOrPos": {
+      "type": "string",
+      "description": ""
+    },
+    "mtiCodeList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:mtiCodeList",
+      "eventName": "mtiCodeList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "mtiCode": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:mtiCode",
+          "eventName": "mtiCode",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "mtiCode": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "procCode": {
+      "type": "string",
+      "description": ""
+    },
+    "merchantId": {
+      "type": "string",
+      "description": ""
+    },
+    "versionName": {
+      "type": "string",
+      "description": ""
+    },
+    "cardAccId": {
+      "type": "string",
+      "description": ""
+    },
+    "cardAccNameLoc": {
+      "type": "string",
+      "description": ""
+    },
+    "chrgVersionName": {
+      "type": "string",
+      "description": ""
+    },
+    "chrgTransRefGroup": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:chrgTransRefGroup",
+      "eventName": "chrgTransRefGroup",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": [
+        {
+          "chrgTransRef": {
+            "type": "string",
+            "description": ""
+          },
+          "chrgDebitAc": {
+            "type": "string",
+            "description": ""
+          },
+          "chrgCreditAc": {
+            "type": "string",
+            "description": ""
+          },
+          "chrgAmt": {
+            "type": "string",
+            "description": ""
+          },
+          "chrgTxnCode": {
+            "type": "string",
+            "description": ""
+          },
+          "chrgStmtNos": {
+            "type": "string",
+            "description": ""
+          },
+          "index": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "errorMsg": {
+      "type": "string",
+      "description": ""
+    },
+    "errorCode": {
+      "type": "string",
+      "description": ""
+    },
+    "isoNumber": {
+      "type": "string",
+      "description": ""
+    },
+    "stanNo": {
+      "type": "string",
+      "description": ""
+    },
+    "timestamp": {
+      "type": "string",
+      "description": ""
+    },
+    "txnType": {
+      "type": "string",
+      "description": ""
+    },
+    "departmentCode": {
+      "type": "string",
+      "description": ""
+    },
+    "accountOfficer": {
+      "type": "string",
+      "description": ""
+    },
+    "balAftTxn": {
+      "type": "string",
+      "description": ""
+    },
+    "genMappingId": {
+      "type": "string",
+      "description": ""
+    },
+    "retryMessage": {
+      "type": "string",
+      "description": ""
+    },
+    "duplicateCount": {
+      "type": "string",
+      "description": ""
+    },
+    "reversalTransRefList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:reversalTransRefList",
+      "eventName": "reversalTransRefList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "reversalTransRef": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:reversalTransRef",
+          "eventName": "reversalTransRef",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "reversalTransRef": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "reversalChrgTransRefList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:reversalChrgTransRefList",
+      "eventName": "reversalChrgTransRefList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "reversalChrgTransRef": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:reversalChrgTransRef",
+          "eventName": "reversalChrgTransRef",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "reversalChrgTransRef": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "requestTime": {
+      "type": "string",
+      "description": ""
+    },
+    "responseTime": {
+      "type": "string",
+      "description": ""
+    },
+    "partialAuthFlag": {
+      "type": "string",
+      "description": ""
+    }
+  }
+}

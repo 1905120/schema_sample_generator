@@ -1,0 +1,131 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:OutwardInterfaceService-publishInstantPaymentConfirmation",
+  "type": "object",
+  "eventName": "OutwardInterfaceService-publishInstantPaymentConfirmation",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "ipaymentorderdetail": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:ipaymentorderdetail",
+      "eventName": "ipaymentorderdetail",
+      "domainName": "IFEvent",
+      "description": "Payment details from PAYMENT.ORDER application",
+      "properties": [
+        {
+          "paymentOrderReference": {
+            "type": "string",
+            "description": ""
+          },
+          "paymentSystemReference": {
+            "type": "string",
+            "description": ""
+          },
+          "statusPaymentOrder": {
+            "type": "string",
+            "description": ""
+          },
+          "clearingReasonCode": {
+            "type": "string",
+            "description": ""
+          },
+          "clearingReasonDescription": {
+            "type": "string",
+            "description": ""
+          }
+        }
+      ]
+    },
+    "iconfirmationmessage": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:iconfirmationmessage",
+      "eventName": "iconfirmationmessage",
+      "domainName": "IFEvent",
+      "description": "Confirmation message received",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "reserved2": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:reserved2",
+      "eventName": "reserved2",
+      "domainName": "IFEvent",
+      "description": "Reserved Field",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "reserved3": {
+      "type": "array",
+      "$id": "urn:jsonschema:com:temenos:If:event:reserved3",
+      "eventName": "reserved3",
+      "domainName": "IFEvent",
+      "description": "Reserved Field",
+      "properties": [
+        {
+          "type": "string"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "$id": "urn:jsonschema:com:temenos:If:event:INLENDEbrcFileMessageProcessingOutgoingIFExitPoints-IFSCUpload",
+  "type": "object",
+  "eventName": "INLENDEbrcFileMessageProcessingOutgoingIFExitPoints-IFSCUpload",
+  "domainName": "IFEvent",
+  "properties": {
+    "eventCommon": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:eventCommon",
+      "eventName": "eventCommon",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "application": {
+          "type": "string",
+          "description": ""
+        },
+        "companyId": {
+          "type": "string",
+          "description": ""
+        },
+        "operator": {
+          "type": "string",
+          "description": ""
+        },
+        "today": {
+          "type": "string",
+          "description": ""
+        },
+        "transactionStage": {
+          "type": "string",
+          "description": ""
+        },
+        "eventId": {
+          "type": "string",
+          "description": ""
+        },
+        "creationTime": {
+          "type": "string",
+          "description": ""
+        },
+        "customCommon": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:customCommon",
+          "eventName": "customCommon",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "customCommon": {
+                "type": "string",
+                "description": ""
+              },
+              "name": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "branstat": {
+      "type": "string",
+      "description": ""
+    },
+    "datastat": {
+      "type": "string",
+      "description": ""
+    },
+    "ifsccode": {
+      "type": "string",
+      "description": ""
+    },
+    "state": {
+      "type": "string",
+      "description": ""
+    },
+    "dealFex": {
+      "type": "string",
+      "description": ""
+    },
+    "uploadIfscData": {
+      "type": "string",
+      "description": ""
+    },
+    "date": {
+      "type": "string",
+      "description": ""
+    },
+    "bnameList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:bnameList",
+      "eventName": "bnameList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "bname": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:bname",
+          "eventName": "bname",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "bname": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "bbranchList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:bbranchList",
+      "eventName": "bbranchList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "bbranch": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:bbranch",
+          "eventName": "bbranch",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "bbranch": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "addrList": {
+      "type": "object",
+      "$id": "urn:jsonschema:com:temenos:If:event:addrList",
+      "eventName": "addrList",
+      "domainName": "IFEvent",
+      "description": "",
+      "properties": {
+        "addr": {
+          "type": "array",
+          "$id": "urn:jsonschema:com:temenos:If:event:addr",
+          "eventName": "addr",
+          "domainName": "IFEvent",
+          "description": "",
+          "properties": [
+            {
+              "addr": {
+                "type": "string",
+                "description": ""
+              },
+              "index": {
+                "type": "string",
+                "description": ""
+              }
+            }
+          ]
+        }
+      }
+    },
+    "city": {
+      "type": "string",
+      "description": ""
+    }
+  }
+}
